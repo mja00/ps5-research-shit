@@ -1,0 +1,2612 @@
+{
+ "0xffffffff806f5a00": {
+  "name": "dofilewrite",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "ktrace iov clone, bwillwrite on vnode, fo_write, SIGPIPE"
+ },
+ "0xffffffff806f6170": {
+  "name": "kern_ioctl",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "fget, FIOCLEX/FIONCLEX check, fo_ioctl dispatch"
+ },
+ "0xffffffff806f7f40": {
+  "name": "sys_sf_threads_list_drain",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "sf_threads tailq drain"
+ },
+ "0xffffffff806f8cb0": {
+  "name": "ether_ifattach",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "sets ether mtu/output, ether_ifattach_event"
+ },
+ "0xffffffff806f9a80": {
+  "name": "aes_gcm_ctx_init_key",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "accurate"
+ },
+ "0xffffffff806f9d30": {
+  "name": "aes_gcm_ctx_init_iv",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "accurate"
+ },
+ "0xffffffff806fb1d0": {
+  "name": "swapdev_dump_usage_stats",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "string confirms swapdev usage print"
+ },
+ "0xffffffff806ff6f0": {
+  "name": "dynlib_copyout_handle_list",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "walks proc dynlib object list, copyout handles"
+ },
+ "0xffffffff807002a0": {
+  "name": "sys_dynlib_get_list_for_pid",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "authid check, pfind pid, iterate dynlib objects"
+ },
+ "0xffffffff80700650": {
+  "name": "dynlib_report_unpatched_function",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "prints unpatched function report strings"
+ },
+ "0xffffffff80700b80": {
+  "name": "acpi_ps_resolve_namespace_path",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear structure parse"
+ },
+ "0xffffffff80700e60": {
+  "name": "acpi_ex_read_data_from_field",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "field region read, global lock, extract"
+ },
+ "0xffffffff80701ee0": {
+  "name": "amdiommu_cmd_wait_completion",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "completion-wait command, timeout prints"
+ },
+ "0xffffffff807022e0": {
+  "name": "amdiommu_get_dev_ctx",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80702720": {
+  "name": "amdiommu_get_bsf_devid",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80705d20": {
+  "name": "allocate_io_segment",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string names allocate_io_segment"
+ },
+ "0xffffffff80705f90": {
+  "name": "amd_iommu_reserve_gva_range",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80706200": {
+  "name": "dbggc_wfdebug_ioctl_read_lds",
+  "confidence": 0.9,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80706580": {
+  "name": "dbggc_wfdebug_read_lds",
+  "confidence": 0.9,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80707000": {
+  "name": "dbggc_sm_unload_firmware",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "unload_sm service request"
+ },
+ "0xffffffff8070ad60": {
+  "name": "vrn_tree_split_insert",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "vrn range tree, not generic vrange"
+ },
+ "0xffffffff8070c250": {
+  "name": "vrn_dump_node",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "prints vrn node entries"
+ },
+ "0xffffffff8070ce20": {
+  "name": "kmem_malloc_arena_back",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "vmem_alloc then page alloc and pmap enter"
+ },
+ "0xffffffff8070d590": {
+  "name": "intr_register_source",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "creates irq%d intr_event, stores in source table"
+ },
+ "0xffffffff8070f950": {
+  "name": "bitmap_word_select_bits",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807180d0": {
+  "name": "hcursor_update_position_state",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80719e80": {
+  "name": "msi_release",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "releases MSI irq group"
+ },
+ "0xffffffff8071b370": {
+  "name": "mtwl_rqd_evt_sync_client_deauth_dispatch",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8071bcf0": {
+  "name": "mtwl_rqd_evt_sync_channel_buf_scan",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8071bef0": {
+  "name": "mtwl_rqd_evt_sync_channel_buf_check",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8071c810": {
+  "name": "mtwl_rqd_lookup_channel_buf",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8071cd90": {
+  "name": "mtwl_rqd_async_flush_pending",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8071f440": {
+  "name": "bt_hci_slot_teardown_and_flush_queue",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8071fd30": {
+  "name": "mtwl_rqd_post_sync",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "enqueue then sleep mtwl_rqd_post_sync"
+ },
+ "0xffffffff8071fff0": {
+  "name": "mtwl_rqd_build_tx_request",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80721560": {
+  "name": "mtwl_cmd_send_addr_update",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "builds mtwl request and posts sync"
+ },
+ "0xffffffff807217e0": {
+  "name": "mtwl_cmd_query_link_info",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "mtwl request with TLV response parse"
+ },
+ "0xffffffff80721da0": {
+  "name": "mtwl_cmd_post_request_simple",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "mtwl rqd request builder, not sdma"
+ },
+ "0xffffffff807227a0": {
+  "name": "mtwl_cmd_build_assoc_req",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "mtwl request; assoc req per string"
+ },
+ "0xffffffff80722cd0": {
+  "name": "mtwl_cmd_record_dump",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "prints [WLC] CMD record log"
+ },
+ "0xffffffff80723250": {
+  "name": "wlan_cmd_build_mtwl_query_record",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80729810": {
+  "name": "wlan_join_auth_sae",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "string wlan:join:auth_sae; suffix merged string"
+ },
+ "0xffffffff8072a500": {
+  "name": "wlan_join_auth_sta_mgmt_build",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8072aee0": {
+  "name": "wlan_join_parse_bss_ies",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "looks up HT/VHT IEs 45,61,191,192"
+ },
+ "0xffffffff8072b100": {
+  "name": "wlan_send_fragmented_mgmt_frames",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8072f100": {
+  "name": "wlan_attach_ifnet_media",
+  "confidence": 0.65,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80733790": {
+  "name": "pslink_json_serialize_object",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80733b10": {
+  "name": "pslink_json_serialize_array",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80738910": {
+  "name": "kern_socket",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "domain/type/proto, SOCK_CLOEXEC, falloc, socreate"
+ },
+ "0xffffffff80738b00": {
+  "name": "sys_socketex",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "socket create with copyinstr name"
+ },
+ "0xffffffff80738ef0": {
+  "name": "vm_object_swap_pager_migrate",
+  "confidence": 0.2,
+  "action": "keep",
+  "why": "unclear two-fd operation"
+ },
+ "0xffffffff8073b660": {
+  "name": "m_dispose_extcontrolm",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "string names function"
+ },
+ "0xffffffff8073f170": {
+  "name": "mi_startup",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "sorts and runs sysinits, noreturn"
+ },
+ "0xffffffff80740360": {
+  "name": "create_init",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "forks init proc, cannot fork init panic"
+ },
+ "0xffffffff80740e10": {
+  "name": "button_state_hook",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "string button_state_hook"
+ },
+ "0xffffffff80741d80": {
+  "name": "cam_scsi_cmd_mode_page_decode",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80742dc0": {
+  "name": "sce_cam_error_log_writer_thread",
+  "confidence": 0.65,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80743450": {
+  "name": "vm_thread_new",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "kstack cache alloc, kstack allocation failed string"
+ },
+ "0xffffffff80743950": {
+  "name": "vm_swapout_daemon_loop",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80743c10": {
+  "name": "vm_map_kstack_alloc_remove_on_fail",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80744810": {
+  "name": "proc_ctor",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "process_ctor eventhandler invoke"
+ },
+ "0xffffffff80744a30": {
+  "name": "proc_dtor",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "process_dtor eventhandler, osd_exit"
+ },
+ "0xffffffff80744cb0": {
+  "name": "proc_init",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "inits process locks, process_init eventhandler"
+ },
+ "0xffffffff80745120": {
+  "name": "pget",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "pid or tid lookup with flags"
+ },
+ "0xffffffff80745c80": {
+  "name": "killjobc",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "session leader exit, tty session handling"
+ },
+ "0xffffffff80746bb0": {
+  "name": "proc_sbuf_read_string_vector",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "reads proc vector strings into sbuf"
+ },
+ "0xffffffff8074ce80": {
+  "name": "sce_dmac_load_map_segments",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80750fe0": {
+  "name": "getnewvnode",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "vlruwk wait, allocates vnode; syncer caller"
+ },
+ "0xffffffff80751fe0": {
+  "name": "vhold",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "holdcnt increment, freelist removal"
+ },
+ "0xffffffff80752a00": {
+  "name": "reassignbuf",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "reassignbuf strings"
+ },
+ "0xffffffff80754040": {
+  "name": "vnode_unlink_from_mount_list",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80755770": {
+  "name": "vfs_allocate_syncvnode",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "string vfs_allocate_syncvnode"
+ },
+ "0xffffffff80756040": {
+  "name": "vop_rename_post",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "fdvp/fvp/tdvp/tvp knote notifications, vdrop"
+ },
+ "0xffffffff80758720": {
+  "name": "delmntque",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "remove vnode from mount and actfreelist"
+ },
+ "0xffffffff80759630": {
+  "name": "vnode_actfreelist_remove",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "v_actfreelist removal, vdrop"
+ },
+ "0xffffffff8075b570": {
+  "name": "linker_file_lookup_dispatch",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8075e3b0": {
+  "name": "vm_reserv_objq_remove",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8075e6a0": {
+  "name": "vm_reserv_partpopq_remove_page",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8075eee0": {
+  "name": "vm_reserv_find_contig",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "scans partpopq reservations for contig range"
+ },
+ "0xffffffff80763370": {
+  "name": "notification_suspend_resume_thread_main",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807642c0": {
+  "name": "geom_notify_build_note_sysctl",
+  "confidence": 0.2,
+  "action": "keep",
+  "why": "unclear"
+ },
+ "0xffffffff80766640": {
+  "name": "sigset_drain_pending_signals",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807668f0": {
+  "name": "kern_sigprocmask",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "SIG_BLOCK/UNBLOCK/SETMASK on td_sigmask, reschedule"
+ },
+ "0xffffffff80766b60": {
+  "name": "reschedule_signals",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "iterates blocked signals, posts to threads"
+ },
+ "0xffffffff80767770": {
+  "name": "sigqueue_get",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "removes signo from sigqueue, copies ksiginfo"
+ },
+ "0xffffffff80767d70": {
+  "name": "kern_sigsuspend",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "copyin mask, sleep pause"
+ },
+ "0xffffffff80768590": {
+  "name": "sys_kill",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "string sys_kill()->kern_app_restore"
+ },
+ "0xffffffff80768820": {
+  "name": "killpg1",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "iterate allproc, cr_cansignal, send signal"
+ },
+ "0xffffffff8076a260": {
+  "name": "sigqueue_add",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "enqueues ksiginfo on sigqueue"
+ },
+ "0xffffffff8076a440": {
+  "name": "tdsigwakeup",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "thread lock, sigprop, priority boost, wakeup"
+ },
+ "0xffffffff8076a700": {
+  "name": "sig_suspend_threads",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "deferred stops, suspend threads"
+ },
+ "0xffffffff8076aa80": {
+  "name": "sig_thread_set_stop_state",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8076b150": {
+  "name": "pgsigio",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "sigio lock, deliver signal to sigio owner"
+ },
+ "0xffffffff807701c0": {
+  "name": "pci_cfgregopen",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "pcicfg mutex init, probe 0xCF8 mechanism"
+ },
+ "0xffffffff807703c0": {
+  "name": "pci_cfgregread",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "CF8/CFC config access by width"
+ },
+ "0xffffffff8077e770": {
+  "name": "addrsel_policy_add",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8077ef30": {
+  "name": "dbggc_wfdebug_set_pixel_picker",
+  "confidence": 0.9,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff8077f190": {
+  "name": "dbggc_wfdebug_get_pixel_picker",
+  "confidence": 0.9,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80782f30": {
+  "name": "apic_alloc_vectors",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "string APIC vectors for IRQs"
+ },
+ "0xffffffff80783fb0": {
+  "name": "lapic_calibrate_timer",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80784730": {
+  "name": "slotgroup_set_current_slot",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80784b60": {
+  "name": "gs_is_slotgroup_notify_done",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "function-name string gs_is_slotgroup_notify_done"
+ },
+ "0xffffffff807859e0": {
+  "name": "gs_is_slotgroup_deconfigure",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80785bc0": {
+  "name": "gs_is_slotgroup_vote",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "function-name string gs_is_slotgroup_vote"
+ },
+ "0xffffffff80785e30": {
+  "name": "gs_is_slotgroup_iodomain_add",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "function-name string"
+ },
+ "0xffffffff807863c0": {
+  "name": "slotgroup_create_dummy_io_for_iodomain",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80787920": {
+  "name": "nd_spc_add_bounce_page",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "string nd_spcadd_bounce_page"
+ },
+ "0xffffffff80788b50": {
+  "name": "bus_dmamap_load_buffer_bounce",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8078bb40": {
+  "name": "xpt_setup_device_transport_settings",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8078e0d0": {
+  "name": "module_register_init",
+  "confidence": 0.9,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff8078e390": {
+  "name": "module_release",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "string module_release: bad reference count"
+ },
+ "0xffffffff807925e0": {
+  "name": "nvme_queue_run_completion_hooks",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807965b0": {
+  "name": "ifnet_dispatch_ctx_invoke_slot23",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807967a0": {
+  "name": "ifnet_dispatch_ctx_invoke_slot24",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80796b70": {
+  "name": "eventfilter_dispatch_slot26_handler",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8079e6b0": {
+  "name": "rbtree_insert_entry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807a6290": {
+  "name": "mvwl_send_cmd_payload",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807a7e60": {
+  "name": "mvwl_send_cmd_table",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "builds mvwl cmd and executes, not gpu pm4"
+ },
+ "0xffffffff807a9080": {
+  "name": "mvwl_send_cmd_buffer",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "builds mvwl cmd from buffer, executes"
+ },
+ "0xffffffff807ab9c0": {
+  "name": "wlan_ifnet_attach_ifmedia",
+  "confidence": 0.65,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807af540": {
+  "name": "budget_resource_use_locked",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807b03a0": {
+  "name": "budget_ioctl_set_bid_state",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807b09a0": {
+  "name": "budget_ioctl_bid_delete",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807b38e0": {
+  "name": "acpi_os_install_interrupt_handler",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "acpi SCI override string, sets up interrupt"
+ },
+ "0xffffffff807b5520": {
+  "name": "a53io_check_port_in_use",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807b94a0": {
+  "name": "a53io_cmpl_queue_complete_req",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807bae50": {
+  "name": "a53io_set_scf_ebuf_filtermode",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807bb720": {
+  "name": "a53io_mp4_reset_ring_and_trace_state",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807be190": {
+  "name": "a53io_send_scf_request",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807be730": {
+  "name": "a53io_ioctl_submit_io_cmd",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807bf280": {
+  "name": "a53io_collect_latency_stats",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807c3830": {
+  "name": "a53io_app_category_dispatch_resume_kblocks",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807c3d70": {
+  "name": "a53io_iod_trigger_resume_kblock_decompress",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807c4110": {
+  "name": "a53io_mp4_dmamap",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807c7370": {
+  "name": "a53io_proc_invalidate_block_range",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807c75f0": {
+  "name": "a53io_proc_submit_admin_cmd",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807c7890": {
+  "name": "a53io_proc_submit_sqe_nodata",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "a53io iring sqe builder without dmamap; not gpu"
+ },
+ "0xffffffff807c7ab0": {
+  "name": "a53io_proc_submit_sqe_fill",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "a53io iring sqe builder with dmamap; not gpu"
+ },
+ "0xffffffff807c7cf0": {
+  "name": "a53io_proc_submit_sqe_copy",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "a53io iring sqe builder with dmamap; not gpu"
+ },
+ "0xffffffff807c7f70": {
+  "name": "a53io_proc_submit_sqe_rw_data",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "a53io iring sqe builder with data buffer; not gpu"
+ },
+ "0xffffffff807c88f0": {
+  "name": "a53io_proc_submit_sqe_kblock_pair",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807c92c0": {
+  "name": "a53io_proc_submit_sqe_compress_kblock",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807c9500": {
+  "name": "a53io_proc_submit_sqe_gather_kblocks",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807c9a40": {
+  "name": "a53io_proc_create_lp",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807c9c60": {
+  "name": "a53io_proc_delete_lp",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807c9e40": {
+  "name": "a53io_proc_expand_lp",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807ca060": {
+  "name": "a53io_proc_activate_lp",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807ca290": {
+  "name": "a53io_proc_deactivate_lp",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807ca490": {
+  "name": "a53io_proc_erase_super_block",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807cbaf0": {
+  "name": "a53io_proc_build_nvme_cmd_prp",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807cdc10": {
+  "name": "a53io_proc_get_lp_state",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807ced50": {
+  "name": "a53io_proc_submit_sqe_debug_cmd",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "a53io iring sqe, gated by sbl debug mode"
+ },
+ "0xffffffff807cf090": {
+  "name": "a53io_proc_submit_sqe_ctrl_cmd",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "a53io iring sqe builder, not nvme sq"
+ },
+ "0xffffffff807d0a40": {
+  "name": "a53io_proc_submit_sqe_mp4_mapped",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "a53io sqe using cached mp4 dmamap"
+ },
+ "0xffffffff807d0ca0": {
+  "name": "a53io_proc_submit_sqe_ring0_cmd",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "a53io iring 0 sqe builder, not gc draw"
+ },
+ "0xffffffff807d4100": {
+  "name": "a53io_set_apr_error_completion",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807d54d0": {
+  "name": "a53io_deactivate_logical_partition_suspend",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "string deactivate_logical_partition_suspend"
+ },
+ "0xffffffff807d56a0": {
+  "name": "activate_logical_partition_resume",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807d5870": {
+  "name": "a53io_pkg_metadata_list_free_all",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "drains all pkg metadata hash lists"
+ },
+ "0xffffffff807d5e10": {
+  "name": "a53io_pkg_metadata_lru_free",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "drains pkg metadata list under same lock"
+ },
+ "0xffffffff807d6030": {
+  "name": "a53io_sched_drain_node_list",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807d6fe0": {
+  "name": "remove_pkg_metadata_page",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "function-name string remove_pkg_metadata_page"
+ },
+ "0xffffffff807d76d0": {
+  "name": "a53io_list_flush_dual_queues",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807d7920": {
+  "name": "a53io_update_ring_node_id",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807d9ee0": {
+  "name": "unmap_pkg_meta_range_locked",
+  "confidence": 0.9,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807da1b0": {
+  "name": "deactivate_large_package_support",
+  "confidence": 0.9,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff807daae0": {
+  "name": "dump_hexdump_row",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807dbbc0": {
+  "name": "mtkwl_pcie_rx_ring_reap",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807dbdb0": {
+  "name": "mtkwl_pcie_tx_ring_submit",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807e6600": {
+  "name": "vfs_buildopts",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "copyin name/value iovec pairs into mount opts list"
+ },
+ "0xffffffff807e7980": {
+  "name": "vfs_domount",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "fstype/fspath length checks, mount privs, find vfsconf"
+ },
+ "0xffffffff807e9250": {
+  "name": "vfs_mount_force_unmount_by_id",
+  "confidence": 0.65,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807ee930": {
+  "name": "dbggc_wfdebug_clear_all_tcp_address_watch",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807efae0": {
+  "name": "vmem_free",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "hash lookup of bt, free segment back to arena"
+ },
+ "0xffffffff807f0030": {
+  "name": "bt_freetrim",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "trims vmem boundary-tag freelist to threshold"
+ },
+ "0xffffffff807f2f10": {
+  "name": "aes_expand_key_schedule",
+  "confidence": 0.65,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807f5230": {
+  "name": "md_alloc_sector_table_setup",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807f67d0": {
+  "name": "mdresize",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "md swap-backed resize, swap reserve"
+ },
+ "0xffffffff807f6a10": {
+  "name": "md_s_write",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "string s_write; md sector table insert"
+ },
+ "0xffffffff807f6c70": {
+  "name": "md_pgtbl_unmap_range",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807fa6b0": {
+  "name": "aes_decrypt_key_schedule_inv",
+  "confidence": 0.65,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807fb370": {
+  "name": "nvme_ctrlr_reset_hw",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807fb730": {
+  "name": "nvme_ctrlr_construct_io_qpairs_and_set_ioq_count",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807fca00": {
+  "name": "nvme_ctrlr_fail_and_close_nand_access",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff807fd060": {
+  "name": "nvme_ctrlr_construct_io_qpairs",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "hw.nvme.io_entries tunables, qpair construct"
+ },
+ "0xffffffff807ff3d0": {
+  "name": "nvme_ctrlr_reset_and_start",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80800240": {
+  "name": "hubp_underflow_clear_all",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808035d0": {
+  "name": "nsfs_namecache_lookup_path",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80804670": {
+  "name": "vchan_initsys",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "registers vchans/vchanmode sysctls"
+ },
+ "0xffffffff80804900": {
+  "name": "sysctl_dev_pcm_vchans",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "vchans sysctl handler, pcm_setvchans"
+ },
+ "0xffffffff80807dd0": {
+  "name": "net_pcb_connect_route_attach",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80809f00": {
+  "name": "net_pcb_rx_dispatch_route_lookup",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8080b730": {
+  "name": "pmc_proc_attach_target_counters",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8080b9b0": {
+  "name": "pmc_proc_detach_target_counters",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8080bc30": {
+  "name": "pmc_proc_set_counter_config",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8080be60": {
+  "name": "orbis_pmc_relocalize_ctx_state_write",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8080c120": {
+  "name": "orbis_pmc_ctx_copyout_msr_state",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8080e380": {
+  "name": "hmd2_relocalizer_reset_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80812050": {
+  "name": "path_classify_mount_prefix",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808123e0": {
+  "name": "devfs_sflash_dispatch_by_type",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808174f0": {
+  "name": "ipmimgr_init_kid_zones",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80818260": {
+  "name": "sysctl_dispatch_read_entry_by_type",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808185a0": {
+  "name": "sysctl_dispatch_handle_entry_fields",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8081ce90": {
+  "name": "ajm_copyout_fragmented_buffer",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8081d410": {
+  "name": "ajm_memfrag_insert_sorted_region",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8081f570": {
+  "name": "a53mm_reclaim_text_prefix_pages",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80820150": {
+  "name": "utf8_strncmp_locale_aware",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80820fe0": {
+  "name": "mtwl_wlc_send_ctrl_cmd_short",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "wlan frame alloc 56B, post sync evt; not ucom"
+ },
+ "0xffffffff808223b0": {
+  "name": "mtwl_wlc_send_ctrl_cmd_long",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "wlan frame alloc 252B, post sync evt; not nd6"
+ },
+ "0xffffffff808238f0": {
+  "name": "mtwl_wlc_send_ext_cmd",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "wlan frame 112B ext cmd; not pfs"
+ },
+ "0xffffffff80823af0": {
+  "name": "mtwl_wlc_send_ext_cmd_alt",
+  "confidence": 0.25,
+  "action": "rename",
+  "why": "twin of ext cmd sender; not pfs"
+ },
+ "0xffffffff80823ce0": {
+  "name": "mtwl_wlc_send_client_ext_cmd",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "finds client by mac, sends ext cmd"
+ },
+ "0xffffffff808250d0": {
+  "name": "mtwl_wlc_send_addr_cmd",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "mtwl cmd with mac address payload; not netlink"
+ },
+ "0xffffffff808252c0": {
+  "name": "mtwl_wlc_send_addr_data_cmd",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "mtwl cmd with address plus data; not netlink"
+ },
+ "0xffffffff808254a0": {
+  "name": "mtwl_wlc_send_client_addr_cmd",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "client mac lookup then mtwl cmd"
+ },
+ "0xffffffff80828a10": {
+  "name": "mtwl_wlc_send_string_cmd",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "mtwl cmd class 121 with string payload"
+ },
+ "0xffffffff80828f00": {
+  "name": "wlc_mtwl_send_bss_info_msg",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80829240": {
+  "name": "mtwl_wlc_send_wpa_frame",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "wraps WPA frame into mtwl cmd, waits result"
+ },
+ "0xffffffff8082a2c0": {
+  "name": "wlc_evt_parse_wpa_supp_ofld_tlvs",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8082cf70": {
+  "name": "a53mm_state_table_dispatch",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8082f360": {
+  "name": "a53mm_priv_area_coalesce_adjacent",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8082fe80": {
+  "name": "a53mm_region_list_coalesce_mapping",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80830640": {
+  "name": "a53mm_lock_region_with_pid",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80831890": {
+  "name": "a53mm_privilege_get_region_extent",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808329e0": {
+  "name": "a53mm_area_tree_validate_and_flush",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80833900": {
+  "name": "a53mm_privilege_mode_lookup_user_va_entry",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80833dd0": {
+  "name": "a53mm_privilege_mode_modify_user_range",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80834040": {
+  "name": "a53mm_priv_area_map",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80834300": {
+  "name": "a53mm_priv_area_modify_range",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80834500": {
+  "name": "a53mm_priv_area_lock_and_dump",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80836600": {
+  "name": "tty_wait_background",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "checks pgrp vs foreground, signal masked, sends SIGTTOU"
+ },
+ "0xffffffff80836d30": {
+  "name": "tty_rel_sess",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "clears session, decrements session count, frees tty"
+ },
+ "0xffffffff80837650": {
+  "name": "tty_flush",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "flushes in/out queues by FREAD/FWRITE, wakeups"
+ },
+ "0xffffffff808396b0": {
+  "name": "self_pager_run_request_loop",
+  "confidence": 0.25,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8083a2a0": {
+  "name": "self_pager_dealloc",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8083d440": {
+  "name": "selfpager_authmgr_detach",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8083fd30": {
+  "name": "vm_pager_slab_alloc_and_map",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808413f0": {
+  "name": "ip6_clearpktopts",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "frees ip6 pktopts fields by optname"
+ },
+ "0xffffffff80842a60": {
+  "name": "vm_mem_map_range_init",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80842cf0": {
+  "name": "vm_mem_range_alloc_pages",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80845350": {
+  "name": "ppfs_cmp_offtbl_cache_send_request",
+  "confidence": 0.2,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808460a0": {
+  "name": "pslink_mgr_send_auth_request",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80849bd0": {
+  "name": "bt_smp_crypto_c1",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "xors pres/preq/addresses then AES, SMP confirm"
+ },
+ "0xffffffff8084a0b0": {
+  "name": "bt_smp_crypto_f5",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "btle salt key, AES-CMAC LE SC f5"
+ },
+ "0xffffffff8084b040": {
+  "name": "amdiommu_bus_dmamap_complete",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff8084b240": {
+  "name": "iommu_bus_dmamap_unload_buffer",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8084b4c0": {
+  "name": "iommu_bus_dmamap_sync_bounce",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8084c9b0": {
+  "name": "pslink_service_v1auth_judge_action_cb",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff8084ea70": {
+  "name": "apr_stat_ioctl_handler",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8084fe30": {
+  "name": "apr_event_queue_write_on_completion",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80855600": {
+  "name": "check_game_data",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "function-name string check_game_data"
+ },
+ "0xffffffff80856f40": {
+  "name": "apr_flush_metadata",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80857f90": {
+  "name": "update_metadata",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff808592d0": {
+  "name": "ac_management_add",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80859580": {
+  "name": "allocate_fgc_metadata",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "function-name string allocate_fgc_metadata"
+ },
+ "0xffffffff8085b9d0": {
+  "name": "apr_copyout_vtotal_entries",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8085f1d0": {
+  "name": "apr_configure_fgc_params",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80862080": {
+  "name": "sce_apr_bind_nsfs_object",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808633e0": {
+  "name": "cd9660_vfs_mount",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "parses from/export mount opts then cd9660 mountfs"
+ },
+ "0xffffffff80867520": {
+  "name": "scsi_update_transfer_negotiation",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8086a110": {
+  "name": "xpt_update_quirk_table",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8086a6b0": {
+  "name": "proto_node_teardown_all",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8086e320": {
+  "name": "pslink_clock_hz_to_index",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80870790": {
+  "name": "mp1_get_clk_from_smu",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80871ba0": {
+  "name": "mp1_read_smu_config_regs",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80872020": {
+  "name": "mp1_request_mode_switch_internal",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80872700": {
+  "name": "mp1_usb_s3_entry",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80872a60": {
+  "name": "mp1_bapm_logging_start",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80878350": {
+  "name": "ufs_vnode_op_dispatch",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8087b6f0": {
+  "name": "acpi_pci_link_route_irqs",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "strings Unable to build resources/route IRQs"
+ },
+ "0xffffffff8087b9a0": {
+  "name": "acpi_pci_link_srs_from_crs",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff8087d720": {
+  "name": "ufs2_block_map_lookup",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff8087e8f0": {
+  "name": "ufs_block_map_add_entry_chunked",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "string add_entry_chunked"
+ },
+ "0xffffffff8087f160": {
+  "name": "devstat_add_entry",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "string devstat_add_entry sorting problem"
+ },
+ "0xffffffff8087f340": {
+  "name": "devstat_alloc",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "allocates devstat from page pool, makes devstat dev"
+ },
+ "0xffffffff80880400": {
+  "name": "gpu_ring_handle_timeout",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80883be0": {
+  "name": "dce_pg_bap_compute_timing_params",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80884550": {
+  "name": "dce_pg_bap_compute_line_buffer_layout",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80885d20": {
+  "name": "dce_pg_bap_build_surface_addr_params",
+  "confidence": 0.25,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808886f0": {
+  "name": "ipfw_rule_table_lookup_by_opcode",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8088b1c0": {
+  "name": "devpfs_hash_remove",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8088ef50": {
+  "name": "ipfw_ctl3_dispatch_opcode",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8088f5f0": {
+  "name": "ipfw_table_dump_entries",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808904a0": {
+  "name": "hmd2_log_thread",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "registers hmd2_log suspend/resume handlers, loops"
+ },
+ "0xffffffff80896010": {
+  "name": "a53io_read_block",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff808965b0": {
+  "name": "a53io_write_block",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80897140": {
+  "name": "a53io_decrypt_block",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80897380": {
+  "name": "a53io_encrypt_block",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff808975b0": {
+  "name": "a53io_decrypt_kblock_wrapper",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff808977c0": {
+  "name": "a53io_decompress_kblocks",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80898ed0": {
+  "name": "a53io_app_bind",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "string app bind current PID/PASID/VMID"
+ },
+ "0xffffffff8089a830": {
+  "name": "a53io_copy_block",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "a53io request with src/dst address validation"
+ },
+ "0xffffffff8089c970": {
+  "name": "cec_set_power_state_and_wait",
+  "confidence": 0.25,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8089cb80": {
+  "name": "netabort_wait_signal_locked",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8089d120": {
+  "name": "uma_reclaim_ar_links_drain",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8089d760": {
+  "name": "acpi_pwr_register_resource",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "evaluates power resource, adds to ap_link list"
+ },
+ "0xffffffff8089f360": {
+  "name": "vm_pageout_clean",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "vnode lock, cluster collect and flush"
+ },
+ "0xffffffff808a0450": {
+  "name": "vm_page_dequeue_trylock",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "trylock page queue, remove from plinks.q"
+ },
+ "0xffffffff808a06b0": {
+  "name": "vm_page_enqueue_locked",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "inserts into domain pagequeue plinks.q"
+ },
+ "0xffffffff808a0cc0": {
+  "name": "dce_usereop_ring_enqueue_event",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808a3f70": {
+  "name": "acpi_rs_get_list_length",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "walks AML resource list computing buffer size"
+ },
+ "0xffffffff808a7100": {
+  "name": "hid_dispatch_request_by_type_ext",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808a7310": {
+  "name": "dp_aux_dispatch_request",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808a8e70": {
+  "name": "tee_ring_write_cmd",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808a9260": {
+  "name": "dp_phy_lane_config_program",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808a9610": {
+  "name": "aux_read_sign_header",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808aaea0": {
+  "name": "av_control_dp_disable_output",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808ab1a0": {
+  "name": "av_control_check_dp_enc_param",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff808ab4f0": {
+  "name": "av_control_get_dp_rx_crc",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff808aeb70": {
+  "name": "ajm_device_attach_setup_resources",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808aef10": {
+  "name": "ajm_pci_find_pasid_capability",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808af120": {
+  "name": "ajm_pci_express_capability_setup",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808b3b40": {
+  "name": "ccp_comm_res_dispatch_ioctl",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808b4490": {
+  "name": "vnode_pager_haspage",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "object/pindex/before/after via VOP_BMAP"
+ },
+ "0xffffffff808b46d0": {
+  "name": "vnode_create_vobject",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "vodead wait, getattr size, pager alloc"
+ },
+ "0xffffffff808b4b10": {
+  "name": "vm_pager_vnode_getpages_cached",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808b8bc0": {
+  "name": "wt_application_launch_callback",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "function-name string"
+ },
+ "0xffffffff808b92e0": {
+  "name": "wt_app_state_commit_transition",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808b9a60": {
+  "name": "wt_deregister_eventhandlers",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "deregisters application/process eventhandlers"
+ },
+ "0xffffffff808ba350": {
+  "name": "vfs_vnops_io_fault_handle",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808bcdf0": {
+  "name": "vn_stat",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "VOP_GETATTR then fills 0x78-byte stat buffer"
+ },
+ "0xffffffff808bda10": {
+  "name": "vn_open_create_with_path",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808bdde0": {
+  "name": "vn_vget_ino_gen",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "vfs_busy, unlock, alloc callback, relock vnode"
+ },
+ "0xffffffff808be170": {
+  "name": "vn_nsfs_path_lookup",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808be4e0": {
+  "name": "vn_fill_kinfo_vnode",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "fills kinfo type, fullpath, getattr"
+ },
+ "0xffffffff808c0ee0": {
+  "name": "arp_lle_input_resolve",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808c28f0": {
+  "name": "sched_throw",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "noreturn, switches to idle via cpu_throw"
+ },
+ "0xffffffff808c2b90": {
+  "name": "sched_rt_thread_apply_priority_change",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808c32a0": {
+  "name": "sched_rt_runq_remove_thread",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808c3f90": {
+  "name": "sched_rt_update_cpu_priority",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808c5810": {
+  "name": "nsfs_relookup_for_delete",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff808c5b70": {
+  "name": "nsfs_path_namei",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff808c6430": {
+  "name": "ahci_detach",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "detach children, callout drain, ahci halt/reset"
+ },
+ "0xffffffff808c76b0": {
+  "name": "pslink_profile_wired_limited_req_handler",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff808c8f50": {
+  "name": "vblank_get_timestamp_snapshot",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808caa70": {
+  "name": "dce_vtotal_lookup_mode_timing",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808d0070": {
+  "name": "ps5_kernel_hdr_state_machine_step",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808d1600": {
+  "name": "ps5_kernel_mns_tlv_message_build",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808d1ec0": {
+  "name": "sdhci_xfer_teardown_session",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808d2c20": {
+  "name": "gpu_session_handle_response_status",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808d2f00": {
+  "name": "gpu_session_ctrl_packet_submit",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808d36f0": {
+  "name": "sony_ucm_build_ipc_status_packet",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808d4620": {
+  "name": "sdhci_xfer_response_handle_rx_block",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808d4f10": {
+  "name": "pslink_profile_v3_req_dispatch",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808d6140": {
+  "name": "BN_bin2bn",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "libressl BN alloc, bytes to words, ERR_LIB_BN malloc error"
+ },
+ "0xffffffff808d6b20": {
+  "name": "pslink_profile_v1_controller_attach",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff808d6d00": {
+  "name": "pslink_profile_v1_controller_req_handler",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff808dacc0": {
+  "name": "ps4_ipc_msg_ring_enqueue_packet",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808dc080": {
+  "name": "hmd2_pkt_init_status_flags",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808de510": {
+  "name": "vfs_dispatch_match_and_call",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808e1770": {
+  "name": "pfil_add_hook",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "allocs in/out hook entries, rm_wlock, chain insert"
+ },
+ "0xffffffff808e1b90": {
+  "name": "pfil_hook_check_slots",
+  "confidence": 0.25,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808e1de0": {
+  "name": "hid_psw_device_poll_state_update",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808e2120": {
+  "name": "hid_psw_device_send_report",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808e4510": {
+  "name": "bytecode_dispatch_interpret_ops",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808e6820": {
+  "name": "ps5_boot_config_load_hw_params",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808e6e20": {
+  "name": "ps5_bios_memclr_info_validate_and_map",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808e83e0": {
+  "name": "devfs_rule_match",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "checks rule against cdev flags and path glob"
+ },
+ "0xffffffff808e97f0": {
+  "name": "dbggc_wfdebug_update_sealed_key",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808ea650": {
+  "name": "dbggc_wfdebug_print_trapmemarea_debug_values",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff808ec770": {
+  "name": "dev_unlock_and_free",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "drains cdevp free list, destroys cdevs after unlock"
+ },
+ "0xffffffff808f26f0": {
+  "name": "appswap_swap_partition_raw",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808f3680": {
+  "name": "appswap_delete_seq_app",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "string [APPSWAP] delete_seq_app"
+ },
+ "0xffffffff808f3990": {
+  "name": "swap_ssd_nsid1_trim_app",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808f55d0": {
+  "name": "range_list_add",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "string [RANGE] overlap/shortage; caller uses range_list_add"
+ },
+ "0xffffffff808f6c10": {
+  "name": "swap_comp_thread_init",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808f6f70": {
+  "name": "appswap_comp_thread_main",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "noreturn compression worker, comp_thread_wait"
+ },
+ "0xffffffff808f8e20": {
+  "name": "swap_ssd_msb_recover_free_list",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808f93b0": {
+  "name": "swap_ssd_cmpl_arg_alloc_init",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808f99b0": {
+  "name": "swap_nsid_io_wait_release",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff808fcb50": {
+  "name": "ipmimgr_phy_find_by_index",
+  "confidence": 0.2,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80900400": {
+  "name": "dbggc_wfdebug_read_vgprs",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "function-name string dbggc_wfdebug_read_vgprs"
+ },
+ "0xffffffff80902190": {
+  "name": "ajm_instance_fragment_alloc_or_fetch",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff809031c0": {
+  "name": "ajm_parser_alloc_memory_fragments",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff809033b0": {
+  "name": "ajm_parser_copy_fragments_to_buffer",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff809035d0": {
+  "name": "ajm_memory_fragment_copyin",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff809043d0": {
+  "name": "cpu_mode_clear_pending_throttle_bit",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80904790": {
+  "name": "cpumode_cmc_thread_attach",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80905bb0": {
+  "name": "cpumode_cmc_timer_update",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "orbis_cpumode CMC timer/reschedule, not hid mouse"
+ },
+ "0xffffffff80905e10": {
+  "name": "cmc_mode_change_hook",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80907e20": {
+  "name": "cpumode_check_invariants",
+  "confidence": 0.9,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff8090a7b0": {
+  "name": "mbus_detach",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "sceMbusKmodNotify DISCONNECT/DETACH, destroy cdev"
+ },
+ "0xffffffff80911920": {
+  "name": "pfs_group_process_entries",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80912100": {
+  "name": "vm_map_entry_mmap_lookup_and_clone",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80912390": {
+  "name": "vm_map_entry_mmap_ref_adjust",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80915090": {
+  "name": "vm_map_pmap_protect_range",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80917050": {
+  "name": "null_bypass",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "string null_bypass"
+ },
+ "0xffffffff809172e0": {
+  "name": "nullfs_vop_write",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff809174f0": {
+  "name": "null_open",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "string null_open; sets lower budget"
+ },
+ "0xffffffff80917b30": {
+  "name": "null_lock",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "interlock, lock lower vnode, unsupported lock request"
+ },
+ "0xffffffff80918010": {
+  "name": "null_vptocnp",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "VDIR special case, reverse cache lookup on lower"
+ },
+ "0xffffffff8091b390": {
+  "name": "init_param1",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "kern.hz/kstack_pages/msgbufsize tunables"
+ },
+ "0xffffffff8091b860": {
+  "name": "memorypool_walk_pages",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8091c290": {
+  "name": "sharedmem_map_fragment_range",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8091f3e0": {
+  "name": "g_sched_wait_pending",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "string sched_wait_pending, drains pending bios"
+ },
+ "0xffffffff80920ab0": {
+  "name": "geom_sched_attach_provider",
+  "confidence": 0.35,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80925100": {
+  "name": "cpufreq_dup_set",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "strings cpufreq: dup set"
+ },
+ "0xffffffff80925470": {
+  "name": "gc_rlc_safe_mode_exec",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff809256d0": {
+  "name": "gc_reset_gpu_sequence",
+  "confidence": 0.65,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff809283d0": {
+  "name": "gc_set_ddid_slot_mask",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80928d80": {
+  "name": "gc_submit_cmd_buffer",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80929260": {
+  "name": "gc_init_queue_context",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8092bfc0": {
+  "name": "gc_reconnect_queue",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "function-name string gc_reconnect_queue"
+ },
+ "0xffffffff8092cc60": {
+  "name": "gbase_mode_switch",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "function-name string gbase_mode_switch"
+ },
+ "0xffffffff80933560": {
+  "name": "sflash_ctrl_acquire_and_start",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "cv_wait busy flag then writes start reg; not rtl8169"
+ },
+ "0xffffffff80933cc0": {
+  "name": "sflash_program_page",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "string program_page, sfl_command"
+ },
+ "0xffffffff80935f00": {
+  "name": "sfl_read_status_reg",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80937890": {
+  "name": "kern_dup",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "mode/flags/old/new, RLIMIT_NOFILE, fd table copy"
+ },
+ "0xffffffff809392e0": {
+  "name": "fdalloc",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "find free fd from bitmap respecting RLIMIT, grow table"
+ },
+ "0xffffffff809399e0": {
+  "name": "fsetown",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "allocs sigio, crhold, pid/pgid lookup"
+ },
+ "0xffffffff80939c70": {
+  "name": "kern_close",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "stdio fd guard, fdtable lock, closes fd"
+ },
+ "0xffffffff80939eb0": {
+  "name": "kern_fstat",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "fget, fo_stat, copyout stat"
+ },
+ "0xffffffff8093a140": {
+  "name": "fdesc_fget_checked_file",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8093b670": {
+  "name": "closef",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "releases advisory locks on vnode, fdtol, drop file"
+ },
+ "0xffffffff8093ba10": {
+  "name": "fdcloseexec",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "closes fds with close-on-exec or kqueue type"
+ },
+ "0xffffffff8093c2d0": {
+  "name": "fd_table_dup_entry_lookup",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8093ca00": {
+  "name": "proc_table_lookup_and_ref",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff8093cce0": {
+  "name": "mountcheckdirs",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "walks all procs replacing cdir/rdir vnode refs"
+ },
+ "0xffffffff8093f5e0": {
+  "name": "fpu_set_xstate",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "pinned, copies user xsave area into thread fpu state"
+ },
+ "0xffffffff80940230": {
+  "name": "fpu_partition_release_all",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff809437e0": {
+  "name": "nvme_ntb_copy_pci_config_to_shadow",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80944350": {
+  "name": "nvme_ntb_bitmap_alloc_range",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80944650": {
+  "name": "nvme_ntb_adm_sync_savedata",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80946290": {
+  "name": "nvme_ntb_init_ioq_table",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80947ad0": {
+  "name": "ipmimgr_syscall_get_kid_list",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "collects ids of kid type 32769, copyout"
+ },
+ "0xffffffff80947da0": {
+  "name": "ipmimgr_syscall_query_kid_info",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "looks up kid type 32769, copyout info"
+ },
+ "0xffffffff80948070": {
+  "name": "ipmimgr_syscall_get_server_info",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80948f90": {
+  "name": "ipmimgr_syscall_get_server_waiting_thread_list",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "string confirms"
+ },
+ "0xffffffff80949570": {
+  "name": "ipmimgr_syscall_get_server_session_list",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "current name accurate"
+ },
+ "0xffffffff80949f50": {
+  "name": "ipmimgr_syscall_get_name_list",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "walks ipmimgr kid table under sx, copyout names"
+ },
+ "0xffffffff8094bac0": {
+  "name": "eventhandler_register_internal",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "allocs entry, finds/creates named list"
+ },
+ "0xffffffff8094be00": {
+  "name": "eventhandler_deregister",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "removes ee_link entry or marks dead"
+ },
+ "0xffffffff8094c2c0": {
+  "name": "_cv_wait",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "waiters++, sleepq add, unlock via lock class, wait, relock"
+ },
+ "0xffffffff8094c500": {
+  "name": "_cv_wait_flags",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "cv-style sleepq wait with deferstop handling"
+ },
+ "0xffffffff8094d780": {
+  "name": "sbmem_dma_transfer_segments_sync",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate"
+ }
+}

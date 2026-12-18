@@ -1,0 +1,772 @@
+{
+"0xffffffff80459d50": {
+"name": "cpu_throw",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80460cb0": {
+"name": "bcmp",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80461240": {
+"name": "suswintr",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80461680": {
+"name": "lgdt",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80488de0": {
+"name": "swap_reserve",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8048a080": {
+"name": "swap_pager_unswapped",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff804a5a10": {
+"name": "cam_periph_doacquire",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff804ae3b0": {
+"name": "bioq_init",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff804b1540": {
+"name": "setsugid",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff804b15a0": {
+"name": "proc_set_cred",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff804b1930": {
+"name": "change_egid",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff804b3300": {
+"name": "crhold",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff804bd850": {
+"name": "bus_generic_attach",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff804ce260": {
+"name": "vmspace_exitfree",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff804ce410": {
+"name": "vmspace_switch_aio",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8051cab0": {
+"name": "knlist_destroy",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8051d970": {
+"name": "kqueue_stat",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff805332a0": {
+"name": "mii_phy_mac_softc",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff805332c0": {
+"name": "mii_dev_mac_softc",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80537a70": {
+"name": "vop_stdbmap",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80537d80": {
+"name": "vop_stdadvlockpurge",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80538ec0": {
+"name": "vop_stdunp_bind",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80538ee0": {
+"name": "vop_stdunp_connect",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80538f00": {
+"name": "vop_stdunp_detach",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80538f40": {
+"name": "vop_stdset_text",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80538f60": {
+"name": "vop_stdunset_text",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80538f80": {
+"name": "vop_stdget_writecount",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80538fa0": {
+"name": "vop_stdadd_writecount",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80584d40": {
+"name": "in_pcbdetach",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff805879c0": {
+"name": "umtx_thread_alloc",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff805888e0": {
+"name": "__umtx_op_trylock_umutex",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8059c6b0": {
+"name": "root_bus_configure",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff805b3140": {
+"name": "ixgbe_dev_from_hw",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff805dcdd0": {
+"name": "AcpiUtPushGenericState",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff805dcfd0": {
+"name": "currecord",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff805fdc90": {
+"name": "ar9300_is_ani_noise_spur",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff806049a0": {
+"name": "rangelock_init",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80634280": {
+"name": "mb_dtor_mbuf",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80646eb0": {
+"name": "uma_zone_exhausted_nolock",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8064cfc0": {
+"name": "audit_arg_uid",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8064d1a0": {
+"name": "audit_arg_mode",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8064d200": {
+"name": "audit_arg_value",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80650490": {
+"name": "usb_pc_cpu_flush",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80657ac0": {
+"name": "pcib_host_res_init",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80657ae0": {
+"name": "pcib_host_res_free",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80657fd0": {
+"name": "pci_domain_adjust_bus",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80658000": {
+"name": "pci_domain_release_bus",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff806671f0": {
+"name": "pbgetvp",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80667210": {
+"name": "pbgetbo",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80667220": {
+"name": "pbrelvp",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80667240": {
+"name": "pbrelbo",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff806672c0": {
+"name": "dead_pager_haspage",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8066a7c0": {
+"name": "vm_object_pip_add",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80677d20": {
+"name": "ttyinq_canonicalize",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff806aaf40": {
+"name": "rucollect",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff806aafd0": {
+"name": "ruadd",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff806b5a90": {
+"name": "termteken_bell",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff806c3780": {
+"name": "if_rele",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff806c8cb0": {
+"name": "if_setcapenablebit",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff806c91e0": {
+"name": "if_getlladdr",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff806e0d00": {
+"name": "AcpiNsGetPathnameLength",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff806e0f80": {
+"name": "nvlist_empty",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff806e60a0": {
+"name": "if_setsoftc",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff806f5f50": {
+"name": "sys_ftruncate",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8073a200": {
+"name": "sys_accept4",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff807462d0": {
+"name": "pstats_fork",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80746b70": {
+"name": "pargs_hold",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80751aa0": {
+"name": "vinvalbuf",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff807546b0": {
+"name": "vcount",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff807546e0": {
+"name": "count_dev",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80792990": {
+"name": "nvme_unregister_consumer",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff807be9c0": {
+"name": "xctrl_poweroff",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff807eafa0": {
+"name": "AcpiOsGetThreadId",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80836850": {
+"name": "tty_init_console",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff808386a0": {
+"name": "tty_udev",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff808639a0": {
+"name": "cd9660_statfs",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff808bcbb0": {
+"name": "foffset_unlock_uio",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff808c19e0": {
+"name": "sched_is_bound",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff808c3cb0": {
+"name": "dmar_unmap_pgtbl",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff808d6a50": {
+"name": "cam_iosched_set_work_flags",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff808d6a60": {
+"name": "cam_iosched_clr_work_flags",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff808e6440": {
+"name": "null_setkey",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff808eb0f0": {
+"name": "dev_relthread",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80915bf0": {
+"name": "vm_fault_enable_pagefaults",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8091d550": {
+"name": "pci_hostb_release_resource",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8093bd50": {
+"name": "finit",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8093f520": {
+"name": "fpuuserinited",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8093fa70": {
+"name": "fpu_kern_thread",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80943c30": {
+"name": "hdac_get_dma_tag",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff8094c2a0": {
+"name": "cv_init",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80962f60": {
+"name": "vthistory_getpos",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff809630f0": {
+"name": "tw_cl_set_reset_needed",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff809a9d80": {
+"name": "nexus_config_intr",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff809e49f0": {
+"name": "_rw_destroy",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80a0cf60": {
+"name": "g_wither_provider",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80a11d30": {
+"name": "pipe_chmod",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80a11d60": {
+"name": "pipe_chown",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80a1b980": {
+"name": "AcpiPsInitOp",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80a1b9e0": {
+"name": "AcpiPsSetName",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80a1bc70": {
+"name": "shm_close",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80a2c860": {
+"name": "dead_getwritemount",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80a445f0": {
+"name": "in6_cksum",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80a5c990": {
+"name": "ar9300_freebsd_set_tx_power_limit",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80a8db40": {
+"name": "snd_clone_register",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80ac5070": {
+"name": "g_confxml",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80ace780": {
+"name": "sbuf_clear",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80ace7c0": {
+"name": "sbuf_bcat",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80aced50": {
+"name": "sbuf_done",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80aced60": {
+"name": "sbuf_start_section",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80adb6d0": {
+"name": "ar9300_stop_tx_dma",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80aed430": {
+"name": "pmap_page_init",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80aeefc0": {
+"name": "pmap_activate",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80af9c70": {
+"name": "pmap_is_referenced",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80b096d0": {
+"name": "sys_chflagsat",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80b0b430": {
+"name": "sys_rename",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80b0bba0": {
+"name": "sys_rmdir",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80b19090": {
+"name": "usb_proc_rewakeup",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80b30910": {
+"name": "memmove",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80b31720": {
+"name": "chn_resetbuf",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80b80ee0": {
+"name": "AcpiUtAcquireWriteLock",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80ba4050": {
+"name": "ata_revision2speed",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80c1aad0": {
+"name": "cpu_setregs",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80c1d000": {
+"name": "ptrace_set_pc",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80c1d070": {
+"name": "fill_regs",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80c243d0": {
+"name": "twa_close",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80c2de70": {
+"name": "feeder_matrix_setup",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80c41090": {
+"name": "ifmedia_init",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80c63d70": {
+"name": "cpu_fork_kthread_handler",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80c64630": {
+"name": "AcpiExDoLogicalNumericOp",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80c671f0": {
+"name": "phys_pager_haspage",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80c95590": {
+"name": "usbd_xfer_status",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80cbacf0": {
+"name": "camstatusentrycomp",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80ccada0": {
+"name": "vm_domain_policy_set",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80ce0f30": {
+"name": "sys_mlock",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80cf32f0": {
+"name": "sndbuf_getfreeptr",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80cf3450": {
+"name": "sndbuf_getbufofs",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80cf3520": {
+"name": "sndbuf_updateprevtotal",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80d079d0": {
+"name": "vfs_hash_index",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80d35250": {
+"name": "nvme_ns_get_max_io_xfer_size",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80d35be0": {
+"name": "nvme_ns_destruct",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80d4a770": {
+"name": "rman_set_mapping",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80d4a7d0": {
+"name": "rman_set_rid",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80d5fc90": {
+"name": "ufs_ioctl",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80d80ae0": {
+"name": "AcpiDsPushWalkState",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80dad060": {
+"name": "in6_getlinkifnet",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80db3830": {
+"name": "vm_page_updatefake",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80db3850": {
+"name": "vm_page_free",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80dbb320": {
+"name": "proc_linkup0",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80dc5060": {
+"name": "mpt_pci_shutdown",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80e12100": {
+"name": "ata_default_registers",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80e164c0": {
+"name": "prison_if",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80e612a0": {
+"name": "procdesc_falloc",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80e6fb90": {
+"name": "malo_resume",
+"tier": "A",
+"score": 1.0
+},
+"0xffffffff80eaaec0": {
+"name": "ath_hal_survey_clear",
+"tier": "A",
+"score": 1.0
+}
+}

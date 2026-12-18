@@ -1,0 +1,2612 @@
+{
+ "0xffffffff80c095d0": {
+  "name": "param_json_copyin_and_parse",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "copyin param.json up to 1MiB, parse JSON"
+ },
+ "0xffffffff80c09ca0": {
+  "name": "appmgr_delete_app",
+  "confidence": 0.95,
+  "action": "keep",
+  "why": "string names appmgr_delete_app"
+ },
+ "0xffffffff80c0d830": {
+  "name": "appmgr_run_suspend_resume_eventhandlers",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "invokes app_pre_resume/app_post_suspend eventhandler lists"
+ },
+ "0xffffffff80c13880": {
+  "name": "appswap_set_range_chunk_owner",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "per-2MiB chunk owner table update with swap"
+ },
+ "0xffffffff80c14c60": {
+  "name": "param_json_get_kernel_hex32_prop",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "reads kernel.%s 8-hex-digit string from param.json"
+ },
+ "0xffffffff80c14eb0": {
+  "name": "param_json_get_kernel_size_incr_prop",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "reads %sIncrement 2MiB-multiple size bounded"
+ },
+ "0xffffffff80c150b0": {
+  "name": "app_memory_setup_tmr_regions",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "maps app memory ranges via tmr_region_map ids"
+ },
+ "0xffffffff80c18b90": {
+  "name": "acpi_hw_derive_pci_id",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "walks parents evaluating _ADR, reads PCI cfg"
+ },
+ "0xffffffff80c1d2c0": {
+  "name": "fill_fpregs",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "copies saved xsave fpu state into fpreg struct"
+ },
+ "0xffffffff80c1d560": {
+  "name": "set_fpregs",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "copies fpreg struct into thread save area, mxcsr mask"
+ },
+ "0xffffffff80c1d800": {
+  "name": "get_mcontext",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "fills mcontext from trapframe, GET_MC_CLEAR_RET flag"
+ },
+ "0xffffffff80c1dde0": {
+  "name": "fill_dbregs",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "reads DR0-7 and AMD addr-mask MSRs or pcb"
+ },
+ "0xffffffff80c1e970": {
+  "name": "get_mcontext_select_frame",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "mcontext fill from alt/primary trapframe, no lock"
+ },
+ "0xffffffff80c238d0": {
+  "name": "vfs_kern_mkdir_if_absent",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "namei lookup, then create dir mode 0775"
+ },
+ "0xffffffff80c243f0": {
+  "name": "transactionfs_null_bypass",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "string t_null_bypass"
+ },
+ "0xffffffff80c24620": {
+  "name": "transactionfs_null_lookup",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "lower VOP_LOOKUP then null_nodeget"
+ },
+ "0xffffffff80c248d0": {
+  "name": "transactionfs_null_open",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "string t_null_open sets budget on lower vp"
+ },
+ "0xffffffff80c25390": {
+  "name": "transactionfs_null_vptocnp",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "vhold lower, vn_vptocnp, null_nodeget pattern"
+ },
+ "0xffffffff80c25dd0": {
+  "name": "mp3_init_context_and_submit",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "mp3 register writes and ring frame submit"
+ },
+ "0xffffffff80c27ce0": {
+  "name": "mp3_signal_suspend",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "tells mp3 bootloader to suspend, maps buffer"
+ },
+ "0xffffffff80c2ad60": {
+  "name": "mbuf_chain_clone_fragment_bounded",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "mbuf alloc and pkthdr copy"
+ },
+ "0xffffffff80c2bbf0": {
+  "name": "m_cat",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "append mbuf chain data into trailing space, free"
+ },
+ "0xffffffff80c2ca20": {
+  "name": "m_append",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "copy data into trailing space then new mbufs"
+ },
+ "0xffffffff80c2dea0": {
+  "name": "pfs_dirent_region_init_entries",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unknown matrix init"
+ },
+ "0xffffffff80c2eac0": {
+  "name": "m2bfs_fixup_dinode_rsz_session",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "RszFixup string matches"
+ },
+ "0xffffffff80c2f030": {
+  "name": "vn_io_fault_uiomove_hold_pages",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "uiomove, on EFAULT hold user pages and copy via DMAP"
+ },
+ "0xffffffff80c2f2e0": {
+  "name": "bfs_pio_ctx_create",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "allocates pio context slots, mtx bfs_pio, global list"
+ },
+ "0xffffffff80c30a80": {
+  "name": "m2bfs_poolio_submit_io",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "dispatches m2 read/write with callbacks"
+ },
+ "0xffffffff80c321c0": {
+  "name": "pfs_shared_resource_init",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "init pfs shared caches and locks"
+ },
+ "0xffffffff80c40830": {
+  "name": "proc_vm_flush_sync_child",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear"
+ },
+ "0xffffffff80c41740": {
+  "name": "acpi_ps_execute_method",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "begin method, walk state, native or parse AML"
+ },
+ "0xffffffff80c425f0": {
+  "name": "udpp2p_link_lookup_by_addr_port",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "lookup by addr and port"
+ },
+ "0xffffffff80c428a0": {
+  "name": "udpp2p_link_find_by_addr",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "lookup in pcb by addr"
+ },
+ "0xffffffff80c44900": {
+  "name": "udpp2p_link_lookup_by_ifindex",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "same globals as udpp2p lookups, matches ifindex"
+ },
+ "0xffffffff80c44cc0": {
+  "name": "udpp2p_deliver_to_socket",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "sbappendaddr then sorwakeup on socket"
+ },
+ "0xffffffff80c46940": {
+  "name": "c2i_asn1_integer",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "twos complement decode, V_ASN1_NEG_INTEGER 258"
+ },
+ "0xffffffff80c496c0": {
+  "name": "sys_proc_exchange_name_buf",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "copyinstr new name into proc, copyout old"
+ },
+ "0xffffffff80c4fd60": {
+  "name": "ppr_pfs_vget_sino",
+  "confidence": 0.9,
+  "action": "keep",
+  "why": "string ppr_pfs_vget_sino"
+ },
+ "0xffffffff80c51410": {
+  "name": "pfs_biodone",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "string pfs_biodone bogus pages check"
+ },
+ "0xffffffff80c517a0": {
+  "name": "ppfs_create_flat_path_table_vnode",
+  "confidence": 0.9,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80c51a90": {
+  "name": "bn_blinding_create_param",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "BN blinding with retries, BN_R_NO_INVERSE"
+ },
+ "0xffffffff80c53680": {
+  "name": "icc_send_msg_and_poll_reply",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "send ICC message with retry, poll reply"
+ },
+ "0xffffffff80c555a0": {
+  "name": "icc_dump_history",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "prints ICC history"
+ },
+ "0xffffffff80c559e0": {
+  "name": "icc_dump_port_registers",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "prints ICC message port register state"
+ },
+ "0xffffffff80c573e0": {
+  "name": "g_down_procbody",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "GEOM g_down thread loop"
+ },
+ "0xffffffff80c58660": {
+  "name": "asn1_get_object",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "BER tag/length decode, libressl"
+ },
+ "0xffffffff80c59ef0": {
+  "name": "hid_register_device_slot_type4",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "finds free of 16 slots, allocs, registers"
+ },
+ "0xffffffff80c5a2e0": {
+  "name": "hid_sony_gamepad_validate_request",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "checks Sony VID 0x54C DS4/DualSense PIDs"
+ },
+ "0xffffffff80c5e510": {
+  "name": "unionfs_node_update",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "set upper vp, share lock, rehash un_hash"
+ },
+ "0xffffffff80c5efd0": {
+  "name": "unionfs_copyfile_core",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "64K read/write loop copying lower to upper"
+ },
+ "0xffffffff80c613e0": {
+  "name": "exfatfs_fnode_set_start_cluster",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "sets start cluster, validates, computes size and nclusters"
+ },
+ "0xffffffff80c618b0": {
+  "name": "exfatfs_dirent_fill_timestamps",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "packs exfat timestamps with utc offsets"
+ },
+ "0xffffffff80c67d70": {
+  "name": "nr_namei_walk_path",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "refcounted path walk with dot handling"
+ },
+ "0xffffffff80c69cc0": {
+  "name": "dce_dcp_set_csc_matrix_regs",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "writes CSC coefficient registers"
+ },
+ "0xffffffff80c6b220": {
+  "name": "dce_dcp_get_grph_surface_address_inuse",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80c6b400": {
+  "name": "dce_dcp_set_grph_scaler_regs",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "scaler register writes"
+ },
+ "0xffffffff80c6dbe0": {
+  "name": "gpu_dcu_program_pipe_scaler_and_blend",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "pipe programming"
+ },
+ "0xffffffff80c6ebe0": {
+  "name": "dce_crtc_program_timing_bounds",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "timing register writes"
+ },
+ "0xffffffff80c6f610": {
+  "name": "dce_get_engine_routing_mask",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "reads route reg, matches dwb and wf slots"
+ },
+ "0xffffffff80c70d20": {
+  "name": "dce_dcp_set_window_rects",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "programs two rect regs per dcp"
+ },
+ "0xffffffff80c71000": {
+  "name": "dce_dcp_set_pixel_format_fields",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "decodes format bitfields, NOT IMPLEMENTED panics"
+ },
+ "0xffffffff80c71840": {
+  "name": "vfs_build_abs_path_at",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "getcwd of dirfd plus relative path into sbuf"
+ },
+ "0xffffffff80c73b70": {
+  "name": "hid_virtual_device_create",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "sets Sony vid/pid, allocates device handle"
+ },
+ "0xffffffff80c75e90": {
+  "name": "hid_get_device_info",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "looks up handle, fills app/device info, copyout"
+ },
+ "0xffffffff80c76890": {
+  "name": "hid_read_input_reports_copyout",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "recv objects by mode, copyout 224-byte reports"
+ },
+ "0xffffffff80c77bd0": {
+  "name": "sysctl_ioctl_enumerate_nodes",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear"
+ },
+ "0xffffffff80c7c7b0": {
+  "name": "hid_periodic_flush_and_refresh_ports",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "periodic flush and refresh"
+ },
+ "0xffffffff80c7d9e0": {
+  "name": "raw_input_ext",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "raw cb list match family/proto, sbappendaddr"
+ },
+ "0xffffffff80c8c4c0": {
+  "name": "dpfs2m_nameicb_wait",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "string dpfs2m_nameicb_wait"
+ },
+ "0xffffffff80c8d3d0": {
+  "name": "dpfs2m_host_opendir",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "string dpfs2m_host_opendir"
+ },
+ "0xffffffff80c90230": {
+  "name": "dpfs2m_invalidate_file_reg",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "string dpfs2m_invalidate_file_reg"
+ },
+ "0xffffffff80c91c00": {
+  "name": "bignum_mont_mul_words",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "montgomery multiply with conditional subtract"
+ },
+ "0xffffffff80c95720": {
+  "name": "usbd_pipe_start",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "string usbd_pipe_start"
+ },
+ "0xffffffff80ca6660": {
+  "name": "inp_notify_so_error",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "free route, set so_error, wake socket buffers"
+ },
+ "0xffffffff80ca6850": {
+  "name": "udp_common_ctlinput",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "icmp ctlinput lookup pcb by ports, notify"
+ },
+ "0xffffffff80cabc50": {
+  "name": "in6_lltable_alloc_entry",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "allocates IPv6 llentry after on-network check"
+ },
+ "0xffffffff80cac830": {
+  "name": "rsa_sign",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "RSA err lib, NID_md5_sha1 36-byte, meth rsa_sign hook"
+ },
+ "0xffffffff80cacad0": {
+  "name": "rsa_verify",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "RSA err lib, meth rsa_verify hook, memcmp digest"
+ },
+ "0xffffffff80cad2e0": {
+  "name": "gfx_gc_watchdog_timer_callback",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "gc watchdog timer"
+ },
+ "0xffffffff80cb3540": {
+  "name": "cpufreq_drv_get_current_level",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "device freq, match table entry within 24MHz"
+ },
+ "0xffffffff80cb7d80": {
+  "name": "tmpfs_alloc_file",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "alloc node, dirent with hash, vnode"
+ },
+ "0xffffffff80cb8e90": {
+  "name": "tmpfs_dir_destroy",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "walks dirent tree removing dups and freeing"
+ },
+ "0xffffffff80cba8e0": {
+  "name": "crypto_ex_data_dup",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "libressl ex_data.c dup callbacks"
+ },
+ "0xffffffff80cbaeb0": {
+  "name": "perf_stats_init_counters",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "resets stats counters"
+ },
+ "0xffffffff80cbc570": {
+  "name": "nptprot_suspend_stats_print_line",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "prints nptprot suspend stats line"
+ },
+ "0xffffffff80cbc740": {
+  "name": "stats_print_timing_summary_line",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "prints samples/mean/max/stddev timing"
+ },
+ "0xffffffff80cbee00": {
+  "name": "unionfs_open",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "VOP_OPEN on upper/lower with node status"
+ },
+ "0xffffffff80cbf030": {
+  "name": "unionfs_close",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "VOP_CLOSE upper/lower and status update"
+ },
+ "0xffffffff80cbfa10": {
+  "name": "unionfs_vnop_rename_lower_check",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear unionfs vop"
+ },
+ "0xffffffff80cc0460": {
+  "name": "unionfs_remove",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "EROFS check, whiteout, VOP_REMOVE upper"
+ },
+ "0xffffffff80cc1810": {
+  "name": "unionfs_lock",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "locks lower and upper vnodes with flags"
+ },
+ "0xffffffff80cc1ca0": {
+  "name": "unionfs_advlock",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "copyup, open upper, VOP_ADVLOCK"
+ },
+ "0xffffffff80cc23f0": {
+  "name": "unionfs_deleteextattr",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "extattr open/close switch then delete"
+ },
+ "0xffffffff80cc25d0": {
+  "name": "unionfs_setextattr",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "extattr open/close switch then set with uio"
+ },
+ "0xffffffff80cc3630": {
+  "name": "bufbdflush",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "bdwrite: found ourselves flush"
+ },
+ "0xffffffff80cc46b0": {
+  "name": "buf_pages_getblk_range",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "getblk over block range skipping valid pages"
+ },
+ "0xffffffff80cc5090": {
+  "name": "vfs_busy_pages",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "string vfs_busy_pages"
+ },
+ "0xffffffff80cc6150": {
+  "name": "bdwrite",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "delayed write: bmap, clean pages, bqrelse"
+ },
+ "0xffffffff80cc7280": {
+  "name": "vfs_vmio_invalidate_pages",
+  "confidence": 0.9,
+  "action": "keep",
+  "why": "string vfs_vmio_invalidate"
+ },
+ "0xffffffff80cc7450": {
+  "name": "buf_free",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "losing buffer 1 panic"
+ },
+ "0xffffffff80cc7810": {
+  "name": "bp_unmapped_get_kva",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "GB_NOWAIT_BD and GB_UNMAPPED string, vmem kva alloc"
+ },
+ "0xffffffff80cc7a70": {
+  "name": "getnewbuf",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "bufspace reserve, recycle buf, kva size"
+ },
+ "0xffffffff80cc83b0": {
+  "name": "vfs_vmio_iodone",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "biodone: page disappeared! string"
+ },
+ "0xffffffff80cc8990": {
+  "name": "vfs_bio_clrbuf",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "zero invalid page ranges and set valid bits"
+ },
+ "0xffffffff80cc9000": {
+  "name": "buf_io_context_get_or_create",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "refcounted per-process io context list"
+ },
+ "0xffffffff80cc9470": {
+  "name": "bufspace_daemon",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "bufspace sleep loop with suspend handlers"
+ },
+ "0xffffffff80cca340": {
+  "name": "bufspace_wait",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "newbuf wait, reclaim buffers"
+ },
+ "0xffffffff80ccdd60": {
+  "name": "camera_set_multi_write_register",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "sceCameraSetMultiWriteRegister string"
+ },
+ "0xffffffff80cce6e0": {
+  "name": "camera_dfu_device_detached",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "sceCameraDfuDeviceDetached string"
+ },
+ "0xffffffff80cdae80": {
+  "name": "a53mm_pde_decode_mapping_info",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "decodes cpu/gpu pde into info struct"
+ },
+ "0xffffffff80cdc430": {
+  "name": "a53mm_pt_lookup_pte",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "pte lookup with asserts"
+ },
+ "0xffffffff80ce1790": {
+  "name": "vm_mmap",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "mmap by handle type, device pager"
+ },
+ "0xffffffff80ce2020": {
+  "name": "vm_map_query_region_copyout",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "lookup entry, copyout start/end/prot"
+ },
+ "0xffffffff80ce2e90": {
+  "name": "gpu_vmem_fill_mapping_info",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "fills mapping info"
+ },
+ "0xffffffff80ce44f0": {
+  "name": "proc_query_pmap_root_and_size",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "pid lookup, pmap root and page count copyout"
+ },
+ "0xffffffff80ce94e0": {
+  "name": "dce_gpucore_init_tables",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "dce table init"
+ },
+ "0xffffffff80ced1e0": {
+  "name": "tcp_discardcb",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "stops timers, cc cleanup, hostcache update, sack free"
+ },
+ "0xffffffff80cee620": {
+  "name": "acpi_ns_internalize_name",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "backslash/caret prefixes, uppercase, pad underscore"
+ },
+ "0xffffffff80cef3a0": {
+  "name": "evtimer_link_remove",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "spinlocked link list removal with timer callback"
+ },
+ "0xffffffff80cefaa0": {
+  "name": "hid_register_device_slot_type0",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "free of 16 slots, alloc 0x2750 state"
+ },
+ "0xffffffff80cf05c0": {
+  "name": "hid_type0_submit_request",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "validate handle, call registered submit callback"
+ },
+ "0xffffffff80cf0d50": {
+  "name": "hid_type0_read_ring_reports",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "copies 65-entry ring reports"
+ },
+ "0xffffffff80cf1b70": {
+  "name": "dce_buffer_init_surface_pool",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "dce surface pool init"
+ },
+ "0xffffffff80cf24f0": {
+  "name": "dce_surface_compute_size_align",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "computes surface pitch, size, alignment"
+ },
+ "0xffffffff80cf3080": {
+  "name": "sndbuf_resize",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "blkcnt>=2 blksz>=16, realloc buffers"
+ },
+ "0xffffffff80cf49b0": {
+  "name": "dipsw_write_bitmap",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "writes dipsw bitmap"
+ },
+ "0xffffffff80cf5d40": {
+  "name": "acpi_ex_insert_into_field",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "writes buffer into field datums with masks"
+ },
+ "0xffffffff80cf6000": {
+  "name": "ifnet_event_flags_set_and_wakeup",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "sets per-ifnet event bits, wakes socket"
+ },
+ "0xffffffff80cf76f0": {
+  "name": "tc_init",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "timecounter registration with sysctls"
+ },
+ "0xffffffff80cf92f0": {
+  "name": "tee_invoke_command",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "TEE ring cmd 5 invoke with params copy"
+ },
+ "0xffffffff80cf97f0": {
+  "name": "tee_open_session",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "TEE ring cmd 3 open session"
+ },
+ "0xffffffff80cfb940": {
+  "name": "usbc_ctrl_get_dev_conn_state",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80cfcfc0": {
+  "name": "usbc_icc_send_query_retry",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "retrying ICC query"
+ },
+ "0xffffffff80d00a80": {
+  "name": "hmac_init_ex",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "ipad 0x36/opad 0x5c key setup"
+ },
+ "0xffffffff80d04720": {
+  "name": "dce_ih_dispatch_client_callback",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "looks up IH client entry, calls callback"
+ },
+ "0xffffffff80d05660": {
+  "name": "gbase_ih_ring_init",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "IH ring init"
+ },
+ "0xffffffff80d07c20": {
+  "name": "vfs_hash_insert",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "vfs hash insert with compare callback"
+ },
+ "0xffffffff80d07fe0": {
+  "name": "vfs_hash_changesize",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "rehash v_hashlist into new table"
+ },
+ "0xffffffff80d086f0": {
+  "name": "rtsock_addrmsg",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "RTM_NEWADDR/DELADDR message via netisr"
+ },
+ "0xffffffff80d09470": {
+  "name": "sysctl_iflist_addrs",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "iterates ifnets and ifaddrs packing rt msgs"
+ },
+ "0xffffffff80d09ba0": {
+  "name": "sysctl_ifmalist",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "RTM_NEWMADDR per ifmaddr"
+ },
+ "0xffffffff80d09dd0": {
+  "name": "rtsock_msg_buffer",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "msghdr size by type, sa6_recoverscope copy"
+ },
+ "0xffffffff80d0aec0": {
+  "name": "prison_select_ifaddr_source",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "picks jail-permitted address from ifnet"
+ },
+ "0xffffffff80d0b5f0": {
+  "name": "sys_procctl",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "PROC_* command copyin/copyout sizes"
+ },
+ "0xffffffff80d0b7e0": {
+  "name": "kern_procctl",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "pid/pgid iteration applying procctl op"
+ },
+ "0xffffffff80d0dab0": {
+  "name": "in6_pcblookup_local",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "lport hash lookup with wildcard scoring"
+ },
+ "0xffffffff80d0dff0": {
+  "name": "in6_pcblookup_hash_locked",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "exact then wildcard pcb hash lookup"
+ },
+ "0xffffffff80d0f1e0": {
+  "name": "regmgr_set_string_value",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "entry lookup, strnlen check, set"
+ },
+ "0xffffffff80d0f7a0": {
+  "name": "regmgr_set_binary_value",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "entry lookup then set value"
+ },
+ "0xffffffff80d14bd0": {
+  "name": "region_code_to_id",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "matches 4-char region codes table"
+ },
+ "0xffffffff80d16680": {
+  "name": "regmgr_set_entry_value_internal",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "entry lookup, wait regmgr ready, write value"
+ },
+ "0xffffffff80d16a60": {
+  "name": "pfs_mount_super_root_init",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear hash seeding"
+ },
+ "0xffffffff80d22960": {
+  "name": "ffs_cg_count_free_frags_in_range",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "popcount free bits in cg map range"
+ },
+ "0xffffffff80d29a80": {
+  "name": "ffs_mapsearch",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "ffs_alloccg map corrupted / block not in map"
+ },
+ "0xffffffff80d2b9f0": {
+  "name": "smp_rendezvous_cpus",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "ncpus is 0 with non-zero map, rendezvous setup"
+ },
+ "0xffffffff80d2bc40": {
+  "name": "quiesce_cpus",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "waits per-cpu switch counters to change"
+ },
+ "0xffffffff80d2bf70": {
+  "name": "topo_promote_child",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "moves node to head of siblings, walks up"
+ },
+ "0xffffffff80d2c240": {
+  "name": "topo_analyze",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "counts packages, cores per pkg, threads per core"
+ },
+ "0xffffffff80d2e1c0": {
+  "name": "ufs_build_extent_tree_and_flush_sync",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear encoder"
+ },
+ "0xffffffff80d33290": {
+  "name": "pslink_cdc_attach",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "pslinkCdc_attach string"
+ },
+ "0xffffffff80d33b30": {
+  "name": "crypto_cbc128_decrypt",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "block decrypt then XOR IV, in-place variant"
+ },
+ "0xffffffff80d35050": {
+  "name": "bignum_mont_reduce_words",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "montgomery reduction with conditional subtract"
+ },
+ "0xffffffff80d3bee0": {
+  "name": "hmd_dfu_transition_notify",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80d3ce20": {
+  "name": "hdcp_send_session_cmd_f_auth",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "hdcp mailbox cmd with retries"
+ },
+ "0xffffffff80d3d1c0": {
+  "name": "hdcp_init_display_info",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "hdcp pairing info init"
+ },
+ "0xffffffff80d3def0": {
+  "name": "hmd_copyin_temp_buf_and_process",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "copyin temp buf, queue usb xfer"
+ },
+ "0xffffffff80d40e40": {
+  "name": "hmd_3daudio_detach_teardown",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "usb xfer teardown"
+ },
+ "0xffffffff80d43060": {
+  "name": "hdcp_query_and_log_capabilities",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "logs HDCP caps"
+ },
+ "0xffffffff80d43850": {
+  "name": "hdmi_hdcp_wait_and_dispatch_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "HDCP state wait dispatch"
+ },
+ "0xffffffff80d44370": {
+  "name": "hdmi_control_encryption",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "sceHdmiControlEncryption string"
+ },
+ "0xffffffff80d445e0": {
+  "name": "hdmi_set_hdcp_sequence_1st",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "sceSetHdcpSequence1st string"
+ },
+ "0xffffffff80d45cb0": {
+  "name": "sdma0_load_ucode",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "_loadSdma0Ucode string"
+ },
+ "0xffffffff80d45eb0": {
+  "name": "sdma1_load_ucode",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "_loadSdma1Ucode string"
+ },
+ "0xffffffff80d49000": {
+  "name": "rman_fini",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "removes resources, rm_link, destroys mutex, frees"
+ },
+ "0xffffffff80d4a820": {
+  "name": "acpi_tb_find_table",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "match signature, oem id, oem table id"
+ },
+ "0xffffffff80d4e5a0": {
+  "name": "rtld_initlist_add_objects",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "marks init_scanned, recurses, builds init/fini lists"
+ },
+ "0xffffffff80d4fcb0": {
+  "name": "rtld_relocate_obj_and_dependents",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "relocates object then objects needing it"
+ },
+ "0xffffffff80d50ac0": {
+  "name": "dynlib_load_prx_find_or_create_obj",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "find or load prx object, ref dag"
+ },
+ "0xffffffff80d52430": {
+  "name": "rtld_do_dlsym",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "NID hashed symbol lookup across objects"
+ },
+ "0xffffffff80d52850": {
+  "name": "rtld_symlook_global",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "symlook_global string"
+ },
+ "0xffffffff80d54020": {
+  "name": "dynlib_decode_base64_nid",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "decodes 11-char base64 NID"
+ },
+ "0xffffffff80d54200": {
+  "name": "rtld_bind_lazy_from_user_stack",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "copyin obj handle and reloff, fix jmpslot"
+ },
+ "0xffffffff80d54480": {
+  "name": "rtld_change_relro_protection",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "change_relro_protection string"
+ },
+ "0xffffffff80d54670": {
+  "name": "rtld_obj_parse_sym_nid_lib_mod",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "parses nid#lib#mod symbol name encoding"
+ },
+ "0xffffffff80d549a0": {
+  "name": "rtld_resolve_plt_stub_target",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "copyin jmp* stub bytes, find containing object"
+ },
+ "0xffffffff80d54dc0": {
+  "name": "dynlib_get_lib_or_module_name",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "by handle and id, copyout name string"
+ },
+ "0xffffffff80d56640": {
+  "name": "rtld_unlink_object",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "removes obj from dag and dependents lists"
+ },
+ "0xffffffff80d56c80": {
+  "name": "rtld_relocate_one_object",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "relocate_one_object string"
+ },
+ "0xffffffff80d58c70": {
+  "name": "rtld_obj_reloc_jmpslots",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "obj_reloc_jmpslots string"
+ },
+ "0xffffffff80d59590": {
+  "name": "rtld_symlook_default",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "symlook_default string"
+ },
+ "0xffffffff80d5aa80": {
+  "name": "dynlib_dump_relocations",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "prints r_info/r_offset/st_value table"
+ },
+ "0xffffffff80d5bd20": {
+  "name": "dynlib_load_pfi_data_from_temp_buffer",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80d5bf60": {
+  "name": "bn_sqr",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "bignum square with sqr8/sqr4/karatsuba"
+ },
+ "0xffffffff80d5c740": {
+  "name": "libalias_in_locked",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "inbound alias by IP proto icmp/udp/gre/sctp/tcp"
+ },
+ "0xffffffff80d5c9e0": {
+  "name": "libalias_out_locked",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "outbound alias with private range checks"
+ },
+ "0xffffffff80d5e5c0": {
+  "name": "ufs_itimes_locked",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "updates inode access/modify/change times"
+ },
+ "0xffffffff80d5f120": {
+  "name": "ufs_accessx",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "ufs_accessx ACL error string"
+ },
+ "0xffffffff80d5f370": {
+  "name": "ufs_getattr",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "fills vattr from inode ufs1/ufs2"
+ },
+ "0xffffffff80d63030": {
+  "name": "ufs_chown",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "owner/group change with priv checks"
+ },
+ "0xffffffff80d63250": {
+  "name": "ufs_chmod",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "mode change with ACL and priv checks"
+ },
+ "0xffffffff80d662d0": {
+  "name": "bfs_inode_get_block_map",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "resolves inode L1 block map, alloctype handling"
+ },
+ "0xffffffff80d66520": {
+  "name": "bfs_inode_read_indir_block",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "reads L1/L2 indirect block for fbn"
+ },
+ "0xffffffff80d68260": {
+  "name": "bfs_inode_set_block_address",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "sets block address with promotion"
+ },
+ "0xffffffff80d68500": {
+  "name": "bfs_inode_link_l1_block",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "linkL1 tmpbuf, write nsid1 indirect"
+ },
+ "0xffffffff80d68b40": {
+  "name": "bfs_inode_promote_to_l1",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "inoupg01 promote direct map to L1"
+ },
+ "0xffffffff80d68d50": {
+  "name": "bfs_inode_promote_to_l2",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "inoupg12 promote L1 to L2"
+ },
+ "0xffffffff80d69880": {
+  "name": "bfs_inode_map_extents_iter",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "walks block map entries via callback"
+ },
+ "0xffffffff80d6a850": {
+  "name": "bfs_inode_invalidate_indir_cache",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "flushes and frees cached L1/L2 buffers"
+ },
+ "0xffffffff80d6ebc0": {
+  "name": "bignum_mod_words",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "normalized bignum modular reduction"
+ },
+ "0xffffffff80d6eed0": {
+  "name": "ipmimgr_hdmi_proc_event_dispatch",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear"
+ },
+ "0xffffffff80d6f1c0": {
+  "name": "pslink_queue_build_packet",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "builds controller output report"
+ },
+ "0xffffffff80d6f960": {
+  "name": "pslink_queue_move_lists",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "moves queue lists"
+ },
+ "0xffffffff80d72280": {
+  "name": "cam_periph_unmapmem",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "frees CCB mapped buffers by func code"
+ },
+ "0xffffffff80d72b90": {
+  "name": "passsendccb",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "copyin cdb, mapmem, runccb"
+ },
+ "0xffffffff80d75520": {
+  "name": "wlc_rx_reorder_session_remove",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "stops callouts, frees reorder mbufs"
+ },
+ "0xffffffff80d76200": {
+  "name": "mtkwl_rqd_post_sync",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "string mtkwl_rqd_post_sync"
+ },
+ "0xffffffff80d78810": {
+  "name": "mtwl_cmd_record_dump",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80d78a50": {
+  "name": "mtkwl_attach_ops_and_taskqs",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "ops and locks init"
+ },
+ "0xffffffff80d7b250": {
+  "name": "wlc_sta_send_deauth",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "builds 0xC0 mgmt frame reason 3"
+ },
+ "0xffffffff80d7c470": {
+  "name": "wlan_join_send_auth_req",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "wlan:join:auth string"
+ },
+ "0xffffffff80d7d4f0": {
+  "name": "wlc_parse_assoc_resp_ies",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "parses HT/VHT/ext IEs into state"
+ },
+ "0xffffffff80d7d7a0": {
+  "name": "wlc_parse_ext_ie_block",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "parses nested IE block tag 107"
+ },
+ "0xffffffff80d7fc40": {
+  "name": "mtkwl_ifnet_attach",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "allocates two wlan ifnets with ifmedia"
+ },
+ "0xffffffff80d81710": {
+  "name": "hdmi_modevent",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "module load/unload, dev, kproc, handlers"
+ },
+ "0xffffffff80d82020": {
+  "name": "hdmi_module_init",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "HDMI EMC service init"
+ },
+ "0xffffffff80d82f20": {
+  "name": "if_clone_destroyif",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "if_clones removal and destroy"
+ },
+ "0xffffffff80d83410": {
+  "name": "if_clone_simple",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "allocs cloner, unrhdr, creates minifs, if_clone_event"
+ },
+ "0xffffffff80d83a60": {
+  "name": "ifc_simple_create",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "parses unit, allocates unit, calls create"
+ },
+ "0xffffffff80d851c0": {
+  "name": "kern_json_parse_document",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "kern_json parse with error strings"
+ },
+ "0xffffffff80d87890": {
+  "name": "pfs_dec_sub",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "pfs_dec_sub string, sync crypt request"
+ },
+ "0xffffffff80d87ad0": {
+  "name": "pfs_dec_icv_async_sub",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "pfs_dec_icv_async_sub string"
+ },
+ "0xffffffff80d87cf0": {
+  "name": "pfs_sbl_host_res_crypt_sync",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "pfssbl synchronous crypt request"
+ },
+ "0xffffffff80d887d0": {
+  "name": "pfs_sbl_req_mtx_submit",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "pfssbl request submit"
+ },
+ "0xffffffff80d88b20": {
+  "name": "pfs_sbl_fill_info_blob",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "fills info blob"
+ },
+ "0xffffffff80d88e50": {
+  "name": "pfs_sbl_decrypt_image_blob",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "decrypts image blob"
+ },
+ "0xffffffff80d89440": {
+  "name": "pfs_complete_icv_async",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "compares or copies ICV then calls completion"
+ },
+ "0xffffffff80d899e0": {
+  "name": "aes_encrypt_block_ttable",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "AES t-table encrypt"
+ },
+ "0xffffffff80d8d870": {
+  "name": "hid_device_update_mode_buffers",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "allocates/frees per-mode report buffers"
+ },
+ "0xffffffff80d8f750": {
+  "name": "hid_device_queue_status_report",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "fills report into first free of 8 slots"
+ },
+ "0xffffffff80d91120": {
+  "name": "icc_nvs_kthread_main_loop",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "iccnvs kthread loop"
+ },
+ "0xffffffff80d91570": {
+  "name": "icc_nvs_ipmi_list_drain",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear list drain"
+ },
+ "0xffffffff80d95060": {
+  "name": "ipfw_resize_tables",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "pow2 table count, objhash bitmap swap"
+ },
+ "0xffffffff80d95890": {
+  "name": "ipfw_switch_tables_namespace",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "toggles table sets mode, rebinds rules"
+ },
+ "0xffffffff80d96e80": {
+  "name": "ipfw_table_get_info",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "lookup table by name/number, fill info"
+ },
+ "0xffffffff80d970b0": {
+  "name": "ipfw_dump_table",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "lookup table, export entries"
+ },
+ "0xffffffff80d97450": {
+  "name": "ipfw_manage_table_ent",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "validates tentry list, add/del handler"
+ },
+ "0xffffffff80d976e0": {
+  "name": "ipfw_modify_table",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "lookup table, apply 216-byte request"
+ },
+ "0xffffffff80d987c0": {
+  "name": "pppoe_clone_create",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "alloc softc, ifnet pppoe, sppp_attach"
+ },
+ "0xffffffff80d995d0": {
+  "name": "pppoe_get_mbuf",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "alloc pkthdr mbuf with cluster for len"
+ },
+ "0xffffffff80d9c650": {
+  "name": "uiomove_held_pages",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "holds pages, copyin/copyout per iovec"
+ },
+ "0xffffffff80d9f720": {
+  "name": "camera_handle_lookup",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "slot table lookup by handle"
+ },
+ "0xffffffff80d9fd00": {
+  "name": "camera_handle_table_init",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "slot table init"
+ },
+ "0xffffffff80da0300": {
+  "name": "camera_handle_release",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "slot table release"
+ },
+ "0xffffffff80da3030": {
+  "name": "bn_kronecker",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "Jacobi/Kronecker symbol with tab {0,1,0,-1,...}"
+ },
+ "0xffffffff80da3320": {
+  "name": "cd9660_susp_parse_loop",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "walks directory record system use entries, CE continuation"
+ },
+ "0xffffffff80da5b80": {
+  "name": "dce_taskq_enqueue_wait",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "retries ring push with sleep, timeout log"
+ },
+ "0xffffffff80da90e0": {
+  "name": "sys_aio_suspend",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "copyin aiocb list and timeout, sleep on completion"
+ },
+ "0xffffffff80dac710": {
+  "name": "dbggc_wfdebug_simd_overview_clear",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "clears simd overview state"
+ },
+ "0xffffffff80dac9b0": {
+  "name": "scope6_ioctl",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "SIOCGSCOPE6DEF/SIOCGSCOPE6/SIOCSSCOPE6 handling"
+ },
+ "0xffffffff80daf8c0": {
+  "name": "a53mm_bio_done",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "dequeues bio, notifies completion, frees list"
+ },
+ "0xffffffff80db0770": {
+  "name": "a53mm_input_ring_poll",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "reads va_tail, handles resume opcode entries"
+ },
+ "0xffffffff80db1eb0": {
+  "name": "a53mm_input_ring_restore_app_context",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "app restore context string"
+ },
+ "0xffffffff80db6180": {
+  "name": "vm_page_reclaim_contig_domain",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "scan runs then vm_page_reclaim_run"
+ },
+ "0xffffffff80db7990": {
+  "name": "vm_page_grab",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "vm_page_grab string, busy pages"
+ },
+ "0xffffffff80db8dc0": {
+  "name": "vm_phys_count_kernel_owned_pages",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "counts non-free pages owned by kernel objects"
+ },
+ "0xffffffff80dbcb70": {
+  "name": "thread_suspend_switch",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "Invalid p_suspcount, mi_switch suspend"
+ },
+ "0xffffffff80dbd740": {
+  "name": "tdfind",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "td_hash lookup with move-to-front"
+ },
+ "0xffffffff80dbeec0": {
+  "name": "ppfs_a53io_decrypt_test",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "ppfs_a53io_decrypt_test strings, decrypt block"
+ },
+ "0xffffffff80dbf160": {
+  "name": "ppr_pfs_dec_icv_async_sub",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80dbf420": {
+  "name": "ppr_pfs_enc_sub",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "ppr_pfs_enc_sub string"
+ },
+ "0xffffffff80dbf6a0": {
+  "name": "ppr_pfs_complete_icv_async",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "_complete_icv_async compare/copy ICV"
+ },
+ "0xffffffff80dbf990": {
+  "name": "gc_hqd_program_regs",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "writes GC queue registers with poll"
+ },
+ "0xffffffff80dc8500": {
+  "name": "dbggc_wfdebug_set_sq_address_watch_all",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "sets all SQ address watch regs"
+ },
+ "0xffffffff80dcaaf0": {
+  "name": "pslink_service_v2_controller_bulkin_schedcb",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80dcf0d0": {
+  "name": "smu_wait_ready_poll",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "SMU poll until ready"
+ },
+ "0xffffffff80dcf3d0": {
+  "name": "smu_poll_status_bits",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "SMU mailbox poll"
+ },
+ "0xffffffff80dda940": {
+  "name": "evf_set",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "sets bits, wakes matching waiters with clear modes"
+ },
+ "0xffffffff80ddaee0": {
+  "name": "evf_create",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "evf mtx/cv, copyinstr name, idtable slot"
+ },
+ "0xffffffff80ddf6c0": {
+  "name": "osd_set_reserved",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "osd_set_reserved string"
+ },
+ "0xffffffff80ddff20": {
+  "name": "idle_setup",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "creates SceIdleCpu and SceCompanion threads"
+ },
+ "0xffffffff80de27a0": {
+  "name": "pslink_service_v2_pd_add_device",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "pslinkService_v2Pd_addDevice string"
+ },
+ "0xffffffff80de4ee0": {
+  "name": "hid_parse_input_usage_items",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "maps usage 0x30-0x39 to input slots"
+ },
+ "0xffffffff80de5c60": {
+  "name": "hid_check_report_handle_match",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "checks report id match"
+ },
+ "0xffffffff80de8db0": {
+  "name": "hid_app_controller_update_button_state",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "button state update"
+ },
+ "0xffffffff80dec7f0": {
+  "name": "hid_sony_device_report_gate_check",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "Sony vid/pid checks with timing gate"
+ },
+ "0xffffffff80df53a0": {
+  "name": "hid_sony_set_output_mode",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "programs Sony controller output state"
+ },
+ "0xffffffff80df65c0": {
+  "name": "hid_set_motor_vibration",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "scales two motor values via tables"
+ },
+ "0xffffffff80df6e10": {
+  "name": "hid_set_lightbar_color",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "sets 4-byte output color fields"
+ },
+ "0xffffffff80df9e50": {
+  "name": "hid_set_device_output_param",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "sets per-model output parameter"
+ },
+ "0xffffffff80dfa1a0": {
+  "name": "hid_update_output_enable_state",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "toggles output enable per model"
+ },
+ "0xffffffff80dfaa30": {
+  "name": "ps5_bt_hid_send_report",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "send report and wait"
+ },
+ "0xffffffff80dfad50": {
+  "name": "ps5_bt_hid_wait_report_ack",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "wait for report ack"
+ },
+ "0xffffffff80dfaf40": {
+  "name": "ps5_bt_hid_send_control_request",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "send control request"
+ },
+ "0xffffffff80dfb2c0": {
+  "name": "ps5_bt_hid_wait_report_response",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "wait for response"
+ },
+ "0xffffffff80e00310": {
+  "name": "hid_dualsense_edge_init_profiles",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "PID 0x0E5F stateful init request"
+ },
+ "0xffffffff80e05870": {
+  "name": "hmd2_process_status_report",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "parses hmd2 status, sets dmem policy"
+ },
+ "0xffffffff80e0c5b0": {
+  "name": "hmd2_set_connection_state",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "DISCONNECT/DETACH/ATTACH/CONNECT mbus notify"
+ },
+ "0xffffffff80e0d780": {
+  "name": "hmd2_sensor_read_data",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "hmd2 sensor command"
+ },
+ "0xffffffff80e12b10": {
+  "name": "reaper_abandon_children",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "p_reapsibling relink to parent reaper"
+ },
+ "0xffffffff80e15080": {
+  "name": "proc_to_reap",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "idtype match, What? panic, siginfo fill"
+ },
+ "0xffffffff80e17640": {
+  "name": "sce_sbl_authmgr_read_segment_data_cb",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "_sceSblAuthMgrReadSegmentDataWithCallback page map/copy/unmap"
+ },
+ "0xffffffff80e18540": {
+  "name": "icc_notification_handler",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "icc_notification_handler string"
+ },
+ "0xffffffff80e18d80": {
+  "name": "ampr_event_post_knote",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "pid/fd lookup, kqueue_scan_knotes on event list"
+ },
+ "0xffffffff80e19a90": {
+  "name": "atan",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "fdlibm atan range reduction and polynomial"
+ },
+ "0xffffffff80e1e050": {
+  "name": "lockmgr_sleeplk",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "lockmgr sleepqueue wait with timeout and signals"
+ },
+ "0xffffffff80e1e500": {
+  "name": "lockmgr_printinfo",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "prints lock type state strings"
+ },
+ "0xffffffff80e21c70": {
+  "name": "acpi_alloc_resource",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "reserve/activate resource list entries"
+ },
+ "0xffffffff80e22880": {
+  "name": "acpi_resource_get_crs_and_parse",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear acpi ivar"
+ },
+ "0xffffffff80e259c0": {
+  "name": "hid_send_output_report_async",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "builds report buffer and dispatches"
+ },
+ "0xffffffff80e264d0": {
+  "name": "gc_insert_indirect_buffer",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "gc_insert_indirect_buffer string"
+ },
+ "0xffffffff80e28750": {
+  "name": "tpfs_transaction_detach",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80e2b410": {
+  "name": "ipmi_dump_lock_init_ring",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "dump lock ring init"
+ },
+ "0xffffffff80e2b850": {
+  "name": "ipmi_dump_lock_set_state",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "dump lock state"
+ },
+ "0xffffffff80e2ba40": {
+  "name": "ipmi_dump_lock_release",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "dump lock release"
+ },
+ "0xffffffff80e2cd70": {
+  "name": "ipmi_mgr_get_blocked_ipc_info_locked",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "blocked ipc info copyout"
+ },
+ "0xffffffff80e2d1d0": {
+  "name": "ipmimgr_check_block_time_exceeded",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "block time threshold, records blocked info"
+ },
+ "0xffffffff80e2e310": {
+  "name": "ipmimgr_syscall_put_trace_data",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "syscallPutTraceData string"
+ },
+ "0xffffffff80e2ebe0": {
+  "name": "ipmimgr_encrypt_ipmi_info_for_coredump",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80e2f7f0": {
+  "name": "ipmimgr_add_blocked_ipc_info",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "addBlockedIpcInfo string"
+ },
+ "0xffffffff80e32700": {
+  "name": "msleep_spin_sbt",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "sleepq add, drop spin mutex, wait, relock"
+ },
+ "0xffffffff80e343b0": {
+  "name": "uma_zone_alloc_bucket_items",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear"
+ },
+ "0xffffffff80e34bd0": {
+  "name": "malloc",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "malloc(M_WAITOK) check, large vs uma path"
+ },
+ "0xffffffff80e379d0": {
+  "name": "in_cksumdata",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "ones complement checksum sum over buffer"
+ },
+ "0xffffffff80e382e0": {
+  "name": "mlfs_cache_vnode",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "mlfs_cache_vnode string, hashhead insert/lookup"
+ },
+ "0xffffffff80e393c0": {
+  "name": "acpi_ut_init_globals",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "AcpiUtCreateCaches then init globals"
+ },
+ "0xffffffff80e3a730": {
+  "name": "gpu_vbios_load_and_patch_tables",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "vbios load and patch"
+ },
+ "0xffffffff80e3dc30": {
+  "name": "bt_hid_sony_feature_query_check",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "Sony PID checks, queues BT feature PDU"
+ },
+ "0xffffffff80e413a0": {
+  "name": "gc_check_all_hqd_queues_idle",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "compares queue rptr/wptr regs per pipe"
+ },
+ "0xffffffff80e42040": {
+  "name": "osem_create",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "copyinstr name, osem init, idtable slot"
+ },
+ "0xffffffff80e42d10": {
+  "name": "hv_iommu_dfspm_start",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "hv_iommu_dfspm_start vmmcall loop"
+ },
+ "0xffffffff80e43990": {
+  "name": "hvperf_flush_thread_main",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "SceHvPerfFlush thread"
+ },
+ "0xffffffff80e447c0": {
+  "name": "hid_register_device_slot_type2",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "free of 16 slots, devid type 2"
+ },
+ "0xffffffff80e47180": {
+  "name": "sleepq_catch_signals",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "checks pending signals/stop before sleeping"
+ },
+ "0xffffffff80e49ab0": {
+  "name": "sctp_alias_check_timers",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "expires timer_Q entries, removes assocs"
+ },
+ "0xffffffff80e49d10": {
+  "name": "sctp_alias_tx_abort_error",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "builds SCTP ABORT/ERROR with crc32c"
+ },
+ "0xffffffff80e4a180": {
+  "name": "sctp_alias_rm_assoc",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "RmSctpAssoc string, list_L/list_G unlink"
+ },
+ "0xffffffff80e4a930": {
+  "name": "sctp_alias_add_assoc_global",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "global hash insert replacing dups"
+ },
+ "0xffffffff80e4ab40": {
+  "name": "sctp_alias_add_assoc_local",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "local hash insert replacing dups"
+ },
+ "0xffffffff80e4c3b0": {
+  "name": "mp4_write_c2p_command_v2",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80e4ca20": {
+  "name": "mp4_map_system_page_table_wac_range",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "map system page table string"
+ },
+ "0xffffffff80e4cd50": {
+  "name": "mp4_unmap_system_page_table_wac",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "unmap system page table string"
+ },
+ "0xffffffff80e555f0": {
+  "name": "mp4_queue_exec_pending_raw",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "mp4_queue_exec_pending_raw string"
+ },
+ "0xffffffff80e5b960": {
+  "name": "mp4_coredump_fill_secure_info_record",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "coredump record header plus secure info copy"
+ },
+ "0xffffffff80e5bc20": {
+  "name": "mp4_coredump_build_dram_layout_record",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "record of SMC DRAM layout ranges"
+ },
+ "0xffffffff80e5be10": {
+  "name": "mp4_coredump_build_dram_dump_record",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "records with dumped range data"
+ },
+ "0xffffffff80e5d040": {
+  "name": "mp4_coredump_write_secure_info_section",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "header plus secure info, crashdump write"
+ },
+ "0xffffffff80e5d210": {
+  "name": "mp4_coredump_write_ctx_section",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "header plus ctx buffer, crashdump write"
+ },
+ "0xffffffff80e5e6b0": {
+  "name": "mp4_coredump_build_lz4_record",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "lz4 compressed region record"
+ },
+ "0xffffffff80e5f970": {
+  "name": "sbl_mp4_dump_tlbs",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "dumpTlbs string"
+ },
+ "0xffffffff80e60420": {
+  "name": "dbggc_wfdebug_export_vgprs",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "internal_command_for_export_vgprs string"
+ },
+ "0xffffffff80e62090": {
+  "name": "uvfat_initialize",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "resets cluster chunks and 1024 fnode table"
+ },
+ "0xffffffff80e62270": {
+  "name": "uvfat_get_unused_fnode",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "_GetUnusedFnode string, grab free fnode slot"
+ },
+ "0xffffffff80e62be0": {
+  "name": "nvme_sysctl_initialize_queue",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "num_entries/num_trackers/sq_head oids"
+ },
+ "0xffffffff80e64610": {
+  "name": "sce_rsa3072_verify_blob_signature",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "hash header, RSA 384-byte verify"
+ },
+ "0xffffffff80e64910": {
+  "name": "sce_sbl_decrypt_blob_payload",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "chunked sbl crypt from offset 464, tail xor"
+ },
+ "0xffffffff80e64e50": {
+  "name": "rsa_padding_add_pkcs1_oaep",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "OAEP seed 20, MGF1 masking, RSA err codes"
+ },
+ "0xffffffff80e65b50": {
+  "name": "ipfw_check_frame",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "layer2 mtag, strip ether header, ipfw_chk"
+ },
+ "0xffffffff80e672d0": {
+  "name": "prng_lcg_reseed",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "reseeds LCG params with modular exponent"
+ },
+ "0xffffffff80e6b6f0": {
+  "name": "usb_unconfigure",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "detach ifaces, free fifos, config 255"
+ },
+ "0xffffffff80e6c0d0": {
+  "name": "usbd_set_alt_interface_index",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "frees iface fifos, parse config, SET_INTERFACE"
+ },
+ "0xffffffff80e6d060": {
+  "name": "usb_suspend_resume",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "Suspend/Resume strings, iface device methods"
+ },
+ "0xffffffff80e6e410": {
+  "name": "usbd_set_device_strings",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "vendor/product strings with fallback formats"
+ },
+ "0xffffffff80e70170": {
+  "name": "km_dict_remove",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "hashed name lookup, perm check, unlink, free"
+ },
+ "0xffffffff80e70600": {
+  "name": "ksem_wait",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "fget DTYPE_SEM, timed wait loop"
+ },
+ "0xffffffff80e741e0": {
+  "name": "acpi_battery_device_method_dispatch",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear"
+ },
+ "0xffffffff80e74d50": {
+  "name": "dce_event_dispatch",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "calls registered handlers, posts knotes"
+ },
+ "0xffffffff80e755e0": {
+  "name": "dce_event_register",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "registers dce events"
+ },
+ "0xffffffff80e78040": {
+  "name": "hid_led_sync_evict_stale_handles",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "removes stale handle entries by age"
+ },
+ "0xffffffff80e79ec0": {
+  "name": "gc_config_hw_reset_sequence",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear hw reset sequence"
+ },
+ "0xffffffff80e7b410": {
+  "name": "gc_program_hw_dma_config_block",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear config block"
+ },
+ "0xffffffff80e7bb90": {
+  "name": "bfs_inode_get_container_offset",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "container offset lookup"
+ },
+ "0xffffffff80e7d9c0": {
+  "name": "bfs_container_destroy",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "unbinds ranges, syncs bindings, frees container"
+ },
+ "0xffffffff80e7dc30": {
+  "name": "bfs_container_convert_atom_range",
+  "confidence": 0.65,
+  "action": "keep",
+  "why": "convert atom range"
+ },
+ "0xffffffff80e7fe40": {
+  "name": "bfs_inode_trim_blocks",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "trim blocks"
+ },
+ "0xffffffff80e804c0": {
+  "name": "bfs_inode_extend_tail_block",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "extend tail block"
+ },
+ "0xffffffff80e81660": {
+  "name": "bfs_container_list_teardown_links",
+  "confidence": 0.4,
+  "action": "keep",
+  "why": "tears down linked vnodes list"
+ },
+ "0xffffffff80e81860": {
+  "name": "bfs_container_find_binding_for_inode",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear binding cleanup"
+ },
+ "0xffffffff80e86c40": {
+  "name": "bfs_container_nsid2_lpar_submit_bound",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "submit bound lpar"
+ },
+ "0xffffffff80e87720": {
+  "name": "bfs_container_nsid2_update_size",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "nsid2 update size"
+ },
+ "0xffffffff80e87fb0": {
+  "name": "bfs_container_bind_inode_setup",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "bind inode setup with lpar id"
+ },
+ "0xffffffff80e88990": {
+  "name": "bfs_container_nsid2_lpar_fbn_lookup",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "fbn lookup in nsid2 binding"
+ },
+ "0xffffffff80e89130": {
+  "name": "bfs_inode_count_blocks",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "count blocks string, fills stat sizes"
+ },
+ "0xffffffff80e8c9b0": {
+  "name": "bfs_blob_resize_indir_blocks",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "num_indirs limit, reserve/release blocks"
+ },
+ "0xffffffff80e8f750": {
+  "name": "bfs_container_attr_apply_delta",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "container attr delta"
+ },
+ "0xffffffff80e90990": {
+  "name": "bfs_container_target_info_update",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "target info update"
+ },
+ "0xffffffff80e93860": {
+  "name": "bfs_inode_nsid2_write_prepare_gc",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "nsid2 write prepare"
+ },
+ "0xffffffff80e93c80": {
+  "name": "bfs_container_nsid_lpar_submit_src_boundary",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "src boundary submit"
+ },
+ "0xffffffff80e94010": {
+  "name": "bfs_container_nsid_lpar_resolve_fbn_range",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "resolve fbn range"
+ },
+ "0xffffffff80e94290": {
+  "name": "hardclock",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "per-cpu ticks, itimer virtual/prof, tc tick"
+ },
+ "0xffffffff80ea8a70": {
+  "name": "camera_ov_set_saturation",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "sceCameraOVSetSaturation string"
+ },
+ "0xffffffff80ea8c80": {
+  "name": "camera_ov_set_hue",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "sceCameraOVSetHue string"
+ },
+ "0xffffffff80eaa5e0": {
+  "name": "camera_ov_set_flip_mirror",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "sceCameraOVSetflipMirror string"
+ },
+ "0xffffffff80eae890": {
+  "name": "ccp_comm_verify_hdr",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "80021010 service cmd 2 verify_hdr"
+ },
+ "0xffffffff80eaeb80": {
+  "name": "ccp_comm_rel",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "80021010 service cmd 3 rel"
+ },
+ "0xffffffff80eb0000": {
+  "name": "ipq_reuse",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "trylock other buckets, free oldest ipq"
+ },
+ "0xffffffff80eb1650": {
+  "name": "udf_search_tracks",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "udf_search_tracks sanity string"
+ },
+ "0xffffffff80eb1ca0": {
+  "name": "udf_retrieve_lvint",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "walks LVID extents (tag 9) chain"
+ },
+ "0xffffffff80eb1eb0": {
+  "name": "udf_extattr_search_intern",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "ext attr header tag 262 checksum and crc"
+ },
+ "0xffffffff80eb2930": {
+  "name": "udf_read_rootdirs",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80eb2eb0": {
+  "name": "udf_lookup_name_in_dir",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "dir fid scan comparing names, dot handling"
+ },
+ "0xffffffff80eb42f0": {
+  "name": "ajm_codec_register_codec",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "codec_loader register codec"
+ },
+ "0xffffffff80eb55b0": {
+  "name": "sce_deci_fpd_vblank_alloc_slot",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "per-app slot alloc unclear"
+ },
+ "0xffffffff80eb59f0": {
+  "name": "sce_deci_fpd_vblank_copyout_info",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "copyout info unclear"
+ },
+ "0xffffffff80eb5df0": {
+  "name": "hdcp22_sce_deci_fpd_flip_process",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "flip process unclear"
+ },
+ "0xffffffff80ebbdd0": {
+  "name": "dyn_update_proto_state",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "ipfw dyn TCP flags, ack tracking, lifetimes"
+ },
+ "0xffffffff80ebe8a0": {
+  "name": "ipfw_dump_states",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "exports dyn ipv4/ipv6/parent states to buffer"
+ },
+ "0xffffffff80ebed50": {
+  "name": "ipfw_dyn_init",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "IPFW dynamic states zones and defaults"
+ },
+ "0xffffffff80ec2440": {
+  "name": "bn_compute_wnaf",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "windowed NAF digit generation"
+ },
+ "0xffffffff80ec6700": {
+  "name": "gc_suspend_request_handle",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "gc suspend request"
+ },
+ "0xffffffff80ec77e0": {
+  "name": "sbl_svc_80021017_get_status",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "spawns 80021017 service cmd 1, copies 16 bytes"
+ },
+ "0xffffffff80ec8250": {
+  "name": "mdbg_copyout_proc_list_entry",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "pid debug ctx list entry copyout"
+ },
+ "0xffffffff80eca360": {
+  "name": "mdbg_set_hw_watchpoint",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "programs DR address/len/rw bits"
+ },
+ "0xffffffff80ecaf80": {
+  "name": "orbis_mdbg_wait_debug_subsystem_suspend",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80ecb1b0": {
+  "name": "orbis_mdbg_stop_process",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "string matches"
+ },
+ "0xffffffff80ecb700": {
+  "name": "orbis_mdbg_set_stop_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "sets stop state"
+ },
+ "0xffffffff80ecc0b0": {
+  "name": "mdbg_process_suspend_launch_debughandler",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "launching debughandler string"
+ },
+ "0xffffffff80ecc350": {
+  "name": "mdbg_copyout_event_log_list",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "copies 60-byte debug log entries"
+ },
+ "0xffffffff80ecc520": {
+  "name": "mdbg_copyout_process_string_data",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "copyout process string data"
+ },
+ "0xffffffff80eccd70": {
+  "name": "mdbg_process_suspend_ph",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "suspend phase handler"
+ },
+ "0xffffffff80ecd200": {
+  "name": "mdbg_get_proc_area_info",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "Sce.PSM/Sce.Debug area info by id"
+ },
+ "0xffffffff80ed13f0": {
+  "name": "vfs_path_find_existing_parent",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "walks path components back via namei"
+ },
+ "0xffffffff80ed3b50": {
+  "name": "usb_ref_device",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "refs usb bus/device/iface for cdev access"
+ },
+ "0xffffffff80ed4c70": {
+  "name": "scsi_error_action",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "sense to action code mapping"
+ },
+ "0xffffffff80ed5970": {
+  "name": "scsi_sense_sks_sbuf",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "sense key specific progress/retry/field text"
+ },
+ "0xffffffff80ed8670": {
+  "name": "udf_vget",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "vfs_hash, alloc vnode, load udf node"
+ },
+ "0xffffffff80eda960": {
+  "name": "bfs_superblock_sync",
+  "confidence": 0.8,
+  "action": "keep",
+  "why": "superblock sync string"
+ },
+ "0xffffffff80edb650": {
+  "name": "bfs_nsid1_release_blocks",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "NSID1 blocks_used underflow, bitmap free"
+ },
+ "0xffffffff80edcee0": {
+  "name": "bfs_vfs_sync",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "syncs mount vnodes, fbc sync, m2 flush"
+ },
+ "0xffffffff80edd100": {
+  "name": "bfs_vfsops_read_superblock",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "superblock magic checks"
+ },
+ "0xffffffff80edd500": {
+  "name": "bfs_dino_reserve_blocks",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "dino fbn reserve"
+ },
+ "0xffffffff80edd970": {
+  "name": "process_suspend_resume_handlers_deregister",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "deregisters process_suspend/resume eventhandlers"
+ },
+ "0xffffffff80ee04b0": {
+  "name": "syscallret_ptrace_stops",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "stop-at-fork and syscall-exit ptracestop"
+ },
+ "0xffffffff80ee0d40": {
+  "name": "sceregmgr_drv_load_firmware",
+  "confidence": 0.3,
+  "action": "keep",
+  "why": "unclear nvs load"
+ },
+ "0xffffffff80ee4d90": {
+  "name": "ajm_suspend_system_suspend_phase1",
+  "confidence": 0.85,
+  "action": "keep",
+  "why": "ajmSuspendSystemSuspendPhase1 string"
+ },
+ "0xffffffff80ee5040": {
+  "name": "ajm_suspend_system_resume_phase1",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "ajmSuspendSystemResumePhase1 string"
+ }
+}

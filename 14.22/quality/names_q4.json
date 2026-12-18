@@ -1,0 +1,1424 @@
+{
+ "0xffffffff80c81700": {
+  "name": "dpfs2m_vnops_lookup_ino",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80c8db40": {
+  "name": "dpfs2m_construct_file",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80c98c90": {
+  "name": "montgomery_bignum_tcp_input_handler",
+  "confidence": 0.25,
+  "action": "rename",
+  "why": "calls montgomery mul/sqr and tcp_input"
+ },
+ "0xffffffff80c9f120": {
+  "name": "bignum_mul_karatsuba_or_schoolbook_umul128",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ca11d0": {
+  "name": "bignum_sqr_montgomery_mont_umul128",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ca3ac0": {
+  "name": "tcp_input_segment_process",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ca7670": {
+  "name": "pru_send_ioctl_dispatch_with_mbuf_copyin",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ca8410": {
+  "name": "in6_ioctl_ifaddr_dispatch",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ca8f90": {
+  "name": "in6_ifaddr_add_addr_validate_and_link",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cafd80": {
+  "name": "ipmimgr_send_invoke_sync_method_cmd",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cb0a20": {
+  "name": "ipmimgr_receive_invoke_sync_method_res",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cb1740": {
+  "name": "ipmimgr_syscall_send_invoke_sync_method_res",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cb2b50": {
+  "name": "uiomove_copyout_wrapper",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "thin wrapper over uaccess_copyout_user_buf"
+ },
+ "0xffffffff80cb33f0": {
+  "name": "acpi_px_set",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cb4070": {
+  "name": "bignum_mul_n",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cb5a10": {
+  "name": "empty_stub_first",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80cb5a20": {
+  "name": "empty_stub_second",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80cb5a30": {
+  "name": "empty_stub_third",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80cb5a40": {
+  "name": "empty_stub_fourth",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80cb5a50": {
+  "name": "empty_stub_fifth",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80cb5a60": {
+  "name": "empty_stub_sixth",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80cb5a70": {
+  "name": "empty_stub_seventh",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80cb5a80": {
+  "name": "empty_stub_eighth",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80cb5aa0": {
+  "name": "empty_stub_ninth",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80cb5ab0": {
+  "name": "empty_stub_tenth",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80cb5ac0": {
+  "name": "empty_stub_eleventh",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80cbf960": {
+  "name": "unionfs_vnop_getextattr_lower",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "hex suffix stripped, lower getattr path"
+ },
+ "0xffffffff80cc0770": {
+  "name": "unionfs_get_blksize",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "string unionfs_get_blksize in body"
+ },
+ "0xffffffff80cc4110": {
+  "name": "bufshutdown",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cc4940": {
+  "name": "getblk",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cc6430": {
+  "name": "vfs_bqrelse",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cc6950": {
+  "name": "allocbuf",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cc9ba0": {
+  "name": "buf_daemon",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cc9f70": {
+  "name": "buf_daemon_suspend_sync_handler",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "hex suffix stripped, suspend sync handler"
+ },
+ "0xffffffff80ccb780": {
+  "name": "inet_ntop",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cdd540": {
+  "name": "a53mm_page_table_check_pte_all",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cde1c0": {
+  "name": "a53mm_page_table_map_range_checked",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "hex suffix stripped, checked map wrapper"
+ },
+ "0xffffffff80ce0f30": {
+  "name": "sys_mlock",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ce82f0": {
+  "name": "unionfs_vop_getattr_dispatch",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "hex suffix stripped, vop dispatch wrapper"
+ },
+ "0xffffffff80ce83e0": {
+  "name": "unionfs_vop_setattr_dispatch",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "hex suffix stripped, vop dispatch wrapper"
+ },
+ "0xffffffff80ce8610": {
+  "name": "unionfs_vop_access_dispatch",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "hex suffix stripped, vop dispatch wrapper"
+ },
+ "0xffffffff80ce9950": {
+  "name": "unionfs_vfsops_mount",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cea8f0": {
+  "name": "unionfs_vfsops_stub_return_eopnotsupp_first",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "returns 45 EOPNOTSUPP, ordinal distinguishes"
+ },
+ "0xffffffff80cea900": {
+  "name": "unionfs_vfsops_stub_return_eopnotsupp_second",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "returns 45 EOPNOTSUPP, ordinal distinguishes"
+ },
+ "0xffffffff80ceb5f0": {
+  "name": "tcp_init",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cebda0": {
+  "name": "tcp_output_send_segment",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cee5d0": {
+  "name": "acpi_ns_validate_local_object_type",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "validates object type, AcpiWarning path"
+ },
+ "0xffffffff80cf4c00": {
+  "name": "dipsw_init",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cf80d0": {
+  "name": "pps_ioctl",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80cfd940": {
+  "name": "usbc_module_init",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d04ee0": {
+  "name": "dce_ih_init",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d052f0": {
+  "name": "dce_ih_fini",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d0a0b0": {
+  "name": "route_output",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d0d090": {
+  "name": "fp_ilogb",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d0f780": {
+  "name": "regmgr_set_value_copyout_wrapper",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "thin wrapper over regmgr_set_value_dispatch copyout"
+ },
+ "0xffffffff80d103d0": {
+  "name": "regmgr_set_optimization_mode",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "hex suffix stripped, encoded dispatch"
+ },
+ "0xffffffff80d10450": {
+  "name": "regmgr_noop",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d113b0": {
+  "name": "sceRegMgrFfsMountAndRestore",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d13070": {
+  "name": "sceRegMgrLoadRegcontDb",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d14f90": {
+  "name": "sbl_dispatch_service_request",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d181d0": {
+  "name": "sceDeciFpd_ioctl_dispatch",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d1a270": {
+  "name": "kern_cmdline_parse_key_values",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d1da70": {
+  "name": "ffs_realloccg",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d1fe80": {
+  "name": "ffs_node_alloc_cg",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "calls ffs_nodealloccg and block coloring helpers"
+ },
+ "0xffffffff80d22d60": {
+  "name": "ffs_block_coloring_get_entry_checked_load",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "loads entry, recounts, bdwrite release"
+ },
+ "0xffffffff80d24430": {
+  "name": "ffs_cg_recount_or_fixup_blocks",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d25e70": {
+  "name": "ffs_block_coloring_read_cg_entry",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "reads cg buffer, popcnt recount check"
+ },
+ "0xffffffff80d26660": {
+  "name": "ffs_block_coloring_load_storage",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d27510": {
+  "name": "ffs_block_coloring_alloc_metanode",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d2b9e0": {
+  "name": "noop_stub_ffs_area",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "empty void stub near ffs code"
+ },
+ "0xffffffff80d2c680": {
+  "name": "ufs_fsck_report_lost_blocks_and_nfsv4_acl_warn",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "strings show lost-blocks and ACL warnings"
+ },
+ "0xffffffff80d2eb90": {
+  "name": "kernel_range_region_mask_check",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "decomp is return-zero stub only"
+ },
+ "0xffffffff80d2f940": {
+  "name": "return_zero_stub_first",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "returns zero stub, ordinal distinguishes"
+ },
+ "0xffffffff80d2f990": {
+  "name": "return_zero_stub_second",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "returns zero stub, ordinal distinguishes"
+ },
+ "0xffffffff80d2f9b0": {
+  "name": "return_zero_stub_third",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "returns zero stub, ordinal distinguishes"
+ },
+ "0xffffffff80d2f9d0": {
+  "name": "return_zero_stub_fourth",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "returns zero stub, ordinal distinguishes"
+ },
+ "0xffffffff80d34590": {
+  "name": "looutput",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d41cc0": {
+  "name": "hdmi_hdcp_ake_session_handler",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d44a60": {
+  "name": "hdmi_hdcp_set_mode_cached",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "skips if mode unchanged, then set/audio reconfig"
+ },
+ "0xffffffff80d48ad0": {
+  "name": "rman_init",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d4b4f0": {
+  "name": "rtld_calloc",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d4b5e0": {
+  "name": "dynlib_proc_load_object_with_relocation_check",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d4ca50": {
+  "name": "rtld_load_object_common",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d4e770": {
+  "name": "rtld_post_load_finalize_proc",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d51700": {
+  "name": "rtld_check_copy_relocations",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d52eb0": {
+  "name": "obj_get_str",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d53600": {
+  "name": "rtld_scan_copy_relocations",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "scans rela entries reporting COPY relocations"
+ },
+ "0xffffffff80d53680": {
+  "name": "rtld_noop",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d56bf0": {
+  "name": "rtld_change_relro_protection",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "hex suffix stripped, RELRO protect via vm_map"
+ },
+ "0xffffffff80d56f10": {
+  "name": "rtld_relocate_object_rela_entries",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d59460": {
+  "name": "rtld_obj_get_strtab_string_checked",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "bounds-checked strtab lookup with strchr"
+ },
+ "0xffffffff80d59ec0": {
+  "name": "sceKernelLookupSymbolInStrtabByOffset",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d5afe0": {
+  "name": "dynlib_preprocess_dt_entries",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d5f5d0": {
+  "name": "ufs_access_check_perms",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "hex suffix stripped, permission vop paths"
+ },
+ "0xffffffff80d5fc90": {
+  "name": "ufs_ioctl_via_path_lookup",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "thin ioctl wrapper via vn_nsfs_path_lookup"
+ },
+ "0xffffffff80d5fdf0": {
+  "name": "ufs_link",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d60020": {
+  "name": "ufs_rename",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d617b0": {
+  "name": "ufs_mkdir",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d62050": {
+  "name": "ufs_rmdir",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d64360": {
+  "name": "qpi_attach",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d66760": {
+  "name": "ufs_indir_set_block_range",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d671c0": {
+  "name": "ufs_indir_release_range_writeback",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d69b20": {
+  "name": "ufs_inode_grow_indirect_blocks",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d6cea0": {
+  "name": "rip6_send",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d76650": {
+  "name": "wlan_netevent_dispatch",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d79090": {
+  "name": "wlc_sta_reset_state_init",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d7ddb0": {
+  "name": "mtkwl_ctrl_thread_main",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d7eb10": {
+  "name": "mtkwl_async_thread_main",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d80ed0": {
+  "name": "isnan_float",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d85450": {
+  "name": "kern_json_parse_value",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d8b000": {
+  "name": "pfs_parse_ioctl_entries",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d92560": {
+  "name": "ipmimgr_raise_exception",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "hex suffix stripped, _ipmimgrRaiseException string"
+ },
+ "0xffffffff80d935c0": {
+  "name": "auth_mgr_session_resume_block_handler",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d98b40": {
+  "name": "pppoe_ioctl",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80d9c4f0": {
+  "name": "dce_rb_init",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80da35d0": {
+  "name": "dce_otg_set_drr_range",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "hex suffix stripped, DRR range string"
+ },
+ "0xffffffff80daad40": {
+  "name": "tailq_pop_free_entry_under_limit",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "unlinks tailq entry under count limit, mutex flag"
+ },
+ "0xffffffff80dab450": {
+  "name": "list_detach_entry_lock_sx",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "detaches list entry then sx_xlocks it"
+ },
+ "0xffffffff80dab5f0": {
+  "name": "user_copyin_160_wrapper",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "copyin wrapper fixed 0xA0 size"
+ },
+ "0xffffffff80dab630": {
+  "name": "fd_file_get_at_offset56",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "returns fd_get_file of field at +56"
+ },
+ "0xffffffff80dab640": {
+  "name": "fd_file_get_at_offset64",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "returns fd_get_file of field at +64"
+ },
+ "0xffffffff80dab650": {
+  "name": "store_user_word_field56",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "suword store to field at +56"
+ },
+ "0xffffffff80dab660": {
+  "name": "store_user_word_field64",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "suword store to field at +64"
+ },
+ "0xffffffff80dab670": {
+  "name": "store_user_word_field72",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "suword store to field at +72"
+ },
+ "0xffffffff80dab680": {
+  "name": "suword_user_store_direct",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "direct forward to suword_user_store"
+ },
+ "0xffffffff80dab690": {
+  "name": "calc_buffer_size_by_flag",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "returns 24 plus 8 when arg >=2"
+ },
+ "0xffffffff80dab6b0": {
+  "name": "build_pair_command_descriptor",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "builds 0x18/0x20 command descriptor by mode"
+ },
+ "0xffffffff80dab7e0": {
+  "name": "build_single_command_descriptor",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "fills fixed command descriptor constants"
+ },
+ "0xffffffff80dab820": {
+  "name": "get_command_descriptor_size24",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "returns constant 24 descriptor size"
+ },
+ "0xffffffff80dab830": {
+  "name": "vfs_vop_control_dispatch",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "wraps vfs_vop_cntl_dispatch_wrap"
+ },
+ "0xffffffff80dafc00": {
+  "name": "a53mm_input_ring_init",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "hex suffix stripped, input ring init/reset/submit"
+ },
+ "0xffffffff80db26d0": {
+  "name": "vm_page_free_queue_scan_and_blacklist",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80dba030": {
+  "name": "mp1_smu_dpm_clk_query_state",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80dbc010": {
+  "name": "thread_exit",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80dc48b0": {
+  "name": "acpi_cmbat_get_bif",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "hex suffix stripped, cmbatt BIF getter"
+ },
+ "0xffffffff80dc9690": {
+  "name": "pslink_service_v2_controller_data_pull_cb",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80dcafd0": {
+  "name": "pslink_service_v2_controller_cb_handler_dispatch",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case of cbHdlr dispatch, string matches"
+ },
+ "0xffffffff80dce510": {
+  "name": "copyout_wrapper_first",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "thin uaccess_copyout wrapper, ordinal distinguishes"
+ },
+ "0xffffffff80dcefd0": {
+  "name": "copyout_wrapper_second",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "thin uaccess_copyout wrapper, ordinal distinguishes"
+ },
+ "0xffffffff80dd0690": {
+  "name": "ucred_fifo_enqueue_entry",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "inserts entry into ucred fifo"
+ },
+ "0xffffffff80dd6700": {
+  "name": "ucred_fifo_process_multi_entry",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "_fc suffix stripped, processes fifo entries"
+ },
+ "0xffffffff80ddbda0": {
+  "name": "devpfs_ugen_fifo_ioctl_dispatch",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ddcd50": {
+  "name": "devpfs_ugen_fifo_ioctl_control",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ddf340": {
+  "name": "do_osd_del",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ddf910": {
+  "name": "osd_get",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ddfae0": {
+  "name": "osd_exit",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80de0fe0": {
+  "name": "pslink_service_v2_pd_process_request_locked",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case, v2Pd processRequest locked string"
+ },
+ "0xffffffff80de6490": {
+  "name": "hid_app_controller_input_report_handler",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80decbc0": {
+  "name": "net_wlan_rx_channel_schedule",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80defa30": {
+  "name": "gpu_dmem_process_pending_events",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80df2830": {
+  "name": "sceKernelDoTransfer_core",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80df4320": {
+  "name": "aeolia_sc_handle_link_state_change",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e00ae0": {
+  "name": "hmd2_handle_hid_report_dispatch",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e069d0": {
+  "name": "gpu_pm4_mark_stall_wrap_tile_dirty",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e13100": {
+  "name": "proc_exit_init_died_sigexit",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e15a40": {
+  "name": "proc_refcount_acquire",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "hex suffix stripped, mutex refcount acquire"
+ },
+ "0xffffffff80e164c0": {
+  "name": "prison_if",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e18c68": {
+  "name": "ampr_event_assert_mutex_locked_panic",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "hex suffix stripped, mutex assert string"
+ },
+ "0xffffffff80e1d4e0": {
+  "name": "__lockmgr_args",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e1ef40": {
+  "name": "power_get_device_name_or_unknown",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e207f0": {
+  "name": "acpi_avoid",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e297e0": {
+  "name": "vfs_export",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e29f20": {
+  "name": "smi_cl45_transfer",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "hex suffix stripped, CL45 transfer strings"
+ },
+ "0xffffffff80e2d610": {
+  "name": "kern_sched_ipc_block_wait",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e30ee0": {
+  "name": "sha256_transform_block",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "hex suffix stripped, SHA256 block transform"
+ },
+ "0xffffffff80e32bc0": {
+  "name": "setrunnable",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e33410": {
+  "name": "pfs_format_init",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e39670": {
+  "name": "init_TSC",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e3e6b0": {
+  "name": "scf_process_model_config_buf",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e3f700": {
+  "name": "ngbe_ctrl_process_survey_frames",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e44a00": {
+  "name": "hid_pswhs_return_true",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "hex suffix stripped, returns 1"
+ },
+ "0xffffffff80e48690": {
+  "name": "sctp_nat_process_packet",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e52840": {
+  "name": "mp4_ipmi_process_dma_queue_entries",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e53a60": {
+  "name": "mp4_coredump_write_mbox_request",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e675e0": {
+  "name": "void_noop_stub_first",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80e67620": {
+  "name": "void_noop_stub_second",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80e67630": {
+  "name": "void_noop_stub_third",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80e67640": {
+  "name": "void_noop_stub_fourth",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80e67650": {
+  "name": "void_noop_stub_fifth",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80e686d0": {
+  "name": "scec_dcn_mode_set",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e6c850": {
+  "name": "usb_detach_all_devices_e6c850",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e6d400": {
+  "name": "usb_device_attach_setup",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e6ec80": {
+  "name": "usb_devinfo",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e6fb90": {
+  "name": "malo_resume_gfx_quiesce_reset",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "thin wrapper quiesce/reset via gfx queue"
+ },
+ "0xffffffff80e76fa0": {
+  "name": "sbs_ctx_return_zero_first",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "returns zero stub, ordinal distinguishes"
+ },
+ "0xffffffff80e76fb0": {
+  "name": "sbs_ctx_return_zero_second",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "returns zero stub, ordinal distinguishes"
+ },
+ "0xffffffff80e77160": {
+  "name": "sbs_clock_update_sync_state",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e78f30": {
+  "name": "sx_xlock",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e79700": {
+  "name": "sx_sunlock",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e798b0": {
+  "name": "sx_xunlock",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e81aa0": {
+  "name": "bfs_container_commit_naps_shadow",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e85580": {
+  "name": "bfs_inode_sync_region_mapping",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e86180": {
+  "name": "bfs_container_bind_blocks",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e89850": {
+  "name": "bfs_container_nsid1_nsid2_copy_file",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e8a240": {
+  "name": "bfs_vnode_io_strategy_dispatch",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e8adc0": {
+  "name": "bfs_nsid2_lpar_sync_read",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "bfs nsid2 lpar sync read callees"
+ },
+ "0xffffffff80e8d3f0": {
+  "name": "bfs_bound_nsid2_read_uio",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "bfs prefix added, bound nsid2 uio read"
+ },
+ "0xffffffff80e91dc0": {
+  "name": "bfs_container_write_atoms",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e92d30": {
+  "name": "bfs_inode_nsid2_write_setup",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80e93ab0": {
+  "name": "bfs_lpar_activate_src_dst_pair",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "activates src/dst LPAR pair strings"
+ },
+ "0xffffffff80e93bb0": {
+  "name": "bfs_lpar_deactivate_src_dst_pair",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "deactivates src/dst LPAR pair strings"
+ },
+ "0xffffffff80e973e0": {
+  "name": "camera_sensor_init_lens_setting",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ea13e0": {
+  "name": "camera_audio_codec_init_ak5704",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ea3290": {
+  "name": "camera_ov_set_isp_gamma_table",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ea58b0": {
+  "name": "camera_ov_set_gamma",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80eaaee0": {
+  "name": "vcn_decode_block_coeffs",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80eac560": {
+  "name": "gpu_dcb_copy_vertex_attributes",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "memmove attributes via vcn scan order"
+ },
+ "0xffffffff80eaf100": {
+  "name": "tty_info",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80eba610": {
+  "name": "rootmount_parse_directive_script",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ebc590": {
+  "name": "ipfw_dyn_lookup_or_create",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ebdb30": {
+  "name": "ipfw_dyn_state_free_entry",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "frees hash entry and ipfw counter"
+ },
+ "0xffffffff80ebf5b0": {
+  "name": "ipfw_dyn_state_list_cleanup",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "unlinks entries, frees ipfw counters"
+ },
+ "0xffffffff80ec1550": {
+  "name": "geom_ctl_part_resize_partition",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ec27a0": {
+  "name": "gctl_error",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ec3a20": {
+  "name": "sce_deci_fpd_ioctl_gc_reg_dispatch",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "GC register shadow ioctl copyin path"
+ },
+ "0xffffffff80ec55d0": {
+  "name": "mtkwl_wlc_fw_download_sections",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ec8040": {
+  "name": "get_kernel_va_end_wrapper",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "thin wrapper over pmap_kernel_va_end_get"
+ },
+ "0xffffffff80ec8440": {
+  "name": "sys_copyout_wrapper",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "hex suffix stripped, uaccess_copyout wrapper"
+ },
+ "0xffffffff80ecdbf0": {
+  "name": "dbg_thread_command_dispatch",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ed3580": {
+  "name": "usb_fifo_free_buffers_thin_wrapper",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "thin wrapper over usb_fifo_free_buffers"
+ },
+ "0xffffffff80edab60": {
+  "name": "bfs_ip_iget",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80edd8b0": {
+  "name": "noop_stub_first",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80edd8c0": {
+  "name": "noop_stub_second",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80edd910": {
+  "name": "noop_stub_third",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80edd920": {
+  "name": "noop_stub_fourth",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80edd930": {
+  "name": "noop_stub_fifth",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80edd940": {
+  "name": "noop_stub_sixth",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80edd950": {
+  "name": "noop_stub_seventh",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80edd960": {
+  "name": "noop_stub_eighth",
+  "confidence": 0.95,
+  "action": "rename",
+  "why": "empty void stub, ordinal distinguishes"
+ },
+ "0xffffffff80edf270": {
+  "name": "proc_fork_create",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ee1f30": {
+  "name": "icc_fan_servo_unsupported_first",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "returns Sony unsupported error code"
+ },
+ "0xffffffff80ee1f40": {
+  "name": "icc_fan_servo_unsupported_second",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "returns Sony unsupported error code"
+ },
+ "0xffffffff80ee1f50": {
+  "name": "icc_fan_servo_unsupported_third",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "returns Sony unsupported error code"
+ },
+ "0xffffffff80ee1f60": {
+  "name": "icc_fan_servo_unsupported_fourth",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "returns Sony unsupported error code"
+ },
+ "0xffffffff80ee5b30": {
+  "name": "md5_update",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ },
+ "0xffffffff80ee5bf0": {
+  "name": "md5_transform_block",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "hex suffix stripped, MD5 block transform"
+ },
+ "0xffffffff80ee6460": {
+  "name": "md5_final",
+  "confidence": 0.75,
+  "action": "keep",
+  "why": "current name accurate and descriptive"
+ }
+}

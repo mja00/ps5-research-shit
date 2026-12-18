@@ -1,0 +1,2612 @@
+{
+ "0xffffffff80459270": {
+  "name": "cpu_identify_features_cpuid",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8045a520": {
+  "name": "cpu_restore_context_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80479f60": {
+  "name": "ifs_inode_state_reset",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8047a0e0": {
+  "name": "ifs_calc_indirect_block_num",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8047cbd0": {
+  "name": "ufs_dirent_lookup_entry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8047f1f0": {
+  "name": "ufs_encode_block_bitmap_entries",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80480100": {
+  "name": "ifs_alloc_dev_image_buffs",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "strings allocDevImageBuff, ifs context"
+ },
+ "0xffffffff80480250": {
+  "name": "ifs_free_dev_image_buffs",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "pair of alloc dev image buffs"
+ },
+ "0xffffffff804807b0": {
+  "name": "ifs_write_bat_entry",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "_writeBATEntry string, ifs block alloc table"
+ },
+ "0xffffffff80482960": {
+  "name": "dce_otg_calc_frame_timeout",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80483ae0": {
+  "name": "dce_otg_update_timing_state_and_sync",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80483db0": {
+  "name": "dce_otg_clear_hubp_underflows_and_resume",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80485ec0": {
+  "name": "dce_otg_set_peg_refresh_rate",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80486840": {
+  "name": "dce_otg_collect_status",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80486cb0": {
+  "name": "dce_otg_init_optc_defaults",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80487050": {
+  "name": "dce_otg_update_timing_pipe",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804872d0": {
+  "name": "dce_otg_calc_optc_timing",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804877f0": {
+  "name": "dce_otg_set_drr_range",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80488170": {
+  "name": "dce_otg_refcount_inc_checked",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804885d0": {
+  "name": "dce_otg_enable_optc_path",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80488770": {
+  "name": "dce_otg_disable_optc_path",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80489300": {
+  "name": "swap_pager_meta_alloc",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8048a3d0": {
+  "name": "swap_pager_alloc_swap_range",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8048a550": {
+  "name": "swap_pager_getswapspace",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8048ae30": {
+  "name": "swap_pager_meta_free_all",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8048b400": {
+  "name": "swap_pager_swapon",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80490630": {
+  "name": "sbl_pfs_process_buffer_request",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80491f10": {
+  "name": "fatlk_unlock_or_teardown_mount",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80492ab0": {
+  "name": "pslink_wired_limited_hid_cb_handler",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80494710": {
+  "name": "hdmi_send_edid_sequence",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80494b00": {
+  "name": "hdmi_infoframe_parse_vendor_code",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8049c270": {
+  "name": "authmgr_session_slot_reclaim",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8049d360": {
+  "name": "bt_link_mgr_register_device_by_class",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8049e730": {
+  "name": "bt_device_classify_controller_model",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8049e8a0": {
+  "name": "bt_device_get_vendor_product_ids",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804a4da0": {
+  "name": "acpi_ut_walk_tree_objects",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804a4f50": {
+  "name": "pslink_deferred_call_enqueue",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804a64a0": {
+  "name": "cam_periph_ioctl_dispatch",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804a6b00": {
+  "name": "cam_periph_set_timeout_and_issue",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804a8b50": {
+  "name": "dce_regrw_reglock_mark_dirty",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804a8cf0": {
+  "name": "dce_regrw_reglock_flush_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804a8eb0": {
+  "name": "dce_regr_copy_sgl_to_buf",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804ae620": {
+  "name": "bio_queue_insert_sorted",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804b1370": {
+  "name": "apic_resource_copy_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804b2cc0": {
+  "name": "cr_verify_cred_ancestry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804b3380": {
+  "name": "cr_groups_set_sorted_unique",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804b6910": {
+  "name": "mts_phy_set_mode_flags",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804b6b90": {
+  "name": "mts_smi_cl45_write",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804b6d10": {
+  "name": "mts_smi_cl45_read",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804b76b0": {
+  "name": "gbe_tx_ring_stop_and_flush",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804ba6c0": {
+  "name": "devclass_unlink_device",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804ba840": {
+  "name": "devclass_detach_children",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804bdfc0": {
+  "name": "device_scan_probe_attach_children",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804bef50": {
+  "name": "nexus_bus_release_resource_dispatch",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804bf0b0": {
+  "name": "nexus_bus_alloc_resource_dispatch",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804c12b0": {
+  "name": "dei_list_remove_elem",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804c1590": {
+  "name": "hdmi_probe_hpd_status",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804c1d20": {
+  "name": "hdmi_get_configuration",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804c21e0": {
+  "name": "acm_hw_init_sequence",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804c3150": {
+  "name": "psp_mbox_map_tmr",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804c3b10": {
+  "name": "hdmi_get_device_revision_and_id",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804c6b80": {
+  "name": "kern_suspend_phase1_device_resume_finish",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804cc330": {
+  "name": "mlfs_extattrctl_dispatch",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804cc4b0": {
+  "name": "mlfs_get_blksize",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804cdee0": {
+  "name": "vm_subsystem_zone_init",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804cf2b0": {
+  "name": "vm_map_entry_link",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804d2640": {
+  "name": "vm_map_protect_range",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804d3740": {
+  "name": "vm_map_protect_range_set_cookie",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804d69f0": {
+  "name": "vm_map_set_entry_flags_range",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804dcbf0": {
+  "name": "vm_direct_memory_release_entries",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804dcdf0": {
+  "name": "vm_direct_memory_query_type",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804dcff0": {
+  "name": "vm_map_pmap_protect_entries",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804dd190": {
+  "name": "vm_map_pmap_remove_range_entries",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804de9a0": {
+  "name": "gnm_gpu_ctx_sync_flags",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804e0330": {
+  "name": "camera_hwreg_read_attr",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804e64a0": {
+  "name": "libressl_err_remove_thread_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804e79b0": {
+  "name": "pcib_grow_bus_range",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804fb060": {
+  "name": "lvd_worker_handle_suspend_event",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff804fcc60": {
+  "name": "lvd_dispatcher_handle_suspend_event",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805006d0": {
+  "name": "netisr_queue_enqueue_mbuf",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805017c0": {
+  "name": "dpp_map_hubp_to_index",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80501bb0": {
+  "name": "dpp_resource_release",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80502b10": {
+  "name": "dce_dpp_disable_all_pipes",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80502c80": {
+  "name": "dce_dpp_update_stream_chunk",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80504970": {
+  "name": "dce_dpp_set_power_gating_mode",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80504c90": {
+  "name": "dce_dpp_handle_hubp_underflow",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8050b280": {
+  "name": "pci_intr_set_msi_enable",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8050c1e0": {
+  "name": "pci_pcie_set_max_read_request_size",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8050d870": {
+  "name": "pci_aeolia_glue_scan_devices_and_attach",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80517910": {
+  "name": "pci_bridge_child_method_dispatch_probe",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80519b50": {
+  "name": "smi_cl45_parse_ext_address",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80519f30": {
+  "name": "pci_parse_mapping_line",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8051cd20": {
+  "name": "knote_detach_and_free",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8051d370": {
+  "name": "kqueue_fd_knote_lookup_and_call",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8051fdf0": {
+  "name": "kqueue_knote_table_grow",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8051ffb0": {
+  "name": "knote_bg_return_slot",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80521330": {
+  "name": "wlc_build_and_send_ctrl_frame_by_sta_type",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80521c90": {
+  "name": "pslink_math_ieee754_sqrt",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80524140": {
+  "name": "acpi_ns_delete_namespace_by_owner",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805242f0": {
+  "name": "math_sin_reduce_rem_pio2_kernel",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80524cc0": {
+  "name": "pup_update_dfu_start_action",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805250a0": {
+  "name": "pup_update_open_probe_revision",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80529730": {
+  "name": "tcp_pcb_sack_teardown_callout_reset",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8052a470": {
+  "name": "timer_enable_interrupt",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8052c480": {
+  "name": "dpfs2m_wait_write_done",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8052c870": {
+  "name": "usb_dongle_open",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8052d940": {
+  "name": "acpi_pm_gpu_encode_stream_header_pack",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80531370": {
+  "name": "gc_debug_sysctl_register_all",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80536500": {
+  "name": "avcntl_handle_mode_switch_1_or_7",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8053bc20": {
+  "name": "gc_check_queues_suspended",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8053cbd0": {
+  "name": "gc_resume_process_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8053eaf0": {
+  "name": "gfx_sqm_ctx_select_ops_table",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8053ed40": {
+  "name": "pslink_virt_hid_select_dispatch_table",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8053f6b0": {
+  "name": "pslink_usb_hid_post_request",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8053f870": {
+  "name": "pslink_virt_hid_usb_post_cb",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8053fd80": {
+  "name": "pslink_usb_hid_register_device_event_callback",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80543250": {
+  "name": "net_pcb_trace_record_thread",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80543410": {
+  "name": "net_pcb_trace_append_entry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80543df0": {
+  "name": "pfs_mnterr_telemetry_copyout",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80544a90": {
+  "name": "nvme_qpair_process_completions",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80545420": {
+  "name": "nvme_qpair_prp_dma_setup",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805464e0": {
+  "name": "nvme_qpair_fail_all_requests",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80547e50": {
+  "name": "dbggc_setup_gpu_regs",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805491d0": {
+  "name": "syncache_bucket_remove",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8054cec0": {
+  "name": "mediatek_tristan_verify_fw_signature",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8054e590": {
+  "name": "mediatek_tristan_rm_report_error",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805528c0": {
+  "name": "pps_ioctl_disable_capture_and_reset",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805558e0": {
+  "name": "sys_dynlib_get_proc_param",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80557330": {
+  "name": "dbggc_wfdebug_set_gpuprintf_job_data",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80557d40": {
+  "name": "ps5_dmem_alloc_insert_proc_entry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80559920": {
+  "name": "netdev_purge_pending_entries",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8055ca30": {
+  "name": "ppr_free_icv_dbuf_cache",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8055cc30": {
+  "name": "ppr_pfs_flush_icv_cache",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8055d130": {
+  "name": "ppr_pfs_blist_unlink_entry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8055d550": {
+  "name": "ppr_pfs_aclist_remove_entry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8055e4e0": {
+  "name": "ppr_pfs_cmp_get_offset",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8055e760": {
+  "name": "ppr_pfs_cmp_pfsralist_remove_free_elem",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80569e00": {
+  "name": "pfs_blist_search_element",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8056c8e0": {
+  "name": "ppr_pfs_cmp_allocate_dec_cache_entry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8056f450": {
+  "name": "ppfs_get_dinode_icv_block",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805705e0": {
+  "name": "ppfs_bread_naps_outer",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805764f0": {
+  "name": "ppr_pfs_resolve_lower",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8057a850": {
+  "name": "naps_update_element_entry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8057b500": {
+  "name": "pfs_get_naps_file_entry_offset",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8057b670": {
+  "name": "pfs_read_naps_file_offset_from_device",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8057bab0": {
+  "name": "ppfs_bread_pfs_image_from_inner",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8057cee0": {
+  "name": "ppfs_ioctl_free_apr_metadata_naps",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80580640": {
+  "name": "ppr_pfs_naps_cma_crypt_block",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80580da0": {
+  "name": "ppfs_suspend_resume_thread",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80583c40": {
+  "name": "inpcb_lookup_hash_locked",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80585a50": {
+  "name": "in_pcblookup_hash_ref_lock",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80586900": {
+  "name": "umtx_shm_unlink_reg",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80586ab0": {
+  "name": "umtx_key_get_vm_object",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80587400": {
+  "name": "umtx_pi_propagate_priority_chain",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805876f0": {
+  "name": "umtx_reg_link_remove",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80588540": {
+  "name": "umtx_shm_reg_cleanup_list",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80592290": {
+  "name": "sys_pread_via_vnode_io",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80592510": {
+  "name": "fs_iocall_dispatch_ioctl_sized",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805958a0": {
+  "name": "rtld_get_fw_ctx_mode",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805995e0": {
+  "name": "rtld_check_loadable_segment_size_and_offset",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8059c7a0": {
+  "name": "ndp_prefix_entry_create",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805a2ce0": {
+  "name": "idt_lookup_by_index_locked",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805a3b20": {
+  "name": "dbggc_get_process_details",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805a5d70": {
+  "name": "sbl_veri_pt_fire_and_report",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805a73b0": {
+  "name": "net_in6_ifmcast_hash_update",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805a7d20": {
+  "name": "ipmi_channel_write_data",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805a7ec0": {
+  "name": "ipmi_channel_read_data",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805a9470": {
+  "name": "ipmi_channel_end_send",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805aad10": {
+  "name": "lc_list_obj_lookup_or_insert",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805ab900": {
+  "name": "scf_query_fw_header_info",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805acf30": {
+  "name": "nvme_direct_copy_first_image",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805ad310": {
+  "name": "vsc_read_dram_chunked",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805b0240": {
+  "name": "sys_dmem_query_handle_attr",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805b08e0": {
+  "name": "sbl_find_slot_by_id_clear",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805b0da0": {
+  "name": "sbl_collect_slot_states",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805b0f40": {
+  "name": "sbl_session_state_transition_start",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805b3500": {
+  "name": "acm_context_restore_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805b6ce0": {
+  "name": "acm_wave_setup_sdma_queue_regs",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805b71c0": {
+  "name": "acm_hw_stop_wave",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805bd240": {
+  "name": "nlist_insert_sorted",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805bec20": {
+  "name": "aio_proc_detach_and_release_queues",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805befd0": {
+  "name": "aio_proc_wait_queues_drain",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805bf440": {
+  "name": "split_chunk_init_queue",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805bf5f0": {
+  "name": "nsfs_get_mount_pfs_vnode",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805c0ad0": {
+  "name": "fttrm_read_secure_blob_and_validate",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805c34e0": {
+  "name": "nsfs_drain_redirect_list",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805c3740": {
+  "name": "nsfs_lookup_rdct_lvp_op",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805ca340": {
+  "name": "nsfs_check_dup_mount_vnodes",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805ca4a0": {
+  "name": "nsfs_vnops_check_dup_dirents_cleanup",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805cb0d0": {
+  "name": "nsfs_add_all_dents_to_hash",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805cb290": {
+  "name": "nsfs_add_dent_to_hash",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805cba70": {
+  "name": "bitmap_range_alloc_bits",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805cd540": {
+  "name": "osle_list_insert_after_checked",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805cf1e0": {
+  "name": "dmem_list_validate_links",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805d2880": {
+  "name": "dmem_get_mapped_size_for_process",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805d5580": {
+  "name": "dmem_check_range_type_present",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805d7bf0": {
+  "name": "gpu_vm_validate_range_overlap",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805d7d50": {
+  "name": "gpu_vision_mem_alloc_protect",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805d8160": {
+  "name": "dmem_pager_unlock_object",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805d9570": {
+  "name": "secure_video_path_free_all",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805dc180": {
+  "name": "dmem_seg_madvise_range",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805dc2f0": {
+  "name": "dmem_aodwait_find_alias",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805dcc00": {
+  "name": "sdma_lookup_suspend_resume_handlers",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805de830": {
+  "name": "kms_fini_free_all_entries",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805df280": {
+  "name": "m2storage_wait_bitmap_or_free_slot",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805df4b0": {
+  "name": "m2storage_bitmap_alloc_range",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805dfc70": {
+  "name": "ntb_get_block_range_layout",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805e0c20": {
+  "name": "m2storage_verify_metadata",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805ec090": {
+  "name": "hdmi_cec_send_message",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805ec230": {
+  "name": "hdmi_cec_build_frame",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805ec480": {
+  "name": "nvme_sys_read_xfer",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805ec610": {
+  "name": "nvme_sys_write_xfer",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805eca00": {
+  "name": "nvme_m2_check_init",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805ed8b0": {
+  "name": "nvme_a53ioc_telemetry_save_block",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805ee760": {
+  "name": "m2storage_gc_dma_copy_block_range",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "geom block info plus gc packet submit/fence wait"
+ },
+ "0xffffffff805ef170": {
+  "name": "m2storage_copy_chunk_advance_locked",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "gc fence wait + chunk loop, not socket"
+ },
+ "0xffffffff805ef3f0": {
+  "name": "m2storage_chunk_submit_async_read",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "a53io_write_block, geom layout; not socket"
+ },
+ "0xffffffff805ef780": {
+  "name": "m2storage_chunk_queue_write_or_eagain",
+  "confidence": 0.35,
+  "action": "rename",
+  "why": "geom layout resolve block, not socket"
+ },
+ "0xffffffff805ef930": {
+  "name": "m2storage_copy_chunk_flush_read",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "same gc fence pattern as advance"
+ },
+ "0xffffffff805efe10": {
+  "name": "m2storage_copy_chunk_flush_write",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "same gc fence pattern as advance"
+ },
+ "0xffffffff805f0ca0": {
+  "name": "pslink_hid_app_send_c1_report",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805f0f30": {
+  "name": "pslink_hid_app_transfer_session",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805f11b0": {
+  "name": "pslink_hid_app_set_request_status",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805f19a0": {
+  "name": "pslink_hid_app_unregister",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805f2060": {
+  "name": "pslink_hid_app_populate_device_info",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805f5ce0": {
+  "name": "pmc_reg_configure_event_select_rate",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805f63a0": {
+  "name": "dce_scanin_gl_bufmgr_notify_flip",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805f9880": {
+  "name": "pfs_lookup_entry_cached",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805faf80": {
+  "name": "ifa_lookup_by_flags_and_addr",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "calls ifa_lookup_by_ifindex/addr_exact"
+ },
+ "0xffffffff805fc770": {
+  "name": "vnet_route_init",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805fe3e0": {
+  "name": "pctrie_lookup_le",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805fe560": {
+  "name": "pctrie_lookup_ge",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805ff0a0": {
+  "name": "usb_hub_port_set_power_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff805ff7c0": {
+  "name": "usb_hub_bandwidth_allocate_ports",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80600ab0": {
+  "name": "usb_port_power_cycle_vbus",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806016f0": {
+  "name": "usb_hub_find_port_by_devaddr_dump",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80604060": {
+  "name": "bignum_mul_base_case_rows",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806049d0": {
+  "name": "rl_queue_remove_elm",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80604b20": {
+  "name": "rl_queue_insert_sorted",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80604e80": {
+  "name": "ajm_acp_intr_handler",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80604fd0": {
+  "name": "gc_ctx_teardown_and_drain_queues",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80605190": {
+  "name": "gfx_hw_init_gfxcore_regs",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80606320": {
+  "name": "acp_dma_check_channel_status",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80607f80": {
+  "name": "gfx_dump_hp3d_status_lanes",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80611d00": {
+  "name": "gbase_push_coredump_internal",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806121d0": {
+  "name": "gpu_ih_ring_registers_dump",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806126f0": {
+  "name": "gbase_mac_addr_lookup_or_register",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80612870": {
+  "name": "ufs_softdep_match_blkfreeq_entry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80612ba0": {
+  "name": "softdep_parse_uuid_string",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80612f90": {
+  "name": "softdep_process_worklist_pass",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8061ad20": {
+  "name": "softdep_workitem_free",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8061af80": {
+  "name": "worklist_insert",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8061b140": {
+  "name": "worklist_remove",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8061c2a0": {
+  "name": "setup_allocindir_phase2",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8061c7b0": {
+  "name": "softdep_setup_allocindir_meta",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8061cf90": {
+  "name": "softdep_cancel_allocdirect",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8061d140": {
+  "name": "softdep_cancel_jnewblk_deps",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8061d2e0": {
+  "name": "softdep_cancel_newblk",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806239f0": {
+  "name": "softdep_setup_inofree",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80623b60": {
+  "name": "softdep_free_jaddref",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80626da0": {
+  "name": "softdep_free_blocks_jwork",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806293c0": {
+  "name": "softdep_jsegdep_release",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806298c0": {
+  "name": "ffs_jsegdep_remove_from_dep_list",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8062af10": {
+  "name": "ffs_softdep_journal_bmdeps_clear",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8062b630": {
+  "name": "ufs_cancel_jnewblk",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8062c510": {
+  "name": "ufs_free_allocindir_list_unlink",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8062db10": {
+  "name": "softdep_deallocate_freework",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8062e3e0": {
+  "name": "softdep_cancel_pending_dirrem",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8062f780": {
+  "name": "softdep_add_bmsafemap_dep_to_fs",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80632130": {
+  "name": "softdep_jwait_dirrem_deps",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806336f0": {
+  "name": "mbuf_chain_free_list",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80636b90": {
+  "name": "turnstile_hash_remove_entry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80637470": {
+  "name": "turnstile_seed_random_key",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806387c0": {
+  "name": "hid_pswhs_process_headset_status_change",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806389a0": {
+  "name": "gs_is_ioslot_check_all_inactive",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80639480": {
+  "name": "gs_is_ioslot_can_enqueue",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8063b130": {
+  "name": "gs_ioslot_dump_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8063d050": {
+  "name": "ip_endpoint_tuple_build",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8063d610": {
+  "name": "ip_flow_tuple_build_ext",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8063e470": {
+  "name": "devpfs_hash_wlock_notify_vmid_update",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80640c60": {
+  "name": "thr_copyin_state_request",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806413e0": {
+  "name": "thr_get_cpuset_attr",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80641ae0": {
+  "name": "thr_copyout_name",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80645cb0": {
+  "name": "bignum_add_limbs_checked",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "calls bignum add helper, size checks"
+ },
+ "0xffffffff80647530": {
+  "name": "uma_zone_drain_stats_update",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80648e50": {
+  "name": "uma_slab_item_index_compute",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8064ac20": {
+  "name": "inpcb_wlock_drop_and_reset_addr",
+  "confidence": 0.3,
+  "action": "rename",
+  "why": "inpcb lock offset + sa6_pcb_reset_addr"
+ },
+ "0xffffffff8064aea0": {
+  "name": "tcp_pcb_bind_and_insert",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8064b390": {
+  "name": "tcp_pcb_shutdown_dispatch",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8064bef0": {
+  "name": "tcp_pcb_abort_dispatch",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8064e030": {
+  "name": "icc_indicator_init_dynamic_led_dim",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80650510": {
+  "name": "usb_pc_load_mem",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80650c50": {
+  "name": "usb_pc_common_mem_cb_common",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806517e0": {
+  "name": "usb_bus_iterate_devices",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80658af0": {
+  "name": "rtl_submit_tx_desc_ring",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80659c20": {
+  "name": "ffs_fs_ops_dispatch_writeback",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8065aa10": {
+  "name": "ffs_vfs_uio_offset_bounds",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8065b980": {
+  "name": "ffs_superblock_sync_fields",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8065c640": {
+  "name": "ffs_blkatoff_cg_block_map",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8065e290": {
+  "name": "ffs_read_block_or_ext",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80660ee0": {
+  "name": "acpi_scheme_list_unlink_remove",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80663c70": {
+  "name": "geom_part_create_fw_layout",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80664320": {
+  "name": "g_part_ctl_bootcode_write",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80665600": {
+  "name": "g_part_ctl_recover",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806661a0": {
+  "name": "g_part_ctl_get",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806663e0": {
+  "name": "gpe_list_drain_entries",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8066bdf0": {
+  "name": "vm_object_pageout_cluster_scan",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8066c730": {
+  "name": "vm_object_shadow_create_from_front",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8066cfb0": {
+  "name": "vm_object_invalidate_pages_range",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8066d200": {
+  "name": "vm_object_remove_range_pages",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8066d370": {
+  "name": "vm_object_map_range_commit",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8066de60": {
+  "name": "bd_object_list_set_flag",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8066e9b0": {
+  "name": "ppr_pfs_select_ucode_profile",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806767b0": {
+  "name": "pfs_shared_cache_remslot_by_owner",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80679990": {
+  "name": "sha256_final_digest",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8067b6c0": {
+  "name": "netevent_mbox_hash_insert_or_update",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8067b860": {
+  "name": "netevent_mbox_hash_remove_entry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8067bd50": {
+  "name": "hash_table_rehash_grow_redistribute",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8067dc80": {
+  "name": "net_inet6_fib_sockaddr_from_prefix_bitmap",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8067e6f0": {
+  "name": "gbase_vmid_map_insert_sorted",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80680330": {
+  "name": "link_entry_unlink_in_out_links",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "recursive unlink of in/out links"
+ },
+ "0xffffffff806804e0": {
+  "name": "link_node_unlink_in_out_links",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "unlink and free node links"
+ },
+ "0xffffffff80681d20": {
+  "name": "fen_flip_id_unblock_all",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80682390": {
+  "name": "av_control_module_init_fini_handler",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80684790": {
+  "name": "cpu_tss_setup_iomap",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80686cc0": {
+  "name": "kenv_lookup_value_copy",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80687ed0": {
+  "name": "pslink_device_v2gdp_handle_detach",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8068e650": {
+  "name": "m2bfs_container_dispatch_op",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8069a420": {
+  "name": "m2bfs_container_check_ino_mapping",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8069a5a0": {
+  "name": "m2bfs_container_compute_unit_delta",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8069a7f0": {
+  "name": "m2bfs_container_init_nsid_inode",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8069bd70": {
+  "name": "lpar_dst_activate_deactivate",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8069db40": {
+  "name": "ffs_inode_read_dinode_check",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806a3730": {
+  "name": "emc_timer_register_device",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806aa880": {
+  "name": "rusage_collect_thread_and_descendants",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806aaba0": {
+  "name": "rusage_thread_exit_fold",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806aad20": {
+  "name": "kern_getrusage_sysctl_dispatch",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806ab4d0": {
+  "name": "uidinfo_find_or_alloc",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806b0dc0": {
+  "name": "sppp_flush_queues",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806b1ea0": {
+  "name": "lcp_handle_up_event",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806b2de0": {
+  "name": "ppp_fsm_enter_phase_network",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806b3330": {
+  "name": "ppp_fsm_up_event",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806b3550": {
+  "name": "ppp_fsm_down_event",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806b36c0": {
+  "name": "ppp_fsm_open_event",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806b3f30": {
+  "name": "pap_timeout_handler",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806b49d0": {
+  "name": "ppp_chap_timeout_handler",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806b5560": {
+  "name": "sppp_chap_parse_ipcp_opts",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806b9b80": {
+  "name": "hexdump_print_lines_hex8",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806ba720": {
+  "name": "hdmi_set_wait_pwon_sequence",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806ba8a0": {
+  "name": "hdmi_set_wait_pll_sequence",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806baf00": {
+  "name": "hdmi_device_set_video_mute",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806bb060": {
+  "name": "hdmi_output_mode_configure_icc",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806c1ad0": {
+  "name": "hdmi_video_basic_config_verde",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806c1eb0": {
+  "name": "hdmi_video_fill_status_info",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806c2020": {
+  "name": "hdmi_build_infoframe_block",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806c5500": {
+  "name": "ifa_lookup_addr_locked",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806c5be0": {
+  "name": "ifnet_multicast_filter_lookup_by_mac_entry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806c6060": {
+  "name": "ifnet_detach_and_notify_listeners",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806c61e0": {
+  "name": "ifnet_attach_and_notify_listeners",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806ca140": {
+  "name": "pcist_scanner_thread_main",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806ca4b0": {
+  "name": "pcist_init_aer_devices_locked",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806ca650": {
+  "name": "pcist_dispatch_write_pci_type",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806cb760": {
+  "name": "m2storage_read_block_with_cb",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806cb900": {
+  "name": "m2storage_write_block_with_cb",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806cc050": {
+  "name": "m2storage_start_copy_from_nsid2",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806cc7c0": {
+  "name": "m2storage_start_copy_to_nsid2",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806ccf70": {
+  "name": "m2storage_alloc_copy_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806ce1e0": {
+  "name": "m2storage_start_write_nsid1_batch",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806ce6f0": {
+  "name": "fs_device_wait_rw_completion",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806ce850": {
+  "name": "m2storage_start_write_nsid2_batch",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806ce9c0": {
+  "name": "m2storage_start_write_nsid1_batch_fallback",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806d0570": {
+  "name": "mtx_trylock_flags_internal",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806d1100": {
+  "name": "vm_kmem_freelist_unlink_block",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806d1ea0": {
+  "name": "pslink_v1adapter_handle_bt_wakeon_dev",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806d2010": {
+  "name": "pslink_v1adapter_hid_request_handler",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806d25f0": {
+  "name": "sysctl_suspend_phase_sysevent_register_all",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806d38f0": {
+  "name": "mmc_release_bus",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806d9070": {
+  "name": "mmc_print_card_info",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806dd490": {
+  "name": "dbggc_wfdebug_set_trapmemarea_behavior_options",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806dd640": {
+  "name": "dbggc_wfdebug_get_behavior_options_global",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806df720": {
+  "name": "ahci_port_issue_cmd_retry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806e0250": {
+  "name": "pslink_profile_v1adapter_cb_dispatch",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806e1e70": {
+  "name": "dce_ft_init_pipe_pair",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806e2760": {
+  "name": "dce_ft_wait_pipe_idle_timeout",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806e28f0": {
+  "name": "dce_ft_close_pipe",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806e2aa0": {
+  "name": "dce_ft_clear_all_pipes",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806e3940": {
+  "name": "dce_ft_end_flip_record",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806e4c50": {
+  "name": "dce_ft_select_dce_mode",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806e5000": {
+  "name": "dce_ft_dump_state_check_ready",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806e5570": {
+  "name": "dce_ft_resume_pre_bus",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806e6b60": {
+  "name": "dce_ft_fill_state_snapshot",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806e7220": {
+  "name": "acpi_walk_resource_list_callback",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806e75a0": {
+  "name": "acpi_validate_resource_type_list",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806eaab0": {
+  "name": "sysctl_copyout_vtotal_info",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806ebdd0": {
+  "name": "cd9660_strategy_read_block",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806f2ef0": {
+  "name": "kau_close_addr_record",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806f3a30": {
+  "name": "taskqueue_enqueue_insert_locked",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806f4290": {
+  "name": "tq_remove_task_locked",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806f5e00": {
+  "name": "sys_vnode_op_dispatch",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806f63f0": {
+  "name": "sys_select_copyin_timeout",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806f82c0": {
+  "name": "sf_threads_unlink_elm",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806f9f90": {
+  "name": "aes_gcm_encrypt_update",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806fae90": {
+  "name": "acpi_ds_exec_method_begin",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806fcb90": {
+  "name": "swapdev_io_read_submit",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806fd5d0": {
+  "name": "swapdev_delete",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff806fedc0": {
+  "name": "trace_emit_event_record",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80700870": {
+  "name": "sys_proc_thread_ref_acquire",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff807087e0": {
+  "name": "dce_mpcc_program_pipe_config",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80708b10": {
+  "name": "dce_mpcc_validate_target_cache",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff807090d0": {
+  "name": "sbl_dds_sm_get_register_request",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8070a710": {
+  "name": "vrange_tree_check_overlap_forward",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8070a880": {
+  "name": "vrange_tree_check_overlap_reverse",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8070b010": {
+  "name": "mtwl_vrn_check_node_conflict",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8070d900": {
+  "name": "irq_intr_handler_setup_attach",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8070e730": {
+  "name": "geom_vrgen2_hdcp14_provider_create",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8070fe70": {
+  "name": "gc_imdone_watchdog_thread_main",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80710480": {
+  "name": "so_create_sockbuf_locks_and_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff807105f0": {
+  "name": "so_release_sockbuf_resources",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80711890": {
+  "name": "so_proto_ioctl_or_socketop_dispatch",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff807182d0": {
+  "name": "cursor_reset_state_slots",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80718500": {
+  "name": "cursor_collect_ready_entries",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80718cd0": {
+  "name": "cursor_set_geometry_and_hwid",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80718f90": {
+  "name": "hcursor_alloc_memlock_slot",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80719cc0": {
+  "name": "hid_controller_report_battery_state",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8071d970": {
+  "name": "mtwl_wlan_path_list_remove_entry",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8071dd80": {
+  "name": "hid_power_supply_scan_and_update_battery",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8071dee0": {
+  "name": "hid_power_supply_get_battery_level",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8071f680": {
+  "name": "bt_hci_slot_store_param_by_handle",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8071f920": {
+  "name": "bt_hci_slot_check_param_match_by_handle",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff8071fa90": {
+  "name": "wlan_state_check_all_queues",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80720460": {
+  "name": "ipc_build_and_submit_request_ex",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80720860": {
+  "name": "ipc_submit_request_with_bitmask_payload",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff807209d0": {
+  "name": "ipc_submit_request_with_fixed_payload",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff80720c70": {
+  "name": "ipc_submit_request_with_flags_and_string",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ },
+ "0xffffffff807213e0": {
+  "name": "ps5_nic_send_init_ctrl_packet",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "existing name descriptive and consistent"
+ }
+}

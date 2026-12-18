@@ -1,0 +1,51 @@
+# === IDA Pro databases — ~0.5–1 GB each, regenerable from kernel.elf ===
+*.i64
+*.i64.lock
+*.i64.corrupt.*
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
+*.idb
+
+# === Ghidra project — hundreds of MB, contains >100 MB internal DBs (GitHub-incompatible), regenerable ===
+ghidra/
+*.rep/
+*.gpr
+
+# === Python tooling caches and virtualenvs ===
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.venv-re/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# === omp / editor session state ===
+.omp/
+
+# === Separately-cloned upstream repo (tracked in its own project) ===
+remote_lua_loader/
+
+# === PS5 teardown wiki mirror (~1.2 GB of images, reference only) ===
+ps5wiki/
+
+# === Kernel binaries, firmware dumps, and full decompilation — NOT redistributed ===
+# Sony/FreeBSD kernel images, raw RAM dumps, extracted base, and whole-kernel decomp.
+*.elf
+*-text.bin
+kernel-*-live.bin*
+*-live.bin
+decomp_all.jsonl
+freebsd11/
+# Full-kernel disassembly dumps (~340 MB, regenerable from kernel.elf)
+*.asm
+
+# === External findings repo (independently tracked at github.com/Vicdara/ps5-webkit-1400-findings) ===
+ps5-webkit-1400-findings/
+
+# === Scratch build/audit logs ===
+*.log

@@ -1,0 +1,2612 @@
+{
+ "0xffffffff804608f0": {
+  "name": "crypto_gcm_ghash_pclmul_update",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8047a280": {
+  "name": "ifs_invalidate_image_buffer",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8047c0a0": {
+  "name": "blk_bitmap_is_block_used",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "returns 1 when all bits set; string isBlockUse"
+ },
+ "0xffffffff8047c370": {
+  "name": "indirect_blocks_fill_rec",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8047da50": {
+  "name": "ufs_dirent_list_compact_buffer",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8047e860": {
+  "name": "ufs_calc_block_icv",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8047ed20": {
+  "name": "ufs_calc_block_icv_rec",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8047f7b0": {
+  "name": "fs_encode_block_addr_table_entry",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8047fca0": {
+  "name": "disp_otg_timing_setup_and_blank",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804803a0": {
+  "name": "fs_encode_indirect_block_rec",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80480960": {
+  "name": "av_control_write_indirect_bat_entry_rec",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80480d60": {
+  "name": "av_control_check_otg_params",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80482ac0": {
+  "name": "dce_otg_update_frame_stats",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80482d90": {
+  "name": "dce_otg_handle_state_transition",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80484fc0": {
+  "name": "dce_otg_update_mode_ex_vrr_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80485400": {
+  "name": "dce_otg_timing_calc_refresh_and_underflow",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80485760": {
+  "name": "dce_otg_program_vrr_and_refresh_state",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80486310": {
+  "name": "dce_otg_init_pll_timing",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80489660": {
+  "name": "swap_pager_getpages_locked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80489a40": {
+  "name": "swap_pager_putpages_locked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80489db0": {
+  "name": "swap_pager_lookup_swblk_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8048a6b0": {
+  "name": "swap_pager_insert_swblk",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8048a9c0": {
+  "name": "vm_object_pager_list_remove",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8048e6f0": {
+  "name": "proc_list_unlink_entry",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8048f1e0": {
+  "name": "mountkey_unregister_pair",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8048f720": {
+  "name": "mountkey_verify_image_ioctl",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8048fc60": {
+  "name": "mountkey_table_insert_entry",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80490040": {
+  "name": "sbl_pfs_clear_key_obj",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804907f0": {
+  "name": "sbl_pfs_dispatch_ioctl",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804920e0": {
+  "name": "fatlk_create_lock_for_vnode",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80492720": {
+  "name": "nop_void_stub",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80492f70": {
+  "name": "hdmi_set_display_mode_flags",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80494ca0": {
+  "name": "hdmi_edid_parse_dtd_table",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8049c3f0": {
+  "name": "authmgr_collect_suspend_queue",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8049c830": {
+  "name": "authmgr_tournament_mode_thread",
+  "confidence": 0.6,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8049d540": {
+  "name": "bt_slot_register_device_handle",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "bt_slot find-or-alloc and device-info update"
+ },
+ "0xffffffff8049dbe0": {
+  "name": "bt_slot_update_bound_device_info",
+  "confidence": 0.45,
+  "action": "rename",
+  "why": "bt_slot lookup, name copy, info update"
+ },
+ "0xffffffff8049eaa0": {
+  "name": "math_trig_reduce_sincos",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8049f1b0": {
+  "name": "udf_vtop_translate_extent",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8049f910": {
+  "name": "ipmimgr_syscall_send_receive_disconnect",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804a0310": {
+  "name": "ipmimgr_syscall_send_receive_channel",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804a3a50": {
+  "name": "pslink_v2_cdc_req_handler",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804a75c0": {
+  "name": "geom_crypt_retry_recover_ccb",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804a8800": {
+  "name": "dce_reglock_unlock_tree",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804ad570": {
+  "name": "dbemu_destroy_softc",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804afd50": {
+  "name": "ioapic_attach_register_device",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804b2e50": {
+  "name": "cr_verify_cred_ancestry_full",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804b7e10": {
+  "name": "gbe_ioctl_dispatch",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804b8ac0": {
+  "name": "gbe_mts_ctrl_intr_ack_and_mask",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804b8f40": {
+  "name": "gbe_mts_ctrl_thread_main",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804b9320": {
+  "name": "gbe_mts_phy_ctrl_thread_main",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804b9800": {
+  "name": "gpu_ioctl_dispatch_cmd",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804bb0d0": {
+  "name": "device_detach",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804c0090": {
+  "name": "dev_bus_child_resolve_intr_irq",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804c17e0": {
+  "name": "pci_transaction_ctrl_stop",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804c1ea0": {
+  "name": "salina_nexus_attach_resources",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804c3d20": {
+  "name": "hdmi_get_aksv",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804c42f0": {
+  "name": "siphash_update_block",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804c5240": {
+  "name": "process_suspend_phase1_main",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804c55f0": {
+  "name": "kern_suspend_process_phase1_suspend",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804c64c0": {
+  "name": "kern_suspend_process_phase1_resume_hooks",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804c82f0": {
+  "name": "ksuspmon_monitor_thread",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804ce180": {
+  "name": "vmspace_free",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804d0eb0": {
+  "name": "vm_map_wire_entry_locked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804d1d20": {
+  "name": "vm_map_gvmsw_map_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804d2100": {
+  "name": "vm_map_pageable_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804d3e90": {
+  "name": "gpuvm_recreate_mapping",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804d6590": {
+  "name": "vm_map_inherit_range_locked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804d6b50": {
+  "name": "vm_map_protect_range_locked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804d80e0": {
+  "name": "vm_map_entry_gap_adjust_for_stack",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804da1d0": {
+  "name": "vmspace_bind_pasid_iommu",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804da5a0": {
+  "name": "vm_map_entry_lookup_locked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804dace0": {
+  "name": "vm_map_entry_insert_link",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804db400": {
+  "name": "vm_map_lookup_range_locked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804dd2f0": {
+  "name": "vm_map_pmap_clear_wired_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804dd620": {
+  "name": "vm_map_entry_split_copy",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804dda80": {
+  "name": "vm_map_scan_range_for_pmap",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804de5c0": {
+  "name": "gnm_vm_mapping_rbtree_remove",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804e08b0": {
+  "name": "camera_dev_attach_setup",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804e5820": {
+  "name": "libressl_err_get_thread_state",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804eac00": {
+  "name": "tpcie_get_upper_pcibridge",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804ef3b0": {
+  "name": "pcib_alloc_nonisa_window_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804f03d0": {
+  "name": "tpcie_config_msi",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804f77b0": {
+  "name": "lvd_layer_detach_teardown",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804f9d20": {
+  "name": "lvd_set_cred",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804fa650": {
+  "name": "lvd_start_vnode_cmd",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804fad30": {
+  "name": "lvd_attach_vnode_to_layer",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804fb4a0": {
+  "name": "lvd_submit_layer_io_request",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804fb910": {
+  "name": "lvd_setup_uio_from_bio_request",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804fc860": {
+  "name": "lvd_grab_pages_for_file",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff804ffa30": {
+  "name": "ufs_dirremove_entry",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80500980": {
+  "name": "netisr_dispatch_handle_mbuf",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805024c0": {
+  "name": "dce_dpp_commit_chunk_locked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80503c00": {
+  "name": "dce_dpp_module_init",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80504f10": {
+  "name": "dce_dpp_dma_chunk_submit_cmds",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805059f0": {
+  "name": "vmap_lookup_chunk_descs",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8050ab30": {
+  "name": "pci_msi_alloc_vectors",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8050baf0": {
+  "name": "pci_msix_alloc_irq_resources",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805101d0": {
+  "name": "pci_pcie_glue_scan_device",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80517a60": {
+  "name": "pci_bus_probe_bar_config",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80517e60": {
+  "name": "pci_bus_release_resources",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80518540": {
+  "name": "pci_msi_check_chipset_quirks",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805189e0": {
+  "name": "pci_nonvga_display_probe_attach",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805194d0": {
+  "name": "pci_ebus_find_and_read_cfg",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8051ca30": {
+  "name": "knlist_alloc",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805206c0": {
+  "name": "libm_exp_kernel",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80521fe0": {
+  "name": "pslink_crypto_aes_encrypt",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805222c0": {
+  "name": "pslink_crypto_aes_decrypt",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805244b0": {
+  "name": "nop_stub_void",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805298d0": {
+  "name": "tcp_timer_keepalive_handler",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80529da0": {
+  "name": "tcp_timer_rexmt_handler",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8052a7b0": {
+  "name": "icc_device_power_set_state",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8052e1c0": {
+  "name": "acpi_pm_gpu_build_codec_descriptor",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805314c0": {
+  "name": "gc_gfx_packet_reserve_and_submit",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80533ca0": {
+  "name": "acpi_ut_format_integer_to_string_buffer",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80536840": {
+  "name": "avcontrol_kthread_main",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80538fc0": {
+  "name": "vnode_propagate_budget_ioctl",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8053c670": {
+  "name": "gc_suspend_phase1_check_submit_done",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8053cd50": {
+  "name": "gc_restore_config_regs",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8053de50": {
+  "name": "gc_query_ctx_state",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8053e120": {
+  "name": "gfx_sqm_ctx_snapshot_query",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80542640": {
+  "name": "net_pcb_stats_update_sample",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80542d80": {
+  "name": "net_pcb_stats_export_snapshot",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805437d0": {
+  "name": "pfs_telemetry_err_get",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80544f80": {
+  "name": "nvme_qpair_construct",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80546680": {
+  "name": "nvme_qpair_dump_state",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805483e0": {
+  "name": "dbggc_copyin_and_setup_display_config",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80548750": {
+  "name": "dbggc_copyout_display_timing_state",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8054bee0": {
+  "name": "pcie_ring_init_dma_buffers",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805505f0": {
+  "name": "pslink_hid_app_headset_alloc",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80552f80": {
+  "name": "pps_nop_stub",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80554550": {
+  "name": "proc_build_dynlib_path_info",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80555d80": {
+  "name": "dynlib_get_ref_auth_info",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805564d0": {
+  "name": "pfs_sdk_compat_check_notify_mismatch",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80558c60": {
+  "name": "ps5_proc_resource_validate_limits_struct",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8055bda0": {
+  "name": "netemu_worker_account_pkt_bytes",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8055c140": {
+  "name": "netemu_worker_sched_bw_window",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8055cdc0": {
+  "name": "ppr_pfs_release_active_blists",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8055ebd0": {
+  "name": "ppr_pfs_breadn",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8055f8f0": {
+  "name": "ppr_pfs_raw_write",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8055fe00": {
+  "name": "ppr_pfs_icv_bwrite_dirent_block",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80560540": {
+  "name": "ppfs_dir_init",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805609b0": {
+  "name": "ppfs_create_dirent",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80560da0": {
+  "name": "ppr_pfs_allocate_inode_dirent",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80561180": {
+  "name": "ppfs_create_dirent_icv",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805615c0": {
+  "name": "ppr_pfs_displace_dirent_search",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80563a80": {
+  "name": "ppfs_allocate_idblk",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80564ef0": {
+  "name": "ppr_allocate_idblk_icv",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80566a10": {
+  "name": "ppfs_get_idblk_offset",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "calls non-ICV free helper, plain variant"
+ },
+ "0xffffffff80566d90": {
+  "name": "ppfs_free_idblk_level",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805671c0": {
+  "name": "ppfs_get_idblk_offset_icv",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "calls ICV free helper; replaces _alt suffix"
+ },
+ "0xffffffff80567de0": {
+  "name": "ppfs_find_dirent_icv",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805680c0": {
+  "name": "ppfs_delete_dirent_icv",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80569410": {
+  "name": "ppr_pfs_raw_read",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80569860": {
+  "name": "pfs_blist_free_elements",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8056a1e0": {
+  "name": "pfs_fill_idblk_cache_icv",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8056a6d0": {
+  "name": "pfs_fill_icv_table",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8056ae70": {
+  "name": "ppr_pfs_mapped_write",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8056b350": {
+  "name": "system_suspend_thread_main",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8056dbd0": {
+  "name": "ppr_pfs_read_cmp_header",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8056e590": {
+  "name": "pfs_check_naps_file",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8056eab0": {
+  "name": "ppr_pfs_mapped_read",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8056ef80": {
+  "name": "ppfs_bread_naps_inner",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805714c0": {
+  "name": "ppfs_get_package_vnode",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "string get_package_vnode in ppfs context"
+ },
+ "0xffffffff805739a0": {
+  "name": "ppfs_check_naps_outer_uroot",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80573dd0": {
+  "name": "ppfs_asset_release_protection",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80574a50": {
+  "name": "ppfs_assetid_read_usebuf",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80576210": {
+  "name": "ppr_pfs_print_compression_entry",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80577230": {
+  "name": "ppr_pfs_naps_paging_info_read_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80577a80": {
+  "name": "ppr_pfs_ino_path_read_inner_entry",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80579e10": {
+  "name": "ppfs_naps_build_block_info_from_fs_meta",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8057a260": {
+  "name": "naps_search_mapping_entry_in_cache",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8057b7e0": {
+  "name": "ppfs_get_naps_file_entry_offset",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8057bc30": {
+  "name": "ppfs_read_naps_inner_common",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8057d170": {
+  "name": "ppfs_set_l2p_table",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "string set_l2p_table in ppfs naps code"
+ },
+ "0xffffffff8057d5a0": {
+  "name": "copyout_sized",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8057ed80": {
+  "name": "ppr_pfs_naps_get_outer_pmp_work",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8057fa20": {
+  "name": "ppr_pfs_check_layout_header",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8057fe00": {
+  "name": "ppr_pfs_get_outer_pmp_work_copy_pkg",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80580800": {
+  "name": "ppfs_cmac_sbl_build_layout",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80581230": {
+  "name": "ppfs_update_cmac_and_sbl_handle",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80581720": {
+  "name": "ppfs_set_icv_table",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "string set_icv_table in ppfs code"
+ },
+ "0xffffffff805820b0": {
+  "name": "ppr_pfs_read_pkglayout_from_pkg_64k",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80583570": {
+  "name": "sys_socket_pool_bind_validate",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80583f70": {
+  "name": "inpcb_resolve_bind_port",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80584480": {
+  "name": "inp_pcbconnect_ratelimit_mbuf_setup_ref",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80584860": {
+  "name": "inp_pcb_lookup_hash_portlist_match",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805850d0": {
+  "name": "inp_pcb_list_unlink_locked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80585ea0": {
+  "name": "umtx_cv_wait_requeue",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80586390": {
+  "name": "umtx_copyout_robust_list_bitmap",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80587910": {
+  "name": "umtx_pi_alloc",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80587990": {
+  "name": "umtx_pi_free",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805889f0": {
+  "name": "umtx_pp_acquire_perfile_info",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80588ed0": {
+  "name": "dynlib_self_load_section_setup",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80589370": {
+  "name": "ucchan_bind_elf_file_to_dynlib",
+  "confidence": 0.55,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80589890": {
+  "name": "umtx_shm_unlink_mapping",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8058a030": {
+  "name": "umtx_shm_resolve_link_state",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8058a700": {
+  "name": "umtx_op_wait_handle_stat",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8058aa90": {
+  "name": "copyin_timespec_sleep_queue_wait",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8058b1c0": {
+  "name": "umtx_shm_lookup_or_alloc_obj",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8058bd60": {
+  "name": "rtc_adjust_time_copyin",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8058c500": {
+  "name": "vm_map_mprotect_checked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8058c900": {
+  "name": "umtx_wait_timeout_check",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8058e380": {
+  "name": "umtx_pi_queue_enqueue_waiter",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8058ea60": {
+  "name": "umtx_pi_claim",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8058eba0": {
+  "name": "umtx_key_wait_op",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80591a60": {
+  "name": "uio_copy_iovec_to_mbuf_chain",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80592e00": {
+  "name": "fs_iocall_encode_mount_options_tlv",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80595a10": {
+  "name": "prx_resolve_load_path_policy",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80596c10": {
+  "name": "self_load_section_validate_segment",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80597040": {
+  "name": "self_map_wired_relro_segment",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805978f0": {
+  "name": "self_load_unloadable_segments",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8059b320": {
+  "name": "nd6_dr_add_or_update_entry",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8059b730": {
+  "name": "nd6_dr_list_timeout",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8059c210": {
+  "name": "route_defrouter_select_fib",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8059c960": {
+  "name": "ndp_prefix_find_or_add_route",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8059ec40": {
+  "name": "ipmwini_wait_initialized",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8059f0b0": {
+  "name": "ipmimgr_setup_connect_request",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8059f760": {
+  "name": "ipmimgr_init_block_time_info",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8059fa70": {
+  "name": "ipmimgr_syscall_connect_wait_server",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8059fe80": {
+  "name": "ipmimgr_disconnect_composite_id",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805a24d0": {
+  "name": "idtable_alloc_slot",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "strings id_alloc/idtable; adds prefix"
+ },
+ "0xffffffff805a3090": {
+  "name": "idtable_get_count",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "returns table count field; neighbours idtable"
+ },
+ "0xffffffff805a5a20": {
+  "name": "ipmi_mgr_chbuf_probe_model_and_fw",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805a6ba0": {
+  "name": "sbl_veri_pt_check_logid",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805a6ea0": {
+  "name": "sbl_veri_pt_check_channel_state",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805a78e0": {
+  "name": "sys_noop_stub",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805a90e0": {
+  "name": "ipmi_channel_list_unlink_entry",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805aa200": {
+  "name": "ipmi_channel_cancel_wait_by_req_kid",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805ad0e0": {
+  "name": "vsc_read_dram",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805ad490": {
+  "name": "vsc_write_dram",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805aeea0": {
+  "name": "nvme_sched_assign_resources",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805b0590": {
+  "name": "sys_fdt_find_by_field_offsets",
+  "confidence": 0.45,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805b1780": {
+  "name": "gc_gfx_queue_init_hw_regs",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805b2750": {
+  "name": "gc_gfx_queue_program_hw",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805b6730": {
+  "name": "acm_ilck_init",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805b6e70": {
+  "name": "acm_hw_start_wave",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805b83c0": {
+  "name": "snd_unit_init",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805bc880": {
+  "name": "aio_queue_process_request",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805bd3c0": {
+  "name": "aio_obj_cancel_split_entries",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805c01b0": {
+  "name": "fttrm_rotate_backup_slots",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805c04a0": {
+  "name": "fttrm_write_backup_slots",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805cd700": {
+  "name": "dmem_merge_adjacent_entries",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805cdd10": {
+  "name": "dmem_alloc_pages_locked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805cf4b0": {
+  "name": "dmem_control_acquire_release",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805cf9c0": {
+  "name": "dmem_control_copyout_info",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805cfe20": {
+  "name": "dmem_container_find_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d0130": {
+  "name": "dmem_clear_lowest_bit",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d06b0": {
+  "name": "dmem_alloc_range",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d1010": {
+  "name": "dmem_add_segment",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d1cf0": {
+  "name": "dmem_allocate_direct_memory_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d2080": {
+  "name": "dmem_free_direct_memory_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d24c0": {
+  "name": "dmem_set_allocation_protection_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d2e50": {
+  "name": "vm_map_entry_link_dap",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d34d0": {
+  "name": "vm_map_insert_dmem_segment",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d39a0": {
+  "name": "vm_map_mmap_segment_create",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d3ef0": {
+  "name": "vm_map_protect_range_check",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d61d0": {
+  "name": "vm_map_pmap_range_unwire",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d77c0": {
+  "name": "gpu_vm_map_range_walk_pdes",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d86f0": {
+  "name": "dmem_pager_alloc_page_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805d90b0": {
+  "name": "dmem_vm_object_populate_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805dbb50": {
+  "name": "dmem_object_alloc_segment",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805de330": {
+  "name": "rbtree_node_erase_fixup",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805de990": {
+  "name": "kms_alloc_id_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805def30": {
+  "name": "kms_insert_entry",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805e00b0": {
+  "name": "m2storage_gpt_build_header_entries",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805e05c0": {
+  "name": "m2storage_build_gpt_metadata",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805e0e00": {
+  "name": "m2storage_initialize_metadata",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805e1900": {
+  "name": "m2storage_nsid_ring_register",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805ecbe0": {
+  "name": "gpu_pm4_build_packet_table",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805f1340": {
+  "name": "pslink_hid_app_process_pending_state",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805f6530": {
+  "name": "dce_scanin_gl_bufmgr_map_memory",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805f67f0": {
+  "name": "mcif_bufmgr_config_buffers",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805f7aa0": {
+  "name": "trap_fatal_print",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805f8bf0": {
+  "name": "syscall_return_check_locks_and_trace",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805f9a30": {
+  "name": "pfs_lookup_node_locked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805fbbc0": {
+  "name": "rt_request_delete_and_unlink",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "string rtrequest delete plus link checks"
+ },
+ "0xffffffff805fbf40": {
+  "name": "rt_lookup_matching_entry",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805fca60": {
+  "name": "sysctl_socket_ioctl_dispatch",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805fd210": {
+  "name": "vm_trcmem_page_alloc",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805fddc0": {
+  "name": "sys_cryptomath_gf2_mod_mul",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805fe100": {
+  "name": "pctrie_insert",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805fe380": {
+  "name": "pctrie_lookup",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805fe700": {
+  "name": "pctrie_remove",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805fe9a0": {
+  "name": "ufs_susp_noop",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805fea90": {
+  "name": "ffs_susp_init",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff805feae0": {
+  "name": "ffs_susp_fini",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80600790": {
+  "name": "usb_hub_set_global_state",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80602670": {
+  "name": "usb_port_reset_recover",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80603be0": {
+  "name": "bignum_karatsuba_mul_recursive",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806041d0": {
+  "name": "bignum_karatsuba_mul_split",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806046a0": {
+  "name": "bignum_xor_mul_dispatch",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806053a0": {
+  "name": "gfx_hw_init_cp_pipe_regs",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80605fe0": {
+  "name": "acp_log_print",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80608370": {
+  "name": "gfx_dump_spi_shader_lane_regs",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80613740": {
+  "name": "softdep_flushfiles",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80613b20": {
+  "name": "softdep_purge_baditems",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80614780": {
+  "name": "softdep_worklist_collect_pending",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806156d0": {
+  "name": "ffs_flush_dirty_buffers_worklist",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80616460": {
+  "name": "softdep_drain_and_teardown",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806172e0": {
+  "name": "softdep_process_truncates",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80618140": {
+  "name": "softdep_setup_freeblocks_jaddref",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806196c0": {
+  "name": "ffs_softdep_deallocate_inodedep",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80619c50": {
+  "name": "softdep_setup_allocdirect_dep",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8061a000": {
+  "name": "softdep_deallocate_newblk",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8061b2a0": {
+  "name": "softdep_deallocate_pagedep",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "FreeBSD softdep function; missing prefix"
+ },
+ "0xffffffff8061d460": {
+  "name": "softdep_flush_freeblks_list",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8061d7b0": {
+  "name": "softdep_process_freeblks_worklist",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8061ed50": {
+  "name": "softdep_allocdirect_insert_sorted",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8061fb60": {
+  "name": "softdep_newdirblk_alloc_jaddref",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8061fef0": {
+  "name": "softdep_handle_bufwait_worklist",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "string handle_bufwait in softdep worklist"
+ },
+ "0xffffffff80621d20": {
+  "name": "softdep_merge_diradd",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "string merge_diradd in softdep context"
+ },
+ "0xffffffff80621de0": {
+  "name": "ffs_softdep_add_dirrem_dotdot",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80623d10": {
+  "name": "ufs_softdep_merge_dependencies_on_truncate",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80624190": {
+  "name": "softdep_free_jnewblk",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "string free_jnewblk in softdep journal code"
+ },
+ "0xffffffff80624f00": {
+  "name": "softdep_flush_pagedep_deps",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "string flush_pagedep_deps in softdep context"
+ },
+ "0xffffffff80625260": {
+  "name": "softdep_sync_buf",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80626200": {
+  "name": "softdep_request_cleanup",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80627260": {
+  "name": "ufs_ffs_check_blocks_suspend_bitmap",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80628030": {
+  "name": "softdep_flush_worklist_drain",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806285c0": {
+  "name": "softdep_free_work_items_dispatch",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8062aab0": {
+  "name": "ffs_softdep_bmsafemap_alloc",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8062cc90": {
+  "name": "softdep_setup_freeblocks_allocdirect",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8062dcc0": {
+  "name": "ffs_fw_next_remove_dependencies",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8062e9c0": {
+  "name": "ffs_initiate_write_inodeblock_ufs1",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8062ecd0": {
+  "name": "ffs_initiate_write_inodeblock_ufs2",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8062f950": {
+  "name": "softdep_handle_written_filepage",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80630e70": {
+  "name": "softdep_handle_written_indirdep",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80631930": {
+  "name": "deallocate_diradd",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806322f0": {
+  "name": "softdep_flush_newblk_deps",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80632710": {
+  "name": "softdep_handle_workitem_freezeino",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80633380": {
+  "name": "mbuf_chain_alloc_batch",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80634e70": {
+  "name": "dmac_setup_descriptor_table",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806353d0": {
+  "name": "dmac_init_callbacks_and_dma_engine",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80636690": {
+  "name": "turnstile_enqueue_td_lockq_prio",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80636d00": {
+  "name": "turnstile_unlink_and_wakeup",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80637a90": {
+  "name": "tcp_cc_newreno_ack_recv_state",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806383e0": {
+  "name": "hid_pswhs_send_midi_message",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80639940": {
+  "name": "ioslot_budget_refill_bandwidth",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8063a000": {
+  "name": "ioslot_check_stamp_and_schedule",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8063a7d0": {
+  "name": "gs_ioslot_alloc_and_bind",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8063b5c0": {
+  "name": "amm_memory_protect_reset_all",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8063ba70": {
+  "name": "amm_memory_suspend_resume_all",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8063c0e0": {
+  "name": "utf16_strlen",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8063eb60": {
+  "name": "sbl_msg_dump_state",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80640170": {
+  "name": "sbl_driver_connect_and_check_boot",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80640db0": {
+  "name": "thr_create_from_user_ctx",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80643270": {
+  "name": "uma_zone_ctor_init",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80646640": {
+  "name": "uma_slab_alloc_from_keg",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80646970": {
+  "name": "uma_reclaim_zones_locked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80649010": {
+  "name": "uma_zone_free_item_checked",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80649560": {
+  "name": "uma_cache_drain_bucket",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806498b0": {
+  "name": "uma_cache_flush_bucket",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8064cb70": {
+  "name": "dce_hwif_mcif_bufmgr_dump_state",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8064ec60": {
+  "name": "icc_ioc_fid_build_dump",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8064f180": {
+  "name": "icc_indicator_parse_layout_record",
+  "confidence": 0.5,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80651a60": {
+  "name": "tcp_socket_check_send_eligibility",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80652f10": {
+  "name": "tcp_connection_hash_lookup_and_dispatch",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80656350": {
+  "name": "acpi_tz_polling_thread_main",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806574f0": {
+  "name": "cfi_jump_table_dispatch_check",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80658c60": {
+  "name": "rtl_ring_alloc_init_all",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8065b5a0": {
+  "name": "ffs_superblock_validate_geometry",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8065bcc0": {
+  "name": "ffs_vget_lookup_or_alloc",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80663180": {
+  "name": "geom_part_read_cache_sector",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80663460": {
+  "name": "geom_part_probe_fw_geometry",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80663ef0": {
+  "name": "g_part_ctl_add",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80664820": {
+  "name": "g_part_ctl_create_partition",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80664f90": {
+  "name": "g_part_ctl_destroy_table",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80665780": {
+  "name": "g_part_ctl_resize",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80665d10": {
+  "name": "g_part_ctl_undo",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80668a90": {
+  "name": "scanin_start_pipe_dwb_dual_mode",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80669270": {
+  "name": "scanin_setup_pipe_settings",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80669800": {
+  "name": "scanin_vm_range_insert_mapping",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80669c50": {
+  "name": "vm_object_pctrie_remove_page_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8066b6c0": {
+  "name": "vm_object_terminate",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8066c450": {
+  "name": "vm_object_pages_madvise_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8066c890": {
+  "name": "vm_object_split_collapse_bypass",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8066f150": {
+  "name": "ppr_pfs_initialize_dec_cache",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80675f20": {
+  "name": "pfs_allocate_full_icv_cache",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80676910": {
+  "name": "pfs_fp_div_ldouble",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80676c90": {
+  "name": "pfs_pattern_match_glob",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80677720": {
+  "name": "init_tsc",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "thin wrapper returning init_TSC"
+ },
+ "0xffffffff80679880": {
+  "name": "sha256_update",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8067d8e0": {
+  "name": "net_noop_stub",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8067fdb0": {
+  "name": "lf_lock_free_pending_list",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806813c0": {
+  "name": "lf_advance_locks_depth",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80682580": {
+  "name": "soc_pmc_init_clock_gates_and_pcie",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80683d00": {
+  "name": "process_suspend_resume_sysctl_init_handler",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806842e0": {
+  "name": "gc_ioctl_dispatch_copyin_out",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806867a0": {
+  "name": "kern_freeenv",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80686a70": {
+  "name": "kern_unsetenv",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80687480": {
+  "name": "geom_disk_read_sectors",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80687770": {
+  "name": "geom_disk_read_sector_descriptor",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806880c0": {
+  "name": "pslink_device_v2gdp_callback_handler",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "expands cb_hdlr abbreviation"
+ },
+ "0xffffffff8068a320": {
+  "name": "container_binding_link",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8068a720": {
+  "name": "container_binding_save_metadata",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8068aae0": {
+  "name": "container_binding_convert_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8068af10": {
+  "name": "container_binding_sync_range",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8068b8e0": {
+  "name": "m2bfs_container_convert_atoms",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80698f80": {
+  "name": "ps5_bfs_inode_write_queue_buffers",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806999b0": {
+  "name": "m2bfs_container_sync_mapping_table",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff80699fa0": {
+  "name": "m2bfs_container_parse_config_regions",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8069b6d0": {
+  "name": "m2bfs_inode_set_block_mapping",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8069c1b0": {
+  "name": "sdma_queue_table_init",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8069c820": {
+  "name": "sdma_queue_set_user_rb",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8069cc80": {
+  "name": "sdma_queue_resume",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8069d410": {
+  "name": "sdma_dump_rb_contents",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8069df30": {
+  "name": "ffs_clrblock",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff8069dfd0": {
+  "name": "ffs_setblock",
+  "confidence": 0.72,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806a08f0": {
+  "name": "swd_thread_main_loop",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806a0dd0": {
+  "name": "str_to_integer_base_parse",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806a4fe0": {
+  "name": "devfs_vnode_reclaim_or_lookup_cached",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806a74d0": {
+  "name": "devfs_vnop_close_last_ref",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806a9100": {
+  "name": "kern_thread_priority_set_by_type",
+  "confidence": 0.5,
+  "action": "rename",
+  "why": "proc pid/tid priority setter, no ACPI"
+ },
+ "0xffffffff806a9580": {
+  "name": "resource_rtprio_copyin_copyout",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806a9e60": {
+  "name": "resource_rtprio_apply",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806ab9d0": {
+  "name": "kern_proc_resource_set_limits",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806abf70": {
+  "name": "kern_proc_resource_copyout",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806ac330": {
+  "name": "kern_getrlimit_or_setrlimit_dispatch",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806ac7c0": {
+  "name": "kern_nop_stub",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806acae0": {
+  "name": "acpi_dswexec_resolve_and_dispatch_opcode",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806ad150": {
+  "name": "sppp_lcp_input_protocol_dispatch",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806ad7e0": {
+  "name": "ppp_fsm_send_config_packet",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806b0210": {
+  "name": "ppp_fsm_idle_timeout_check",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806b1e50": {
+  "name": "sppp_lcp_alloc_ctx",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "malloc wrapper beside sppp LCP handlers"
+ },
+ "0xffffffff806b1e80": {
+  "name": "sppp_lcp_free_ctx",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "free wrapper beside sppp LCP handlers"
+ },
+ "0xffffffff806b3a50": {
+  "name": "ppp_fsm_timeout_event",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806b3e10": {
+  "name": "pap_noop_stub",
+  "confidence": 0.7,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806b4370": {
+  "name": "pap_output_packet_build",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806b4ff0": {
+  "name": "ppp_ipcp_parse_options",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806b5be0": {
+  "name": "sppp_ipcp_ia_hash_remove_addr",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806b5ee0": {
+  "name": "sppp_ipcp_ia_hash_update_addr",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806b9f80": {
+  "name": "tty_output_flush_line_buffer",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806baa10": {
+  "name": "hdmi_set_frl_sequence",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ },
+ "0xffffffff806bb1c0": {
+  "name": "hdmi_control_video_resolution_verde",
+  "confidence": 0.82,
+  "action": "keep",
+  "why": "name matches logic strings callees context"
+ }
+}
