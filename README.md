@@ -72,6 +72,7 @@ This work stands on a lot of other people's.
   (WebKit implementations referenced throughout), **null_ptr** (umtx work), **gezine**,
   **al-azif**, **horror**, **ufm42**, and the wider scene that publishes its findings.
 - The original Lua-primitive writeup on [memorycorruption.net](https://memorycorruption.net/posts/rce-lua-factorio/).
+- **Galberik** ([`Andrew-dll/galberik-userland`](https://github.com/Andrew-dll/galberik-userland), @Andriushkajs) — the WebKit userland harness this builds on.
 - [`Vicdara/ps5-webkit-1400-findings`](https://github.com/Vicdara/ps5-webkit-1400-findings) — WebKit 14.00 notes referenced here.
 - Tooling: **Ghidra** (NSA), **IDA Pro** (Hex-Rays) for static RE, and
   [`ps5nav`](https://github.com/mja00/ps5nav) for console control.
