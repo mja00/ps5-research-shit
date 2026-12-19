@@ -23,7 +23,7 @@ while len(hdr) < 32:
     c = conn.recv(32 - len(hdr))
     if not c: break
     hdr += c
-magic, fw, pad, text_base, span = struct.unpack("<8sIIQQ", hdr)
+magic, fw, pad, text_base, span = struct.unpack("<8sIIQQ", hdr[:32])
 print(f"[recv] magic={magic} fw=0x{fw:x} text_base=0x{text_base:x} span=0x{span:x}")
 
 got = 0

@@ -1,18 +1,17 @@
-// PS5 14.00 kernel dumper — streams kernel .text/.data to a PC listener.
-// Uses the SDK payload_args kernel R/W (kernel_copyout), which returns EFAULT
-// on unmapped VA instead of panicking (unlike /dev/dmem via FTP).
+// PS5 14.00 kernel .data dumper — page-sized (4KB) chunks, streams to PC.
+// v2: starts at DATA_BASE (readable runtime state), avoids .text (XOM/pipe panic),
+// uses 0x1000 chunks to stay within the kernel pipe buffer.
 #include <ps5/kernel.h>
 #include <sys/socket.h>
 #include <netinet/in.h>
 #include <arpa/inet.h>
 #include <unistd.h>
 #include <string.h>
-#include <stdio.h>
 
-#define PC_IP   "192.168.48.64"   // our desktop (host.py host)
+#define PC_IP   "192.168.48.64"
 #define PC_PORT 9099
-#define CHUNK   0x10000           // 64 KB
-#define SPAN    0x2000000         // 32 MB from TEXT_BASE (covers text+rodata+data)
+#define CHUNK   0x1000            // page-sized, pipe-safe
+#define SPAN    0x1800000         // 24 MB of .data/.bss from DATA_BASE
 
 static int send_all(int s, const void *p, size_t n) {
   const char *b = p; size_t off = 0;
@@ -21,7 +20,8 @@ static int send_all(int s, const void *p, size_t n) {
 }
 
 int main(void) {
-  intptr_t text = KERNEL_ADDRESS_TEXT_BASE;   // slid runtime base
+  intptr_t data = KERNEL_ADDRESS_DATA_BASE;   // slid, readable runtime data
+  intptr_t text = KERNEL_ADDRESS_TEXT_BASE;
   uint32_t fw   = kernel_get_fw_version();
 
   int s = socket(AF_INET, SOCK_STREAM, 0);
@@ -31,18 +31,17 @@ int main(void) {
   inet_pton(AF_INET, PC_IP, &sa.sin_addr);
   if (connect(s, (struct sockaddr*)&sa, sizeof(sa)) < 0) { close(s); return 2; }
 
-  // header: magic, fw, slid text base, span — so the PC knows the load address
-  struct { char magic[8]; uint32_t fw; uint32_t pad; uint64_t text_base; uint64_t span; } hdr;
-  memcpy(hdr.magic, "PS5KDUMP", 8);
-  hdr.fw = fw; hdr.pad = 0; hdr.text_base = (uint64_t)text; hdr.span = SPAN;
+  struct { char magic[8]; uint32_t fw; uint32_t pad; uint64_t base; uint64_t text; uint64_t span; } hdr;
+  memcpy(hdr.magic, "PS5KDAT2", 8);
+  hdr.fw = fw; hdr.pad = 0; hdr.base = (uint64_t)data; hdr.text = (uint64_t)text; hdr.span = SPAN;
   if (send_all(s, &hdr, sizeof(hdr)) < 0) { close(s); return 3; }
 
   char buf[CHUNK];
   int fail_run = 0;
   for (size_t off = 0; off < SPAN; off += CHUNK) {
-    if (kernel_copyout(text + off, buf, CHUNK) != 0) {
-      memset(buf, 0, CHUNK);   // unmapped -> zeros, keep offsets aligned
-      if (++fail_run > 64) break;   // 4 MB of solid unmapped = past the image, stop
+    if (kernel_copyout(data + off, buf, CHUNK) != 0) {
+      memset(buf, 0, CHUNK);
+      if (++fail_run > 256) break;   // 1 MB solid unmapped -> stop
     } else {
       fail_run = 0;
     }
