@@ -280,3 +280,82 @@ verified geometry above, not discovered by reload-and-pray.
 - Whether any WebCore object the groom relies on became IsoHeap'd in this Sony
   fork (checked CSSFontFace: no). If a future object is iso'd, its chunk stream
   is segregated and step-2 same-class spraying will not reach it.
+
+---
+
+## 7. Implementation (arw-v2.js)
+
+Landed in `galberik-userland/document/en/ps5/src/webkit/arw-v2.js` (a copy of the
+proven `arw.js`; `arw.js` is untouched and is the known-good A/B fallback). The
+change is **additive, toggleable, and leaves the whole existing flow intact** —
+with the flag off, arw-v2 == arw.js.
+
+### What was added
+- `seat_victim_class_s()` + helpers (`calib_num`, `calib_make_class_s_string`)
+  and one retained global `calib_seat_pool`. Called once at the top of
+  `start_exploit()`, **after** `LOAD_ENTER` and **before** the
+  `document.fonts.load('1em a, x', 'AB')` that allocates the victim `m_clients`
+  table. Implements §5: (2) fill the current class-S chunk to force a fresh one,
+  (3) burn `k0 = 2*objectsPerPage` retained class-S allocations, then return so
+  (4) the font load seats the victim at `chunk+0x3000 + k0*S`.
+- The **ArrayBuffer(192) leak carriers** (`make_face_carrier`, the OOB-read
+  primitive carrying `MAX_OP/STATUS/ID` and `0x63000000+id`) and the existing
+  `FACE_CARRIER_COUNT` / `STREAM_PAIR_COUNT` sprays and the `run_calibration`
+  fallback are **unchanged**.
+
+### Toggle + knobs (window-settable, computed defaults)
+- `window.CALIB_COMPUTED` — default on; set `false` to make the seat a no-op
+  (arw-v2 then behaves exactly like arw.js, emitting only `CALIB_SEAT enabled=0`).
+- `window.CALIB_S` — victim size class, default **80 (0x50)**.
+- `window.CALIB_K0` — low-band burn, default `2*objectsPerPage`.
+- `window.CALIB_FILL` — fresh-chunk fill count, default `objectsPerChunk`.
+- `window.CALIB_STRING_LEN` — class-S string char length, default `S-16`.
+
+### Chosen S and k0 (and why)
+- **S = 80 (0x50).** Evidence is the live calibration grid in this same file:
+  `cal_derive_phase()` computes `alloc = victim_table - 0x10` and asserts
+  `alloc % 0x50 === 0`, treating the victim `m_clients` table as an **0x50-byte
+  cell** (comment at the `calibration-derive` region: "The victim m_clients
+  table is itself an 0x50-byte cell in the same bmalloc run"). So the victim's
+  FastMalloc size class in `Neko.1400.PPR.Dist` is 80. This is stronger than the
+  doc's generic 128..512 preference because it is measured from the working
+  chain; if console A/B shows the real class differs, flip `window.CALIB_S`.
+- With S=80: `objectsPerPage = floor(4096/80) = 51`,
+  `objectsPerChunk = 51*253 = 12903`, `k0 = 2*51 = 102`,
+  computed interior offset = `0x3000 + 102*80 = 0x4FE0` (page 4/5, clear of the
+  0x3000 metadata band and far from the high boundary).
+
+### Class-S spray primitive
+8-bit (Latin1) `StringImpl` backings via
+`String.fromCharCode.apply(null, arr)` with `arr` of length `CALIB_STRING_LEN`
+and char codes in `0x41..0x80` — identical construction style to the existing
+`make_string` spray, so it is a known-good FastMalloc path. The default length
+`S-16` targets class 80 assuming a 16-byte inline StringImpl header; the header
+is build-specific, so the final length is window-tunable. Strings (not
+ArrayBuffers/typed arrays) are mandatory here: per §3 those are Primitive-Gigacage
+caged and cannot move the uncaged victim. The pool is retained in
+`calib_seat_pool` so bmalloc cannot recycle the forced chunk before the victim
+lands.
+
+### Beacon
+`beacon('CALIB_SEAT', ...)` reports
+`enabled|S|opp(objectsPerPage)|opc(objectsPerChunk)|k0|fill|strLen|interior(hex)|sprayOK`;
+`beacon('CALIB_SEAT_ERR', ...)` fires if the spray throws mid-fill (with the
+`filled`/`burned` progress). `sprayOK=1` means the fill+burn completed without
+exception — it does **not** prove the fresh chunk was forced (no in-JS leak to
+confirm from here); the real signal is the on-console calibration outcome below.
+
+### On-console A/B test plan
+Compare arw-v2 (flag on) vs arw.js across repeated loads:
+1. **Calibration pass rate** — fraction of loads reaching `CAL_DERIVED` /
+   `CAL_TARGET` (vs any `INCONCLUSIVE_*`). Expect arw-v2 ≥ arw.js.
+2. **`INCONCLUSIVE_CAL_TARGET_CHUNK_BOUNDARY` rate** — the primary metric; the
+   seat exists to drive this toward 0 (plus `STAGE_ADDRESS_VALIDATION` /
+   `CAL_UNSAFE|phase-unresolved`).
+3. **Control**: run arw-v2 with `window.CALIB_COMPUTED=false` — must match arw.js
+   rates exactly (isolates the seat from any other arw-v2 drift).
+4. **Tuning sweep** (only if (2) does not drop): hold the console and sweep
+   `window.CALIB_S` (64/80/96/128), `window.CALIB_STRING_LEN` (±8 around S-16),
+   and `window.CALIB_FILL` (objectsPerChunk, 2×) reading back the `CALIB_SEAT`
+   beacon and the resulting boundary rate. Pin the S/strLen that minimizes the
+   boundary rate, then bake as the default.
