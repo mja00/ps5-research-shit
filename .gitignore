@@ -74,3 +74,9 @@ elfldr-bootstrap/kdump/*.elf
 **/kernel*.bin
 **/kernel*.bin.gz
 **/*-live.bin*
+
+# dumped firmware modules (re-dumpable, large) — keep manifests only
+dumps/**/*.sprx
+dumps/**/*.self
+dumps/**/*.elf
+dumps/**/*.bin
