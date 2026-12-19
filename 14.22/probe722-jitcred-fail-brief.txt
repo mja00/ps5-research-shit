@@ -1,0 +1,23 @@
+PROBE722 M5 PORT — jit_cred read fails with ENOTTY. Need the fix.
+
+STATUS: Your M5 port is applied and WORKING up to the JIT entry:
+  P722$ ready=1 hit=7168 verifyOk=1   <- hit lands, debug menu writes, root confirmed
+  P722JX0 proc=0xffffa2963811ccf0 | liveCred=0x0 | oldCred=0xffffa29237513e00 | same=0 | rd=-1,-1 | ok=0 | phase=cleanup | err=25
+
+DIAGNOSIS:
+- oldCred (q.cred=0xffffa29237513e00) is a VALID kernel ptr (resolved line 1234, BEFORE setuid0 line 675).
+- setuid0 crcopy'd a new cred, so jit_cred correctly re-reads proc+0x40 (q.curProc+0x40).
+- BUT the read returns -1,-1 with err=25 (ENOTTY) on jcLo/jcHi (ioctl hitFd+36/+37, 0x4004a101).
+- My jit_cred builder is byte-identical to the WORKING 'dRd' (line 710) and 'cpRd' (line 847) read phases:
+  same p722PushSrc(q,calls,q.srcBuf,'jc') + sv0/pm4W24 cmdW + sv1 cmdR + gcFd submit + sleep + hitFd+36/37 readback.
+
+QUESTION: Why does the identical read pattern fail in the jit_cred phase (R>=20 escalate dispatch) when it works in the walk/verify phases?
+Hypotheses to check:
+  1. q.sv0/q.sv1/q.pm4W24/q.submitBufW/q.gcFd — are these still the LIVE/active submit-state objects by the time the R>=20 'jit_cred' phase runs? (The walk may have repointed or consumed them.)
+  2. Does q.srcBuf still hold the valid forged-fd overwrite template at JIT time, or did a later phase (testwrite/restore) clobber it?
+  3. Is hitFd+36 still a valid forged fd after verify/restore, or was it closed?
+  4. err=25 ENOTTY specifically = the fd is not the GPU char dev anymore (fd state lost) OR the submit didn't repoint it.
+
+NEED: exact edit so jit_cred's proc+0x40 read lands (rd != -1). If the live re-read is fundamentally unavailable at R>=20, alternative: capture the post-setuid live cred DURING probe722's existing post-setuid root-verify reads (where the fd is known-good) into a q.liveCred field, and have jit_read/jit_write use THAT instead of re-reading in jit_cred.
+
+Deliver the fix as before/after edit blocks to 14.22/probe722-jitcred-fix.md. Static only; I apply+test.

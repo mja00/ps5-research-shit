@@ -1,0 +1,37 @@
+PROBE722 M5 — jit_read/jit_write use DEAD slots. ROOT CAUSE FOUND. Rewrite needed.
+
+PROGRESS: jit_cred fix WORKED. P722JX1 cred=0xffffdab03eb26800 (valid live cred captured).
+BUT jit_read's reads failed: caps1=0 | rd=-1,-1,-1,-1,-1 | err=25 ENOTTY.
+
+ROOT CAUSE (CONFIRMED by slot analysis, NOT "forge primitive dead"):
+- The forged-fd ioctl primitive WORKS post-remap, but ONLY via slots 36-39 (reads) and slot 40 (writes).
+- ALL working post-remap reads use hitFd+36..39 (dRd/vwRd/cpRd, ioctl 0x4004a101).
+- ALL working post-remap writes use hitFd+40 (syscall 123 fchown: raMap/vpMap/raRest etc).
+- MY jit_read wrongly uses hitFd+7/8/9/17/18 -> those slots are NEVER re-forged after R15 -> ENOTTY.
+- MY jit_write wrongly uses hitFd+20/21 -> same problem.
+- Slots 36-39 and 40 are the ONLY live forged slots at R>=20 (re-forged by each p722PushSrc submit
+  in the post-remap phases). Slots 7/8/9/17/18/20/21 carry stale/invalid fops by R>=20.
+
+THE FIX (rewrite jit_read + jit_write to use ONLY slots 36-39 for reads, slot 40 for writes):
+
+jit_read needs to read 5 dwords: cred+0x68 (caps1.lo), +0x6c (caps1.hi), +0x80, +0x84, +0x88.
+  Only 4 read slots (36-39) available per submit. So split into 2 sub-batches like other phases do,
+  OR read the 5 fields across two read_copypte-style submits. Model EXACTLY on read_copypte
+  (lines 835-847): set slotOffs[36+i] = targetAddr+i*4-0xbc, p722PushSrc, cmdW/cmdR/submit/sleep,
+  then hitFd+36+i ioctl -> drOut+i*4. Read caps1.lo/hi via 36/37, then a second submit for 0x80/0x84/0x88.
+
+jit_write needs 2 writes: caps1.hi |= 0x60000000 (at cred+0x68, the hi dword at +0x6c), and
+  attr byte 0x82 |= 0x80. Model EXACTLY on the raMap write (line 725): set slotOffs[40] =
+  writeTargetAddr - 0x14, p722PushSrc, submit, then syscall 123 [hitFd+40, lo, hi]. One target
+  per submit, so 2 submits. The fchown deposits 8 bytes; use the a80/a84/a88 reconstruction already
+  in the current jit_write for the unaligned 0x82 write.
+
+Readbacks (to verify bits landed): also via slots 36-39, one more submit.
+
+KEY CONSTRAINT: between EACH ioctl/syscall-123 against hitFd+36..40, you MUST do a fresh
+p722PushSrc + cmdW + cmdR + submit + sleep to re-forge the slot at the new target address
+(that's what read_copypte and raMap do, and why they work). The slot is only valid for the
+target the immediately-preceding submit forged it to.
+
+Deliver the full rewritten jit_read + jit_write builder blocks AND their done-handlers (the
+read-order changes) as before/after edits to 14.22/probe722-jitread-fix.md. node --check. Static only.

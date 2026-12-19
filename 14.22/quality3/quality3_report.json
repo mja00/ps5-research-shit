@@ -1,0 +1,184 @@
+{
+ "apply": 123,
+ "protected_exact": 814,
+ "skipped": {
+  "low_conf": 30,
+  "protected": 0,
+  "same": 0,
+  "collision_db": 3,
+  "collision_wave": 0,
+  "invalid": 0
+ },
+ "details": {
+  "low_conf": [
+   [
+    "0xffffffff8049d540",
+    "bt_slot_register_device_handle",
+    0.5
+   ],
+   [
+    "0xffffffff806a9100",
+    "kern_thread_priority_set_by_type",
+    0.5
+   ],
+   [
+    "0xffffffff80a93610",
+    "ufs_snapshot_block_map_search",
+    0.5
+   ],
+   [
+    "0xffffffff80c74010",
+    "sbl_fwd_track_key_slot_counters",
+    0.5
+   ],
+   [
+    "0xffffffff80ce41f0",
+    "smi_cl45_copyin_string_and_transfer",
+    0.5
+   ],
+   [
+    "0xffffffff80ce47a0",
+    "vm_map_timing_snapshot_by_pid",
+    0.5
+   ],
+   [
+    "0xffffffff80ced650",
+    "tcp_pcb_hash_lookup_and_reset_connection",
+    0.5
+   ],
+   [
+    "0xffffffff80dd6210",
+    "array_insert_entry_shift_right_memmove",
+    0.5
+   ],
+   [
+    "0xffffffff80deb6e0",
+    "hid_device_build_status_report_from_slots",
+    0.5
+   ],
+   [
+    "0xffffffff80debae0",
+    "hid_device_check_and_forward_report",
+    0.5
+   ],
+   [
+    "0xffffffff80df61b0",
+    "hid_slot_lookup_and_validate_by_id",
+    0.5
+   ],
+   [
+    "0xffffffff80e254b0",
+    "hid_auth_retry_counter_check",
+    0.5
+   ],
+   [
+    "0xffffffff80e63260",
+    "dce_check_flip_mode_permission",
+    0.5
+   ],
+   [
+    "0xffffffff80e650e0",
+    "decrypt_and_verify_tagged_blob",
+    0.5
+   ],
+   [
+    "0xffffffff80e66d40",
+    "ip6_insert_destopt_annotation",
+    0.5
+   ],
+   [
+    "0xffffffff80e68310",
+    "codec_kmd_wait_engine_idle_timeout",
+    0.5
+   ],
+   [
+    "0xffffffff80e6a400",
+    "sce_codec_kmd_validate_buffer_range",
+    0.5
+   ],
+   [
+    "0xffffffff80e78220",
+    "small_key_cache_insert_remove",
+    0.5
+   ],
+   [
+    "0xffffffff80e7f400",
+    "bfs_container_nsid2_collect_write_extents",
+    0.5
+   ],
+   [
+    "0xffffffff80eb32e0",
+    "udf_node_read_icb_descriptor",
+    0.5
+   ],
+   [
+    "0xffffffff80ee1af0",
+    "sbl_ss_lookup_and_read_block",
+    0.5
+   ],
+   [
+    "0xffffffff8049dbe0",
+    "bt_slot_update_bound_device_info",
+    0.45
+   ],
+   [
+    "0xffffffff80c94760",
+    "usb_device_activate_and_resume",
+    0.45
+   ],
+   [
+    "0xffffffff80df8040",
+    "hid_slot_mode_set_program_timing",
+    0.45
+   ],
+   [
+    "0xffffffff80df8460",
+    "hid_session_get_counter_state_copy",
+    0.45
+   ],
+   [
+    "0xffffffff80e07fa0",
+    "hid_build_report_partial_flush",
+    0.45
+   ],
+   [
+    "0xffffffff80e54c90",
+    "mp4_coredump_request_decide",
+    0.45
+   ],
+   [
+    "0xffffffff80e87980",
+    "bfs_nsid2_map_resolved_blocks",
+    0.45
+   ],
+   [
+    "0xffffffff80ed7c60",
+    "scsi_build_ext_rw_cdb",
+    0.45
+   ],
+   [
+    "0xffffffff80e06200",
+    "hid_feature_bit_test_and_index",
+    0.4
+   ]
+  ],
+  "protected": [],
+  "same": [],
+  "collision_db": [
+   [
+    "0xffffffff80624f00",
+    "softdep_flush_pagedep_deps"
+   ],
+   [
+    "0xffffffff806ccb40",
+    "m2storage_check_user_range"
+   ],
+   [
+    "0xffffffff805671c0",
+    "ppfs_get_idblk_offset_icv"
+   ]
+  ],
+  "collision_wave": [],
+  "invalid": []
+ }
+}

@@ -1,0 +1,2612 @@
+{
+ "0xffffffff80d19540": {
+  "name": "sce_sbl_auth_mgr_verify_key_blob",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d19890": {
+  "name": "sce_sbl_auth_mgr_set_key_blob",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d19ac0": {
+  "name": "sce_sbl_auth_mgr_get_key_blob_copy",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d19bf0": {
+  "name": "sce_sbl_auth_mgr_set_key_blob_raw",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d19cf0": {
+  "name": "sce_regmgr_hdd_worker_thread_main",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "SceRegMgrHdd thread string in body"
+ },
+ "0xffffffff80d19e60": {
+  "name": "sce_sbl_driver_parse_kernel_option_string",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d1ca20": {
+  "name": "ffs_alloc_block_coloring_get_entry",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d1d260": {
+  "name": "ffs_alloc_find_free_block_cluster",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d28ae0": {
+  "name": "ffs_alloc_block_in_cylinder_group",
+  "confidence": 0.72,
+  "action": "rename",
+  "why": "cg block allocation; cylinder group in FFS"
+ },
+ "0xffffffff80d29240": {
+  "name": "ffs_block_coloring_alloc_fragment_range",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d32720": {
+  "name": "pslink_cdc_data_pull_transfer_setup",
+  "confidence": 0.68,
+  "action": "rename",
+  "why": "snake_case dataPull segment only"
+ },
+ "0xffffffff80d37e50": {
+  "name": "pslink_service_v1_adapter_handle_request",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "expands req; forwards service request"
+ },
+ "0xffffffff80d38e20": {
+  "name": "pslink_service_v1_adapter_callback_handler",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "snake_case v1adapter callback handler"
+ },
+ "0xffffffff80d395d0": {
+  "name": "pslink_service_v1_adapter_fill_network_device_state",
+  "confidence": 0.78,
+  "action": "rename",
+  "why": "snake_case shortened to fit 56 chars"
+ },
+ "0xffffffff80d396e0": {
+  "name": "pslink_service_v1_adapter_process_dev_conn_state",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d399f0": {
+  "name": "pslink_service_v1_adapter_handle_bt_wake_on_dev",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "wakeon split wake_on"
+ },
+ "0xffffffff80d39ba0": {
+  "name": "pslink_service_get_service_handle_index",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "compares handle fields returns index"
+ },
+ "0xffffffff80d39c20": {
+  "name": "pslink_service_v1_adapter_fill_nearby_dev_info",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d39eb0": {
+  "name": "pslink_service_v1_adapter_validate_handle_commit",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "shortened snake_case to fit 56 chars"
+ },
+ "0xffffffff80d3a020": {
+  "name": "pslink_service_hmd_cr_write_log_record",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "snake_case; cr kept from original"
+ },
+ "0xffffffff80d3aac0": {
+  "name": "sce_deci_fpd_get_vblank_info_copyout",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3ac60": {
+  "name": "sce_deci_fpd_set_plane_config_handler",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3af40": {
+  "name": "sce_deci_fpd_alloc_next_flip_slot",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3b1a0": {
+  "name": "sce_deci_fpd_query_flip_status",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3b3d0": {
+  "name": "sce_deci_fpd_pager_flush_swap_fast",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "body dequeues usb xfer locked"
+ },
+ "0xffffffff80d3b430": {
+  "name": "sce_deci_fpd_pager_flush_overcommit_fast",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "body completes usb xfer starts next"
+ },
+ "0xffffffff80d3b490": {
+  "name": "sce_deci_fpd_set_output_mode_copyin",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3b6b0": {
+  "name": "sce_deci_fpd_get_signal_info_copyout",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3d5c0": {
+  "name": "sce_deci_fpd_copyout_flip_state",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3d6f0": {
+  "name": "sce_deci_fpd_copyin_vb_mode",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3d7b0": {
+  "name": "sce_deci_fpd_copyin_vb_mode_cfg",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3d870": {
+  "name": "sce_deci_fpd_copyin_signal_enable",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3d980": {
+  "name": "sce_deci_fpd_set_vtotal_by_id",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3d9e0": {
+  "name": "sce_deci_fpd_update_signal_state",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3db80": {
+  "name": "sce_deci_fpd_copyout_signal_info",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3dc60": {
+  "name": "sce_deci_fpd_stub_return_zero",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3dc70": {
+  "name": "sce_deci_fpd_set_flip_flag",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3dcd0": {
+  "name": "sce_deci_fpd_notify_mbus_serial",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3ddf0": {
+  "name": "sce_deci_fpd_release_vb_buffers",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3de70": {
+  "name": "sce_deci_fpd_unref_vb_buffers",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d3ea70": {
+  "name": "hmd_dfu_attach_setup_xfer",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d45290": {
+  "name": "console_putc_dispatch_all",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d47ab0": {
+  "name": "tmpfs_vnop_rename",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d4c410": {
+  "name": "dynlib_proc_initialize_step2",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d50280": {
+  "name": "dynlib_deallocate_obj",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d50d70": {
+  "name": "dynlib_load_prx_resolve_path_and_map",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d58620": {
+  "name": "rtld_reloc_relr_apply",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d597c0": {
+  "name": "sce_kernel_sqlite_path_segment_b64_decode_u64",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "base64 alphabet loop accumulates u64"
+ },
+ "0xffffffff80d59850": {
+  "name": "sce_kernel_invoke_copyout_callback_with_ref",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d59a40": {
+  "name": "sce_kernel_copyin_user_ptr_checked",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d59c80": {
+  "name": "sce_kernel_resolve_and_copyout_reloc_target",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d5a940": {
+  "name": "sce_kernel_hash_symbol_name_elf_gnu",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d65760": {
+  "name": "ufs_bfs_inode_alloc_block_map",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d68f50": {
+  "name": "ufs_inode_indir_sync_and_truncate",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d6c140": {
+  "name": "ip6_output_send_with_cksum_prep",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d6ccb0": {
+  "name": "sce_deci_fpd_prepare_ipmi_command",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case deci fpd ipmi"
+ },
+ "0xffffffff80d6d1f0": {
+  "name": "sce_fpd_ipmimgr_dispatch_request",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d6e3d0": {
+  "name": "ipmimgr_get_message_by_session_kid",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d73cf0": {
+  "name": "pslink_service_v2_gpio_init",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case v2 gpio"
+ },
+ "0xffffffff80d73d40": {
+  "name": "pslink_service_v2_gpio_unload",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case v2 gpio"
+ },
+ "0xffffffff80d73d90": {
+  "name": "pslink_service_v2_gpio_attach",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case v2 gpio"
+ },
+ "0xffffffff80d73fc0": {
+  "name": "pslink_service_v2_gpio_led_status_request_handler",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "reqHdlr expanded request handler"
+ },
+ "0xffffffff80d741c0": {
+  "name": "pslink_service_v2_gpio_action_callback",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "actionCb expanded action callback"
+ },
+ "0xffffffff80d74470": {
+  "name": "pslink_service_v2_gpio_detach",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d74570": {
+  "name": "pslink_service_v2_gpio_callback_handler",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "cbHdlr expanded; generic gpio callback"
+ },
+ "0xffffffff80d74840": {
+  "name": "pslink_service_v2_gpio_events",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "gpioEvents string confirms events handler"
+ },
+ "0xffffffff80d74b00": {
+  "name": "pslink_service_v2_gpio_action_hold_wipe_callback",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "actionHoldWipeCb expanded"
+ },
+ "0xffffffff80d77580": {
+  "name": "ps5_kernel_flush_pending_mapping_queue",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d78c90": {
+  "name": "pslink_sys_get_thread_id",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "returns thread id field"
+ },
+ "0xffffffff80d78ca0": {
+  "name": "wlc_sta_load_irq_tx_ring",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d7aae0": {
+  "name": "wlc_sta_build_assoc_req_ies",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d7c680": {
+  "name": "wlan_join_build_assoc_req",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d80f20": {
+  "name": "hdmi_hw_init_registers",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d82250": {
+  "name": "hdmi_ioctl_dispatch",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d84a80": {
+  "name": "kern_json_encode_utf8_char",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d863f0": {
+  "name": "kern_json_parse_object",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d8e510": {
+  "name": "sce_kernel_dmem_allocate_internal",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d8e9a0": {
+  "name": "sce_kernel_dmem_map_flex",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "wrapper tail-calls dispatch with zero"
+ },
+ "0xffffffff80d8e9c0": {
+  "name": "sce_kernel_dmem_map_check_dispatch",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d8eac0": {
+  "name": "sce_kernel_dmem_map_check_wrapper",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d8eae0": {
+  "name": "sce_kernel_dmem_query_handle_lookup",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d8ede0": {
+  "name": "sce_kernel_dmem_release_internal",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d8ee00": {
+  "name": "sce_kernel_dmem_set_state_clamp_active",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d8ee20": {
+  "name": "sce_kernel_dmem_get_base_offset",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "returns object plus fixed offset"
+ },
+ "0xffffffff80d8ee40": {
+  "name": "sce_kernel_dmem_set_flag",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "sets boolean flag via dispatch"
+ },
+ "0xffffffff80d8ee60": {
+  "name": "sce_kernel_dmem_set_range",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "stores range pair fields"
+ },
+ "0xffffffff80d8ee80": {
+  "name": "sce_kernel_dmem_is_ready_check",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d8eeb0": {
+  "name": "sce_kernel_dmem_is_pending_check",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d8eee0": {
+  "name": "sce_kernel_dmem_query_attr",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "looks up attribute; lookup is mechanism"
+ },
+ "0xffffffff80d8eff0": {
+  "name": "sce_kernel_dmem_set_mode_store",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d8f010": {
+  "name": "sce_kernel_dmem_get_mode_load",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80d8f070": {
+  "name": "sce_kernel_dmem_set_policy",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "dispatches policy value 0 or 2"
+ },
+ "0xffffffff80d917f0": {
+  "name": "ipmimgr_event_dispatch_queue_pop",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80d95df0": {
+  "name": "ipfw_table_match_packet_lookup",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80da0630": {
+  "name": "sce_camera_proc_config_set_config_impl",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da0bc0": {
+  "name": "sce_camera_proc_config_set_config",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da0ca0": {
+  "name": "sce_camera_proc_config_get_config",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da0d40": {
+  "name": "sce_camera_proc_config_start_pid",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da0e40": {
+  "name": "sce_camera_proc_config_stop_pid",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da0f90": {
+  "name": "sce_camera_proc_config_set_video_sync",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da1060": {
+  "name": "sce_camera_proc_config_get_video_sync",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da1110": {
+  "name": "sce_camera_proc_config_is_any_pid_active",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da12b0": {
+  "name": "sce_camera_proc_config_close_pid",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da1330": {
+  "name": "sce_camera_proc_config_get_attribute",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da13a0": {
+  "name": "sce_camera_proc_config_check_other_pid_active",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da1410": {
+  "name": "sce_camera_proc_config_is_pid_active",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da1430": {
+  "name": "sce_camera_proc_config_check_any_active",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da1630": {
+  "name": "sce_camera_proc_config_get_combined_flags",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da1760": {
+  "name": "sce_camera_proc_config_set_pid_field_528",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "writes pid field offset 528"
+ },
+ "0xffffffff80da1790": {
+  "name": "sce_camera_proc_config_find_entry_by_pid",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da1980": {
+  "name": "sce_camera_proc_config_init_table",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da1af0": {
+  "name": "sce_camera_proc_config_update_entry",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80da4fa0": {
+  "name": "ioctl_ctx_dispatch_slot_request",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80da7f60": {
+  "name": "aiomtx_request_submit_setup",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80dae050": {
+  "name": "rangelock_lookup_insert_range",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80dae700": {
+  "name": "rangelock_split_and_lock_range",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80db4a40": {
+  "name": "vm_page_alloc_container_pindex",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80db5720": {
+  "name": "vm_phys_alloc_try_cache_reserve",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80db63e0": {
+  "name": "vm_page_reclaim_run",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80dbc500": {
+  "name": "thread_suspend_check_sched_mode",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80dc0830": {
+  "name": "pslink_service_v1_dfu_sema_init",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case v1 dfu"
+ },
+ "0xffffffff80dc0880": {
+  "name": "pslink_service_v1_dfu_unload",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case v1 dfu"
+ },
+ "0xffffffff80dc08d0": {
+  "name": "pslink_service_v1_dfu_attach",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case v1 dfu"
+ },
+ "0xffffffff80dc12c0": {
+  "name": "pslink_service_v1_dfu_detach",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case v1 dfu"
+ },
+ "0xffffffff80dc13d0": {
+  "name": "pslink_service_v1_dfu_callback_handler",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "cbHdlr expanded callback handler"
+ },
+ "0xffffffff80dc1bd0": {
+  "name": "pslink_crypto_map_cert_error_code",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "maps certificate error codes"
+ },
+ "0xffffffff80dc1ca0": {
+  "name": "pslink_service_v1_dfu_get_updater_telemetry",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case updater telemetry"
+ },
+ "0xffffffff80dc1e90": {
+  "name": "pslink_log_write_callwheel_stat",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "snake_case callwheel stat"
+ },
+ "0xffffffff80dc1f60": {
+  "name": "dfu_swap_read_write_header",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dc2300": {
+  "name": "dfu_swap_write_sector_aligned",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dc3470": {
+  "name": "pslink_dfu_read_write_swap_region",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "rw expanded read write"
+ },
+ "0xffffffff80dc6330": {
+  "name": "callout_stop_or_drain",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80dc8e00": {
+  "name": "pslink_service_v2_controller_init",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case v2 controller"
+ },
+ "0xffffffff80dc8ed0": {
+  "name": "pslink_service_v2_controller_unload",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case v2 controller"
+ },
+ "0xffffffff80dc8f80": {
+  "name": "pslink_service_v2_controller_attach",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case v2 controller"
+ },
+ "0xffffffff80dca2f0": {
+  "name": "pslink_sys_ctl_dispatch",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80dcad30": {
+  "name": "pslink_service_v2_controller_refresh_data",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dcadc0": {
+  "name": "pslink_service_v2_controller_detach",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dcc300": {
+  "name": "pslink_service_v2_controller_generate_crypto_key_locked",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dcc560": {
+  "name": "pslink_service_v2_controller_decrypt_feature_report",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case shortened dropping locked suffix"
+ },
+ "0xffffffff80dcc7d0": {
+  "name": "pslink_service_v2_controller_decrypt_input_report_locked",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case locked decrypt input report"
+ },
+ "0xffffffff80dcca40": {
+  "name": "pslink_service_v2_controller_report_lock_enable",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "reportLock split report lock"
+ },
+ "0xffffffff80dcca70": {
+  "name": "pslink_service_v2_controller_encrypt_output_report",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "snake_case shortened dropping locked suffix"
+ },
+ "0xffffffff80dce9b0": {
+  "name": "smu_send_mailbox_cmd",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80de0230": {
+  "name": "pslink_service_v2_pd_unload",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80de0280": {
+  "name": "pslink_service_v2_pd_attach",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80de0d40": {
+  "name": "pslink_service_v2_pd_detach",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80de2210": {
+  "name": "pslink_service_v2_pd_init_device_record",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80de2310": {
+  "name": "pslink_service_v2_pd_retry_legacy_read_locked",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80de23d0": {
+  "name": "pslink_service_v2_pd_reset_to_phase_five_locked",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80de2460": {
+  "name": "pslink_service_v2_pd_start_wipe_verify_locked",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80de2520": {
+  "name": "pslink_service_v2_pd_is_paired_locked",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80de26a0": {
+  "name": "pslink_service_v2_pd_get_paired_peer_addr_locked",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80de2730": {
+  "name": "pslink_service_v2_pd_is_service_active",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80de2ae0": {
+  "name": "pslink_pd_table_lookup_or_insert",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80de35c0": {
+  "name": "hid_move_connection_check_and_setup",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80de3db0": {
+  "name": "hid_move_report_status_compute",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80de4520": {
+  "name": "hid_move_state_machine_dispatch",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80de5620": {
+  "name": "hid_hmd2_initialize_device",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80de9f30": {
+  "name": "hid_scan_controller_list_and_bind",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80deb050": {
+  "name": "sysctl_fill_ccb_profile",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80dedb50": {
+  "name": "net_wlan_process_rx_frame",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "word order verb before object"
+ },
+ "0xffffffff80dee340": {
+  "name": "sce_gnm_kernel_process_command_buffer_update_rate_ctrl",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dee9e0": {
+  "name": "sce_gnm_kernel_process_command_buffer_update_frame_state",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80def100": {
+  "name": "sce_gnm_process_command_buffer_submit_dma_request",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "shortened dropping kernel token"
+ },
+ "0xffffffff80def2b0": {
+  "name": "sce_gnm_process_command_buffer_update_bandwidth_ctrl",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "shortened dropping kernel token"
+ },
+ "0xffffffff80def6d0": {
+  "name": "sce_gnm_kernel_process_command_buffer_flush_all_contexts",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80def810": {
+  "name": "sce_gnm_kernel_lookup_context_slot_by_handle",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80def830": {
+  "name": "sce_gnm_kernel_lookup_context_slot_by_index",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80def860": {
+  "name": "sce_gnm_kernel_lookup_context_slot_by_name",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80def880": {
+  "name": "sce_gnm_kernel_set_context_slot_flags",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80df0b90": {
+  "name": "gpu_hw_reset_and_reinit_units",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80df1230": {
+  "name": "ps5_dbg_ioctl_dispatch_fw_handle",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80df1c00": {
+  "name": "ps5_dbg_proc_teardown",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80df26a0": {
+  "name": "sce_kernel_lookup_and_send_dest_lookup",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80df3d40": {
+  "name": "sce_kernel_lookup_object_and_send",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80df3ec0": {
+  "name": "sce_kernel_recv_object_default_flags",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "calls recv_with_flags(8,0); not send"
+ },
+ "0xffffffff80df3ee0": {
+  "name": "sce_kernel_recv_object_with_flags",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "core recv object with flags"
+ },
+ "0xffffffff80df4080": {
+  "name": "sce_kernel_recv_object_flags_8_2",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "tail-calls recv_with_flags(8,2)"
+ },
+ "0xffffffff80df40a0": {
+  "name": "sce_kernel_recv_object_flags_8_1",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "tail-calls recv_with_flags(8,1)"
+ },
+ "0xffffffff80df40c0": {
+  "name": "sce_kernel_recv_object_flags_8_3",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "tail-calls recv_with_flags(8,3)"
+ },
+ "0xffffffff80df40e0": {
+  "name": "sce_kernel_recv_object_flags_9_0",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "tail-calls recv_with_flags(9,0)"
+ },
+ "0xffffffff80df4100": {
+  "name": "sce_kernel_dbg_submit_cmd_checked",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80df5630": {
+  "name": "sony_sce_usbd_dev_set_ep_state",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80df57d0": {
+  "name": "sony_sce_usbd_dev_set_config_index",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80df58a0": {
+  "name": "sony_sce_usbd_dev_query_feature_flag",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80df5910": {
+  "name": "sony_sce_usbd_dev_clear_pending_transfers",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80df5950": {
+  "name": "sony_sce_usbd_dev_fill_descriptor_state",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80df5c00": {
+  "name": "sony_sce_usbd_dev_set_power_params",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80df5cb0": {
+  "name": "sony_sce_usbd_dev_store_endpoint_config",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80df5e10": {
+  "name": "sony_sce_usbd_dev_attach_endpoint_request",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80df5f00": {
+  "name": "sony_sce_usbd_dev_check_vendor_id_whitelist",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80df7710": {
+  "name": "gpu_dce_flip_program_plane_state",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80df9540": {
+  "name": "sony_pad_ctrl_fill_report_from_cfg_array",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80dfb4b0": {
+  "name": "sce_sbl_auth_mgr_sm_send_request_ctx",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfb570": {
+  "name": "sce_sbl_auth_mgr_sm_dispatch_packet",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfb620": {
+  "name": "sce_sbl_auth_mgr_sm_set_session_keys",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfb880": {
+  "name": "sce_sbl_auth_mgr_sm_get_session_id",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfb900": {
+  "name": "sce_sbl_auth_mgr_sm_register_session",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfbb00": {
+  "name": "sce_sbl_auth_mgr_sm_complete_register",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfbc50": {
+  "name": "sce_sbl_auth_mgr_sm_register_key_blob",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfbed0": {
+  "name": "sce_sbl_auth_mgr_sm_complete_key_blob",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfc010": {
+  "name": "sce_sbl_auth_mgr_sm_get_shared_object",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfc050": {
+  "name": "sce_sbl_auth_mgr_sm_get_device_key_handle",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfc0d0": {
+  "name": "sce_sbl_auth_mgr_sm_set_global_context",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfc0e0": {
+  "name": "sce_sbl_driver_set_soc_power_state",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfc3f0": {
+  "name": "sce_sbl_driver_is_device_in_list",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfc440": {
+  "name": "sce_sbl_driver_is_matching_device_id",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfc460": {
+  "name": "sce_sbl_driver_get_device_versions",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfc4d0": {
+  "name": "sce_sbl_driver_get_device_status",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfc640": {
+  "name": "sce_sbl_driver_update_device_firmware",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfcbd0": {
+  "name": "sce_sbl_driver_get_device_info",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfcdb0": {
+  "name": "sce_sbl_driver_get_device_config",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfcf00": {
+  "name": "sce_sbl_driver_copy_device_descriptor",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfcf50": {
+  "name": "sce_video_out_find_device_by_handle",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfd050": {
+  "name": "sce_video_out_get_info_for_port",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfd0c0": {
+  "name": "sce_video_out_set_attribute_list",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfd1b0": {
+  "name": "sce_video_out_set_timeout_value_first",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "first timeout global; default 100000"
+ },
+ "0xffffffff80dfd1d0": {
+  "name": "sce_video_out_find_device_type_1356_3302",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "body matches device words 1356 and 3302"
+ },
+ "0xffffffff80dfd240": {
+  "name": "sce_video_out_find_device_type_1356_3303",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "body matches device words 1356 and 3303"
+ },
+ "0xffffffff80dfd2f0": {
+  "name": "sce_video_out_find_device_type_3679",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfd360": {
+  "name": "sce_video_out_find_device_type_1476",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfd3d0": {
+  "name": "sce_video_out_stamp_device_activity_time",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "stamps monotonic usec at device+32576"
+ },
+ "0xffffffff80dfd4a0": {
+  "name": "sce_video_out_clear_pending_count_and_stamp_time",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "stamps usec plus zeroes type-dependent counter"
+ },
+ "0xffffffff80dfd5d0": {
+  "name": "sce_video_out_find_device_by_index",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfd660": {
+  "name": "sce_video_out_find_device_by_event_code",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfd790": {
+  "name": "sce_video_out_flush_pending_notify",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfd7b0": {
+  "name": "sce_video_out_set_notify_pending_flag",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfd7c0": {
+  "name": "sce_video_out_set_timeout_value_second",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "second timeout global; default 100000"
+ },
+ "0xffffffff80dfd7e0": {
+  "name": "sce_video_out_set_config_pair_first",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "stores pair to first global pair"
+ },
+ "0xffffffff80dfd800": {
+  "name": "sce_video_out_set_config_pair_second",
+  "confidence": 0.7,
+  "action": "rename",
+  "why": "stores pair to second global pair"
+ },
+ "0xffffffff80dfdfb0": {
+  "name": "sce_sbl_auth_mgr_check_secure_device_access",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfe230": {
+  "name": "sce_sbl_auth_mgr_validate_device_state",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfe5e0": {
+  "name": "sce_sbl_auth_mgr_check_and_commit_transition",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfe810": {
+  "name": "sce_sbl_auth_mgr_forward_device_request",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfe8c0": {
+  "name": "sce_sbl_auth_mgr_dispatch_locked_request",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfe970": {
+  "name": "sce_sbl_auth_mgr_start_rate_window",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfe9f0": {
+  "name": "sce_sbl_auth_mgr_get_rate_window_status",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfeab0": {
+  "name": "sce_sbl_auth_mgr_reset_rate_window",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfeb10": {
+  "name": "sce_sbl_driver_set_auth_info_ctrl",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfed60": {
+  "name": "sce_sbl_driver_get_slot_info",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfee60": {
+  "name": "sce_sbl_driver_set_peer_key_property",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dfef80": {
+  "name": "sce_sbl_driver_set_peer_key_state",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dff010": {
+  "name": "sce_sbl_driver_get_capability_flags",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dff0a0": {
+  "name": "sce_sbl_driver_send_request_with_key",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dff420": {
+  "name": "sce_sbl_driver_get_slot_status",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dff4f0": {
+  "name": "sce_sbl_driver_read_slot_buffer",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dff5e0": {
+  "name": "sce_sbl_driver_read_slot_ext_info",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dff760": {
+  "name": "sce_gnm_driver_set_display_flip_mode",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dff7f0": {
+  "name": "sce_gnm_driver_start_stream_output_trace",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dffa10": {
+  "name": "sce_gnm_driver_get_color_buffer_state",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dffac0": {
+  "name": "sce_gnm_driver_set_color_buffer_state",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dffb90": {
+  "name": "sce_gnm_driver_set_shader_pipeline_stage",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dffce0": {
+  "name": "sce_gnm_driver_set_primitive_setup_flags",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dffdb0": {
+  "name": "sce_gnm_driver_get_display_timing_mode",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dffe30": {
+  "name": "sce_gnm_driver_set_display_timing_mode",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80dffeb0": {
+  "name": "sce_gnm_driver_submit_command_buffer_block",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e00270": {
+  "name": "sce_gnm_driver_get_ring_buffer_descriptor",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e015d0": {
+  "name": "hmd2_map_dmem_and_setup_state",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e01fe0": {
+  "name": "hmd2_process_hid_report_state",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e02e10": {
+  "name": "fdt_set_ctrl_attr_cmd",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e036b0": {
+  "name": "fdt_set_pad_attr_cmd",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e03e00": {
+  "name": "fdt_ctrl_update_attr_dispatch",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e04760": {
+  "name": "fdt_ctrl_map_dmem_dispatch",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e05080": {
+  "name": "hid_dmem_dispatch_report_command",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e08aa0": {
+  "name": "sce_codec_kmd_device_attach",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "scecodecKMD split codec kmd"
+ },
+ "0xffffffff80e08f90": {
+  "name": "pslink_service_v2_pd_migration_integrate",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0a550": {
+  "name": "sce_kernel_get_device_key_table_read",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0a5f0": {
+  "name": "sce_kernel_get_device_info_struct",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0a6c0": {
+  "name": "sce_kernel_get_device_serial_and_flags",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0a7f0": {
+  "name": "sce_kernel_set_socket_addr_port_option",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0a8f0": {
+  "name": "sce_kernel_send_netlink_message_payload",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0aa50": {
+  "name": "sce_kernel_read_device_key_blob",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0abc0": {
+  "name": "sce_kernel_send_netlink_control_message",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0acf0": {
+  "name": "sce_kernel_submit_device_key_update",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0b710": {
+  "name": "sce_sbl_driver_set_ctrl_file_or_dir_mode",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0b820": {
+  "name": "sce_sbl_driver_send_msg_header",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0b900": {
+  "name": "sce_sbl_driver_set_power_state",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0bae0": {
+  "name": "sce_sbl_driver_clear_ctrl_flags",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0bc00": {
+  "name": "sce_sbl_driver_send_ctrl_data_cmd",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0bd00": {
+  "name": "sce_sbl_driver_set_ctrl_flag_byte",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0be10": {
+  "name": "sce_sbl_driver_set_ctrl_word_field",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e0bf40": {
+  "name": "sce_sbl_driver_send_ctrl_word_cmd",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e12180": {
+  "name": "gc_wfdebug_scsi_cmd_name_lookup",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e14440": {
+  "name": "proc_thread_suspend_check_wait",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e14a90": {
+  "name": "proc_reap_remove_from_lists",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e15ba0": {
+  "name": "sce_fs_ipmiq_get_auth_token_from_node",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e15c60": {
+  "name": "sce_fs_node_is_ancestor_of",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e15cd0": {
+  "name": "sce_fs_node_find_hash_entry_binary_by_net",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e15db0": {
+  "name": "sce_fs_node_load_cached_hash_for_localhost",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e15e30": {
+  "name": "sce_fs_node_find_hash_entry_binary_search",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e15f00": {
+  "name": "sce_fs_node_read_hash_block_at_offset",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e15f80": {
+  "name": "sce_fs_node_read_cached_hash_and_compare",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e16090": {
+  "name": "sce_fs_node_is_flagged_ancestor_of",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "ancestor walk with flag check"
+ },
+ "0xffffffff80e16100": {
+  "name": "sce_fs_node_find_hash_entry_by_key",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e16250": {
+  "name": "sce_fs_node_read_root_hash_block",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e162e0": {
+  "name": "sce_fs_node_find_hash_entry_by_digest",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1a2d0": {
+  "name": "sce_kernel_recvmsg_timed_internal",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1aaa0": {
+  "name": "pslink_sys_zone_alloc",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1aac0": {
+  "name": "pslink_sys_zone_free",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1aae0": {
+  "name": "pslink_sys_mtx_init",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "mtxInit wrapper purpose is init"
+ },
+ "0xffffffff80e1ab30": {
+  "name": "pslink_sys_mtx_lock_wrapper",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "lock wrapper distinct from mtx_lock below"
+ },
+ "0xffffffff80e1ab80": {
+  "name": "pslink_sys_mtx_unlock_wrapper",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1abd0": {
+  "name": "pslink_sys_mtx_destroy_wrapper",
+  "confidence": 0.8,
+  "action": "rename",
+  "why": "destroy wrapper distinct from destroy below"
+ },
+ "0xffffffff80e1ac10": {
+  "name": "pslink_sys_sema_init",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "semaInit wrapper purpose is init"
+ },
+ "0xffffffff80e1ac60": {
+  "name": "pslink_sys_is_sema_initialized",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "reports semaphore initialized state"
+ },
+ "0xffffffff80e1acb0": {
+  "name": "pslink_sys_sema_post",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "semaPost wrapper purpose is post"
+ },
+ "0xffffffff80e1acf0": {
+  "name": "pslink_sys_sema_wait",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "semaWait wrapper purpose is wait"
+ },
+ "0xffffffff80e1ad30": {
+  "name": "pslink_sys_sema_destroy",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "semaDestroy wrapper purpose is destroy"
+ },
+ "0xffffffff80e1ad80": {
+  "name": "pslink_sys_cv_init_wrapper",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1ae10": {
+  "name": "pslink_sys_cv_timed_wait_with_event",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1b000": {
+  "name": "pslink_sys_mtx_lock",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1b0e0": {
+  "name": "pslink_sys_mtx_destroy",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1b1f0": {
+  "name": "pslink_sys_copyin",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1b2c0": {
+  "name": "pslink_sys_copyout",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1b390": {
+  "name": "pslink_sys_taskqueue_start_threads",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1b3d0": {
+  "name": "pslink_sys_taskqueue_free",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1b3e0": {
+  "name": "pslink_sys_callback_init",
+  "confidence": 0.75,
+  "action": "rename",
+  "why": "sets callback function and context fields"
+ },
+ "0xffffffff80e1b400": {
+  "name": "pslink_sys_taskqueue_enqueue",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1b420": {
+  "name": "pslink_sys_callback_dispatch",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "cbDispatch enqueues locked task"
+ },
+ "0xffffffff80e1b440": {
+  "name": "pslink_sys_callback_post",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "cbPost enqueues timeout task"
+ },
+ "0xffffffff80e1b480": {
+  "name": "pslink_sys_callback_schedule",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "schedule name kept; callee naming suspect"
+ },
+ "0xffffffff80e1b4a0": {
+  "name": "pslink_sys_callback_cancel",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "cbCancel drains task list"
+ },
+ "0xffffffff80e1b4c0": {
+  "name": "pslink_sys_callback_schedule_no_wait",
+  "confidence": 0.55,
+  "action": "rename",
+  "why": "scheduleNoWait kept; callee naming suspect"
+ },
+ "0xffffffff80e1b4e0": {
+  "name": "pslink_sys_taskqueue_drain",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1b4f0": {
+  "name": "pslink_sys_callback_flush",
+  "confidence": 0.65,
+  "action": "rename",
+  "why": "cbFlush blocks taskqueue"
+ },
+ "0xffffffff80e1b500": {
+  "name": "pslink_sys_callback_drain_pending",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "cbDrainPending unblocks taskqueue"
+ },
+ "0xffffffff80e1b510": {
+  "name": "pslink_sys_time_get_micros",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1b560": {
+  "name": "pslink_sys_crc32",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1b5e0": {
+  "name": "pslink_sys_cobs_encode",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e1c6f0": {
+  "name": "dce_md_wrap_sce_dce_bt_ops",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "ten-byte thunk to free_large_block; callee suspect"
+ },
+ "0xffffffff80e1f5f0": {
+  "name": "power_suspend_resume_dispatch",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e27e80": {
+  "name": "sce_sbl_pfs_save_data_update_auth_code",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e2bd90": {
+  "name": "ipmi_mgr_fill_blocked_ipc_info_entry",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e2c4b0": {
+  "name": "ipmi_mgr_collect_providers_by_type",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e2ee70": {
+  "name": "ipmimgr_get_ipc_info_list_for_coredump",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e37bf0": {
+  "name": "mlfs_nodeget_hashhead_lookup",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e38ca0": {
+  "name": "stub_return_zero_e38ca0",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e40d20": {
+  "name": "gc_cwsr_resume_internal",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e45c30": {
+  "name": "vsnprintf_format_emit",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e55280": {
+  "name": "stub_noop_e55280",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e5c240": {
+  "name": "sys_build_ring_mmio_table",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e5ca20": {
+  "name": "pfs_dmabuf_build_ring_desc",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e5d430": {
+  "name": "pfs_dmabuf_flush_ring_ch1",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e5dd70": {
+  "name": "pfs_dmabuf_flush_ring_ch2",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e60fa0": {
+  "name": "stub_return_zero_e60fa0",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e63790": {
+  "name": "dce_flip_handle_request_event",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e664e0": {
+  "name": "dfq_pkg_refill_worker",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e67a80": {
+  "name": "dce_sc_init_pt_dcn_hdmi_bootstrap",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e69ce0": {
+  "name": "scec_dcn_validate_timing",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e6f500": {
+  "name": "sce_acm_suspend_process_suspend_phase0",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "embedded log string confirms original name"
+ },
+ "0xffffffff80e6f690": {
+  "name": "sce_acm_suspend_system_suspend_phase1_check_idle",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "embedded log string confirms original name"
+ },
+ "0xffffffff80e6f6c0": {
+  "name": "sce_acm_suspend_system_resume_phase1",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "embedded log string confirms original name"
+ },
+ "0xffffffff80e6f6f0": {
+  "name": "sce_acm_suspend_process_resume_phase0",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "embedded log string confirms original name"
+ },
+ "0xffffffff80e71ba0": {
+  "name": "stub_return_zero_e71ba0",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e72030": {
+  "name": "sce_battery_suspend_find_device_by_index",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80e75a50": {
+  "name": "dce_event_init",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e7bf20": {
+  "name": "bfs_device_save_bindings",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e7e470": {
+  "name": "bfs_container_batch_alloc_bindings",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e7eb60": {
+  "name": "bfs_bind_container_flush_dirty_bufs",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e806d0": {
+  "name": "vmem_container_map_range",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e84c80": {
+  "name": "bfs_inode_bind_container_region",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e88190": {
+  "name": "bfs_container_write_src_range_roll",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e8bc10": {
+  "name": "bfs_copy_file_range_binding",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e8c3b0": {
+  "name": "bfs_container_nsid2_setup_unit",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e8f0e0": {
+  "name": "bfs_binding_io_blocks_map",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80e8fc60": {
+  "name": "bfs_inode_io_range_submit",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ea24d0": {
+  "name": "camera_ov_set_audio_lpf_setting",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ea3f70": {
+  "name": "sce_camera_ov_ctrl_led",
+  "confidence": 0.6,
+  "action": "rename",
+  "why": "led register writes gated by mode argument"
+ },
+ "0xffffffff80ea40b0": {
+  "name": "sce_camera_ov_set_frame_rate",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ea41a0": {
+  "name": "sce_camera_ov_get_ae_status",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ea41f0": {
+  "name": "sce_camera_ov_set_awb",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ea43b0": {
+  "name": "sce_camera_ov_get_aec_agc_status",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "GetAECAGCStatus split aec agc"
+ },
+ "0xffffffff80ea4440": {
+  "name": "sce_camera_ov_set_aec_agc",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "SetAECAGC split aec agc"
+ },
+ "0xffffffff80ea47c0": {
+  "name": "sce_camera_ov_set_aec_agc_target",
+  "confidence": 0.85,
+  "action": "rename",
+  "why": "SetAECAGCTarget split aec agc"
+ },
+ "0xffffffff80ea49e0": {
+  "name": "sce_camera_ov_get_awb_status",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ea4a30": {
+  "name": "sce_camera_ov_set_dpc_ctrl",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ea51c0": {
+  "name": "sce_camera_ov_set_lenc_ctrl",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ea5480": {
+  "name": "sce_camera_ov_set_yuv_tracker_isp_ctrl",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ea5650": {
+  "name": "sce_camera_ov_set_gamma_ctrl",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ea7860": {
+  "name": "camera_ov_set_exp_gain",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ea7fd0": {
+  "name": "camera_ov_set_exp_gain_for_eve",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ea9790": {
+  "name": "camera_ov_set_attribute",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ea9ee0": {
+  "name": "camera_ov_set_attribute_force",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80eaf810": {
+  "name": "ipreass_queue_dequeue_frag",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80eb0740": {
+  "name": "udf_forward_packet_to_iface",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80eb20d0": {
+  "name": "udf_vat_load_and_map_partition_entries",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80eb9db0": {
+  "name": "rootmount_mount_md_fs_directive",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ebb4c0": {
+  "name": "rootmount_remount_root_and_devfs",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ebefb0": {
+  "name": "ipfw_dyn_alloc_buckets",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec3890": {
+  "name": "stub_noop",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec38a0": {
+  "name": "stub_return_6_ec38a0",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec38c0": {
+  "name": "stub_return_6_ec38c0",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec38d0": {
+  "name": "stub_return_6_ec38d0",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec38e0": {
+  "name": "stub_return_6_ec38e0",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec38f0": {
+  "name": "stub_return_6_ec38f0",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec3920": {
+  "name": "stub_return_6_ec3920",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec3960": {
+  "name": "stub_return_6_ec3960",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec3970": {
+  "name": "stub_return_6_ec3970",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec3980": {
+  "name": "stub_noop_ec3980",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec3990": {
+  "name": "stub_noop_ec3990",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec39a0": {
+  "name": "stub_noop_ec39a0",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec39b0": {
+  "name": "stub_return_6_ec39b0",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec39c0": {
+  "name": "stub_return_6_ec39c0",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec3a10": {
+  "name": "stub_noop_ec3a10",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ec5270": {
+  "name": "sce_sbl_tmr_dump_reg",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "ten-byte thunk; callee name suspect"
+ },
+ "0xffffffff80ec5280": {
+  "name": "sce_sbl_tmr_check",
+  "confidence": 0.4,
+  "action": "rename",
+  "why": "ten-byte thunk; callee name suspect"
+ },
+ "0xffffffff80ec8ec0": {
+  "name": "sce_deci_fpd_flip_query_vtotal_sizes",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ec9070": {
+  "name": "sce_deci_fpd_flip_copyout_modes_vtotal",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ec9e70": {
+  "name": "sce_deci_fpd_flip_copyin_update_signal",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ecb910": {
+  "name": "orbis_mdbg_process_suspend_phase2_handler",
+  "confidence": 0.9,
+  "action": "rename",
+  "why": "string names process_suspend_phase2_handler"
+ },
+ "0xffffffff80ed6150": {
+  "name": "scsi_cam_print_sense_info",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80edeb10": {
+  "name": "proc_fork_create_child",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ee0f80": {
+  "name": "sce_sbl_ss_set_default_cpc",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee10d0": {
+  "name": "sce_sbl_ss_set_rsa_key_tag",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee10f0": {
+  "name": "sce_sbl_ss_get_rsa_key_tag",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee1110": {
+  "name": "sce_sbl_ss_set_serial_number",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee1170": {
+  "name": "sce_sbl_ss_get_serial_number",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee11d0": {
+  "name": "sce_sbl_ss_terminate",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee12b0": {
+  "name": "sce_sbl_ss_report_crash_msg",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee1360": {
+  "name": "sce_sbl_ss_create_data_session",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee13b0": {
+  "name": "sce_sbl_ss_register_key_entry",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee1540": {
+  "name": "sce_sbl_ss_close_data_session",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee15a0": {
+  "name": "sce_sbl_ss_open_session",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee1760": {
+  "name": "sce_sbl_ss_write_key_blob",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee3840": {
+  "name": "sce_sbl_svp_map_prdy_tee_area",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee3980": {
+  "name": "sce_sbl_svp_unmap_prdy_tee_area",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee3a60": {
+  "name": "sce_sbl_aacs2_block_scan_in_access",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee3b10": {
+  "name": "sce_sbl_aacs2_unblock_scan_in_access",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee3bc0": {
+  "name": "sce_sbl_dcn_open_scan_in_region",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee3d50": {
+  "name": "sce_sbl_dcn_open_scan_out_region",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee3ee0": {
+  "name": "sce_sbl_dcn_close_scan_out_region",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee4020": {
+  "name": "sce_sbl_psp_private_data_export",
+  "confidence": 0.82,
+  "action": "rename",
+  "why": "snake_case conversion of camelCase name"
+ },
+ "0xffffffff80ee4c80": {
+  "name": "stub_return_zero_ee4c80",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ },
+ "0xffffffff80ee59d0": {
+  "name": "stub_noop_ee59d0",
+  "confidence": 0.88,
+  "action": "keep",
+  "why": "already descriptive snake_case; body matches"
+ }
+}

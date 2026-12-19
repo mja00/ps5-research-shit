@@ -1,0 +1,228 @@
+{
+  "sha": "d2f7e4993c383ec556db82b7588cfe819d4597a7",
+  "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/trees/d2f7e4993c383ec556db82b7588cfe819d4597a7",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78119dabac28a8b086253638f3dc2dbe4acb0be5",
+      "size": 355,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/78119dabac28a8b086253638f3dc2dbe4acb0be5"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41285c7856f1e524519be113f3f9f073e53d3456",
+      "size": 1063,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/41285c7856f1e524519be113f3f9f073e53d3456"
+    },
+    {
+      "path": "PROGRESS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7fb9f4e0260a5dea22a7ea1269ded83ef7c3b5b",
+      "size": 12692,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/e7fb9f4e0260a5dea22a7ea1269ded83ef7c3b5b"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae6f3e7729ff7e7b07a03c59c841dd2d7c8a1f14",
+      "size": 8058,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/ae6f3e7729ff7e7b07a03c59c841dd2d7c8a1f14"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bc6b49f0fdb934ecf3fa504038d70475b97afa3a",
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/trees/bc6b49f0fdb934ecf3fa504038d70475b97afa3a"
+    },
+    {
+      "path": "docs/PROGRESS.zh.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b450ef290de655773bca2ef89ecf2053b2cd4877",
+      "size": 18503,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/b450ef290de655773bca2ef89ecf2053b2cd4877"
+    },
+    {
+      "path": "docs/WORKSPACE.zh.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a7a7fa94e9195f9d27d634a15b9d7110b52454c",
+      "size": 8601,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/2a7a7fa94e9195f9d27d634a15b9d7110b52454c"
+    },
+    {
+      "path": "reports",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3b53ef0dc70c6ddda089df11897a46daaa07206e",
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/trees/3b53ef0dc70c6ddda089df11897a46daaa07206e"
+    },
+    {
+      "path": "reports/elfldr_symbols.tsv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4389e56232c446880540bbdd4ea3cc3a1b5edf80",
+      "size": 18665,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/4389e56232c446880540bbdd4ea3cc3a1b5edf80"
+    },
+    {
+      "path": "reports/freebsd_mapping.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ef5a87006777e99b883bef044d8578a82a43369",
+      "size": 3404,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/0ef5a87006777e99b883bef044d8578a82a43369"
+    },
+    {
+      "path": "reports/freebsd_mapping.zh.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72a00098d04793fe0a475ef5ba0a7269f374d61f",
+      "size": 3018,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/72a00098d04793fe0a475ef5ba0a7269f374d61f"
+    },
+    {
+      "path": "reports/kernel-13.60-text_symbols.tsv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43a3baaa9d0034e205131358bf746decbf0c7ef6",
+      "size": 2441699,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/43a3baaa9d0034e205131358bf746decbf0c7ef6"
+    },
+    {
+      "path": "reports/kernel_13_60_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7bf22eb7c5f46a1d6803d8a6ba281a1bd7d0cf9b",
+      "size": 3576,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/7bf22eb7c5f46a1d6803d8a6ba281a1bd7d0cf9b"
+    },
+    {
+      "path": "reports/kernel_13_60_report.zh.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "606791f6efdd62eb649145402052a91ebd823f62",
+      "size": 3625,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/606791f6efdd62eb649145402052a91ebd823f62"
+    },
+    {
+      "path": "reports/offsets_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bab59caf18f9638cfb7e2430f573c697bc2830f",
+      "size": 10645,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/5bab59caf18f9638cfb7e2430f573c697bc2830f"
+    },
+    {
+      "path": "reports/offsets_report.zh.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1894cff76206dfdf5df8e0e236f3d904c4052eb1",
+      "size": 10628,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/1894cff76206dfdf5df8e0e236f3d904c4052eb1"
+    },
+    {
+      "path": "reports/ps5_key_extractV4_symbols.tsv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f62d902af536681ec8bce9df524b640b4d68f614",
+      "size": 10868,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/f62d902af536681ec8bce9df524b640b4d68f614"
+    },
+    {
+      "path": "reports/re_decomp_report.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34f357a6c095fd13977d659d0ea7654cf5e96a21",
+      "size": 3467,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/34f357a6c095fd13977d659d0ea7654cf5e96a21"
+    },
+    {
+      "path": "reports/re_decomp_report.zh.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1ef15a4433c086d000569630ff7efe080960cad",
+      "size": 3731,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/e1ef15a4433c086d000569630ff7efe080960cad"
+    },
+    {
+      "path": "tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "281c9682502f665f8f17fbcaf3e156900c27c6b7",
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/trees/281c9682502f665f8f17fbcaf3e156900c27c6b7"
+    },
+    {
+      "path": "tools/analyze_offsets.mjs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "07e8284240ca6e815450b0681e79d36c19718f11",
+      "size": 7905,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/07e8284240ca6e815450b0681e79d36c19718f11"
+    },
+    {
+      "path": "tools/entropy_map.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2595fd83795ca1dd2a90fd417bc7cf17f000c79",
+      "size": 1850,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/a2595fd83795ca1dd2a90fd417bc7cf17f000c79"
+    },
+    {
+      "path": "tools/ghidra_decompile_targets.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1097a162d2d8228fc197b25d1c16cff22589e946",
+      "size": 2392,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/1097a162d2d8228fc197b25d1c16cff22589e946"
+    },
+    {
+      "path": "tools/ghidra_dump_decomp.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0e7e9ac6bf25a01c980aca209692d7794ef757b",
+      "size": 2335,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/a0e7e9ac6bf25a01c980aca209692d7794ef757b"
+    },
+    {
+      "path": "tools/ghidra_dump_decomp.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24ef90c8c8d4843a999736178eed1c5143685bed",
+      "size": 1821,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/24ef90c8c8d4843a999736178eed1c5143685bed"
+    },
+    {
+      "path": "tools/ghidra_pre_aggressive.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d65ad71f47d6e04675c4e5bff2340e0a161702ee",
+      "size": 399,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/d65ad71f47d6e04675c4e5bff2340e0a161702ee"
+    },
+    {
+      "path": "tools/ghidra_symbols_only.java",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bc387c7695ff79f6ae051343bb95d1ef7eed5ad",
+      "size": 1287,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/4bc387c7695ff79f6ae051343bb95d1ef7eed5ad"
+    },
+    {
+      "path": "tools/pup_probe.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9605f105dbc5fd2e3ddfa9647263f1cda7968882",
+      "size": 3778,
+      "url": "https://api.github.com/repos/wooluo/ps5-firmware-research/git/blobs/9605f105dbc5fd2e3ddfa9647263f1cda7968882"
+    }
+  ],
+  "truncated": false
+}

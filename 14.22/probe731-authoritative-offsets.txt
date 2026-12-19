@@ -1,0 +1,23 @@
+AUTHORITATIVE 14.00 kernel offsets from ps5-payload-sdk crt/kernel.c (use these, do NOT guess):
+
+fd -> socket/pipe object:
+  p_fd     = kread64(curProc + 0x48)          // filedesc
+  fd_files = kread64(p_fd + 0)                 // fdescenttbl
+  fileptr  = kread64(fd_files + 8 + 0x30*fd)   // struct file*  (filedescent stride = 0x30, +8 header)
+  obj      = kread64(fileptr + 0)              // f_data = struct socket* OR struct pipe*
+
+socket -> pktopts (for rwpair; matches pktopts_rw.js which we already validated on-console):
+  so_pcb   = kread64(obj + 0x18)               // inpcb
+  pktopts  = kread64(so_pcb + 0x120)           // in6p_outputopts
+  slot     = pktopts + 0x10                     // ip6po_pktinfo  (the cross-ref target)
+  one-shot link write: kwrite64(master_pktopts + 0x10, victim_pktopts + 0x10)
+  rwpair = [master_fd, victim_fd]
+
+pipe -> kpipe_addr (for rwpipe):
+  obj (f_data of the pipe READ fd) = struct pipe = kpipe_addr
+  rwpipe = [rfd, wfd]; kernel_copyin writes at kpipe_addr+0 and +12 (the pipebuf)
+
+kdata_base_addr = 0xffffffff80ef0000n + q.slide   (validated: + 0xDA4064 = our security_flags 0x..1c94064)
+
+These remove the fd-walk/pipe "runtime verify" uncertainty from the spec. The pktopts offsets
+(0x18/0x120/0x10) are already proven on 14.00 by pktopts_rw.js this session.

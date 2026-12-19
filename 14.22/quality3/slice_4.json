@@ -1,0 +1,2177 @@
+[
+ {
+  "ea": "0xffffffff80bcee70",
+  "name": "hbnt_snapshot_init_regions",
+  "size": 1072
+ },
+ {
+  "ea": "0xffffffff80bcf370",
+  "name": "hbnt_snapshot_save_tmr",
+  "size": 1388
+ },
+ {
+  "ea": "0xffffffff80bcf8e0",
+  "name": "hbnt_hibernation_resume_sequence",
+  "size": 1250
+ },
+ {
+  "ea": "0xffffffff80bd0090",
+  "name": "hbnt_save_nsid2_metadata_sections",
+  "size": 1316
+ },
+ {
+  "ea": "0xffffffff80bd8bf0",
+  "name": "display_build_mode_flags_from_timing",
+  "size": 878
+ },
+ {
+  "ea": "0xffffffff80bd8f60",
+  "name": "display_scan_mode_flags_from_entries",
+  "size": 746
+ },
+ {
+  "ea": "0xffffffff80bd9a80",
+  "name": "sbuf_encode_usb_pipe_descriptor_list",
+  "size": 811
+ },
+ {
+  "ea": "0xffffffff80bda0f0",
+  "name": "usb_device_quirk_init_by_id",
+  "size": 1408
+ },
+ {
+  "ea": "0xffffffff80bda670",
+  "name": "usb_device_teardown_and_power_down",
+  "size": 1104
+ },
+ {
+  "ea": "0xffffffff80bde970",
+  "name": "scf_cam_ccb_lookup_by_path",
+  "size": 1320
+ },
+ {
+  "ea": "0xffffffff80bdfc90",
+  "name": "umass_ext_hdd_fake_detach_reattach",
+  "size": 910
+ },
+ {
+  "ea": "0xffffffff80be00b0",
+  "name": "umass_ext_hdd_build_inquiry_quirks",
+  "size": 957
+ },
+ {
+  "ea": "0xffffffff80be21c0",
+  "name": "usb_xfer_complete_data_stage",
+  "size": 793
+ },
+ {
+  "ea": "0xffffffff80be2620",
+  "name": "umass_scsi_sense_process_result",
+  "size": 820
+ },
+ {
+  "ea": "0xffffffff80be3e60",
+  "name": "a53io_scf_ioctl",
+  "size": 1109
+ },
+ {
+  "ea": "0xffffffff80be6f90",
+  "name": "cam_periph_create_device",
+  "size": 793
+ },
+ {
+  "ea": "0xffffffff80be8920",
+  "name": "xpt_async_dispatch_to_periph",
+  "size": 937
+ },
+ {
+  "ea": "0xffffffff80be9d70",
+  "name": "cam_periph_ccb_submit_sync",
+  "size": 1042
+ },
+ {
+  "ea": "0xffffffff80beb850",
+  "name": "cam_scan_thread_main",
+  "size": 730
+ },
+ {
+  "ea": "0xffffffff80bebc40",
+  "name": "cam_sim_scan_queue_match_ccb",
+  "size": 957
+ },
+ {
+  "ea": "0xffffffff80bee090",
+  "name": "nvme_smart_ioctl_dispatch",
+  "size": 1108
+ },
+ {
+  "ea": "0xffffffff80bf3640",
+  "name": "gbase_resume_vm_space",
+  "size": 924
+ },
+ {
+  "ea": "0xffffffff80bf3a20",
+  "name": "gbase_do_gcr_internal",
+  "size": 929
+ },
+ {
+  "ea": "0xffffffff80bf3df0",
+  "name": "gbase_alloc_vm_space_internal",
+  "size": 1159
+ },
+ {
+  "ea": "0xffffffff80bf5110",
+  "name": "gbase_map_to_vmid_range",
+  "size": 706
+ },
+ {
+  "ea": "0xffffffff80bf54f0",
+  "name": "gbase_unmap_range",
+  "size": 836
+ },
+ {
+  "ea": "0xffffffff80bf83c0",
+  "name": "gpu_vm_set_log_bit",
+  "size": 1096
+ },
+ {
+  "ea": "0xffffffff80bf8db0",
+  "name": "gbase_vm_dump_page_tables",
+  "size": 1082
+ },
+ {
+  "ea": "0xffffffff80bfa170",
+  "name": "gbase_suspend_game_vm",
+  "size": 772
+ },
+ {
+  "ea": "0xffffffff80bfaea0",
+  "name": "gbase_gvmsw_open",
+  "size": 1141
+ },
+ {
+  "ea": "0xffffffff80bfb320",
+  "name": "gbase_close_suspended_game_vm",
+  "size": 913
+ },
+ {
+  "ea": "0xffffffff80bfe2f0",
+  "name": "gbase_release_mmhub_vm",
+  "size": 1031
+ },
+ {
+  "ea": "0xffffffff80c00050",
+  "name": "gbase_gvmsw_tlbi_all_vmid",
+  "size": 1106
+ },
+ {
+  "ea": "0xffffffff80c01fc0",
+  "name": "gbase_invalidate_tlb_internal",
+  "size": 1047
+ },
+ {
+  "ea": "0xffffffff80c03d00",
+  "name": "gbase_set_attr_one_2_2m64k",
+  "size": 1299
+ },
+ {
+  "ea": "0xffffffff80c06420",
+  "name": "dbggc_wfdebug_read_sq_valid_and_idle",
+  "size": 823
+ },
+ {
+  "ea": "0xffffffff80c06fd0",
+  "name": "sysbudget_invalidate_app_mappings_on_exec",
+  "size": 1228
+ },
+ {
+  "ea": "0xffffffff80c074e0",
+  "name": "appmem_auto_text_size_enable_paid_check",
+  "size": 1086
+ },
+ {
+  "ea": "0xffffffff80c07920",
+  "name": "dmem_validate_container_pools",
+  "size": 751
+ },
+ {
+  "ea": "0xffffffff80c09010",
+  "name": "app_mgr_create_app",
+  "size": 1461
+ },
+ {
+  "ea": "0xffffffff80c09840",
+  "name": "param_load_kernel_ddr5cfg_elf",
+  "size": 1043
+ },
+ {
+  "ea": "0xffffffff80c0a1f0",
+  "name": "dmem_configure_app_memory",
+  "size": 1020
+ },
+ {
+  "ea": "0xffffffff80c0c400",
+  "name": "appmgr_sys_end_app_mount",
+  "size": 1315
+ },
+ {
+  "ea": "0xffffffff80c0dad0",
+  "name": "app_type_to_name",
+  "size": 705
+ },
+ {
+  "ea": "0xffffffff80c0e3d0",
+  "name": "app_canvasmap_copyin_add",
+  "size": 727
+ },
+ {
+  "ea": "0xffffffff80c0e810",
+  "name": "app_canvasmap_copyout_info",
+  "size": 843
+ },
+ {
+  "ea": "0xffffffff80c133e0",
+  "name": "app_clear_memory_alloc_direct_region",
+  "size": 870
+ },
+ {
+  "ea": "0xffffffff80c13be0",
+  "name": "application_nptprot_handle_ownerchange_blk",
+  "size": 1365
+ },
+ {
+  "ea": "0xffffffff80c14140",
+  "name": "application_nptprot_assert_appswap_block_readable",
+  "size": 829
+ },
+ {
+  "ea": "0xffffffff80c14480",
+  "name": "nvme_iod_health_monitor_loop",
+  "size": 780
+ },
+ {
+  "ea": "0xffffffff80c186a0",
+  "name": "vm_fault_sigreturn_restore_ctx",
+  "size": 945
+ },
+ {
+  "ea": "0xffffffff80c18f70",
+  "name": "hmd_cmd_dispatch_ioctl",
+  "size": 1178
+ },
+ {
+  "ea": "0xffffffff80c1a0c0",
+  "name": "sigreturn_copyin_context",
+  "size": 951
+ },
+ {
+  "ea": "0xffffffff80c1a4d0",
+  "name": "cpu_context_setup_thread",
+  "size": 700
+ },
+ {
+  "ea": "0xffffffff80c1a790",
+  "name": "dbreg_set_state",
+  "size": 820
+ },
+ {
+  "ea": "0xffffffff80c1b4f0",
+  "name": "pmap_get_zero",
+  "size": 8
+ },
+ {
+  "ea": "0xffffffff80c1da30",
+  "name": "ptrace_set_thread_regs_ex",
+  "size": 937
+ },
+ {
+  "ea": "0xffffffff80c20480",
+  "name": "app_mem_incr_setup_ddr5_layout",
+  "size": 856
+ },
+ {
+  "ea": "0xffffffff80c22240",
+  "name": "unr_hdr_free_run_coalesce",
+  "size": 1423
+ },
+ {
+  "ea": "0xffffffff80c22910",
+  "name": "unr_hdr_alloc_specific_run",
+  "size": 925
+ },
+ {
+  "ea": "0xffffffff80c22db0",
+  "name": "unr_hdr_free_item",
+  "size": 814
+ },
+ {
+  "ea": "0xffffffff80c23ad0",
+  "name": "mp3_transaction_begin",
+  "size": 1429
+ },
+ {
+  "ea": "0xffffffff80c24070",
+  "name": "mp3_system_shutdown_handler",
+  "size": 708
+ },
+ {
+  "ea": "0xffffffff80c256f0",
+  "name": "mp3_in_transaction_shutdown_handler",
+  "size": 846
+ },
+ {
+  "ea": "0xffffffff80c27320",
+  "name": "secure_video_path_unregister_callbacks",
+  "size": 1322
+ },
+ {
+  "ea": "0xffffffff80c28070",
+  "name": "mp3_bl_proc_unmap_and_release_buffers",
+  "size": 706
+ },
+ {
+  "ea": "0xffffffff80c2af70",
+  "name": "mbuf_chain_copy_range_from_offset",
+  "size": 944
+ },
+ {
+  "ea": "0xffffffff80c2b330",
+  "name": "mbuf_chain_duplicate_header_and_data",
+  "size": 940
+ },
+ {
+  "ea": "0xffffffff80c2b780",
+  "name": "mbuf_chain_alloc_pkt",
+  "size": 960
+ },
+ {
+  "ea": "0xffffffff80c2bec0",
+  "name": "mbuf_prepend_reserve",
+  "size": 903
+ },
+ {
+  "ea": "0xffffffff80c2c250",
+  "name": "uio_buf_list_read_or_remove_range",
+  "size": 1164
+ },
+ {
+  "ea": "0xffffffff80c2c6e0",
+  "name": "uio_buf_list_write_extend",
+  "size": 828
+ },
+ {
+  "ea": "0xffffffff80c2ed70",
+  "name": "m2bfs_fsync_flush_dirty_meta",
+  "size": 701
+ },
+ {
+  "ea": "0xffffffff80c2f4e0",
+  "name": "bfs_cl_ss_release_link",
+  "size": 932
+ },
+ {
+  "ea": "0xffffffff80c2feb0",
+  "name": "bfs_pio_copy_io",
+  "size": 1141
+ },
+ {
+  "ea": "0xffffffff80c30330",
+  "name": "m2bfs_poolio_push_buf",
+  "size": 1161
+ },
+ {
+  "ea": "0xffffffff80c30df0",
+  "name": "sleepq_qpair_slot_acquire_wait",
+  "size": 1205
+ },
+ {
+  "ea": "0xffffffff80c3f090",
+  "name": "usb2_phy_tx_slew_calibrate",
+  "size": 902
+ },
+ {
+  "ea": "0xffffffff80c3f680",
+  "name": "mixer_pcm_attach",
+  "size": 796
+ },
+ {
+  "ea": "0xffffffff80c3f9a0",
+  "name": "mixer_set_channel_volume",
+  "size": 1092
+ },
+ {
+  "ea": "0xffffffff80c41d70",
+  "name": "udp_p2p_input_match",
+  "size": 1004
+ },
+ {
+  "ea": "0xffffffff80c42280",
+  "name": "udpp2p_link_input_handle_ctrl",
+  "size": 783
+ },
+ {
+  "ea": "0xffffffff80c43860",
+  "name": "net_socket_alloc_ifnet_ctx",
+  "size": 1463
+ },
+ {
+  "ea": "0xffffffff80c43e40",
+  "name": "net_socket_send_msg_core",
+  "size": 1170
+ },
+ {
+  "ea": "0xffffffff80c45550",
+  "name": "ng_ctl_socket_bind_or_listen_dispatch",
+  "size": 1371
+ },
+ {
+  "ea": "0xffffffff80c46660",
+  "name": "udpp2p_unlink",
+  "size": 347
+ },
+ {
+  "ea": "0xffffffff80c491c0",
+  "name": "sys_ptrace_thread_iterate_next",
+  "size": 834
+ },
+ {
+  "ea": "0xffffffff80c499a0",
+  "name": "proc_rwmem_safe_iov_walk",
+  "size": 702
+ },
+ {
+  "ea": "0xffffffff80c49c60",
+  "name": "debug_rwmem_window_io",
+  "size": 828
+ },
+ {
+  "ea": "0xffffffff80c49fa0",
+  "name": "proc_vm_fault_walk_resolve",
+  "size": 711
+ },
+ {
+  "ea": "0xffffffff80c4a270",
+  "name": "proc_rwmem_safe_window_io",
+  "size": 788
+ },
+ {
+  "ea": "0xffffffff80c4bb60",
+  "name": "pfs_root_vget",
+  "size": 343
+ },
+ {
+  "ea": "0xffffffff80c4bd60",
+  "name": "ppr_pfs_sync_rofs_unmount",
+  "size": 1125
+ },
+ {
+  "ea": "0xffffffff80c4c1d0",
+  "name": "ppr_pfs_vget_lookup_or_alloc",
+  "size": 1168
+ },
+ {
+  "ea": "0xffffffff80c4f7b0",
+  "name": "ppr_pfs_setup_ra_inner_ps4_gd",
+  "size": 1452
+ },
+ {
+  "ea": "0xffffffff80c51010",
+  "name": "ppfs_verify_ppr_sblock_100",
+  "size": 721
+ },
+ {
+  "ea": "0xffffffff80c53900",
+  "name": "icc_send_msg",
+  "size": 843
+ },
+ {
+  "ea": "0xffffffff80c53c50",
+  "name": "icc_recovery",
+  "size": 258
+ },
+ {
+  "ea": "0xffffffff80c55900",
+  "name": "spm_dump_log",
+  "size": 217
+ },
+ {
+  "ea": "0xffffffff80c56860",
+  "name": "bio_dispatch_request",
+  "size": 965
+ },
+ {
+  "ea": "0xffffffff80c570a0",
+  "name": "g_io_deliver",
+  "size": 827
+ },
+ {
+  "ea": "0xffffffff80c577a0",
+  "name": "g_up_thread_main",
+  "size": 798
+ },
+ {
+  "ea": "0xffffffff80c58330",
+  "name": "mp1_crypto_compress_encrypt_key",
+  "size": 807
+ },
+ {
+  "ea": "0xffffffff80c59a50",
+  "name": "pcb_build_sockaddr_for_route",
+  "size": 774
+ },
+ {
+  "ea": "0xffffffff80c5a500",
+  "name": "devact_build_status_msg",
+  "size": 1025
+ },
+ {
+  "ea": "0xffffffff80c5d3f0",
+  "name": "unionfs_unlink_node_teardown",
+  "size": 1062
+ },
+ {
+  "ea": "0xffffffff80c5e240",
+  "name": "unionfs_subr_make_upper_copy",
+  "size": 714
+ },
+ {
+  "ea": "0xffffffff80c5e8b0",
+  "name": "unionfs_subr_lookup_or_create_vnode",
+  "size": 722
+ },
+ {
+  "ea": "0xffffffff80c5eb90",
+  "name": "unionfs_lookup_relookup_path",
+  "size": 1079
+ },
+ {
+  "ea": "0xffffffff80c60a10",
+  "name": "cluster_cache_insert_interval",
+  "size": 1058
+ },
+ {
+  "ea": "0xffffffff80c60e80",
+  "name": "cluster_cache_lookup_merge",
+  "size": 736
+ },
+ {
+  "ea": "0xffffffff80c61ac0",
+  "name": "exfatfs_name_split_to_utf16_83",
+  "size": 787
+ },
+ {
+  "ea": "0xffffffff80c62b60",
+  "name": "pslink_hid_app_headset_service_dispatch",
+  "size": 1405
+ },
+ {
+  "ea": "0xffffffff80c66280",
+  "name": "ffs_truncate_indir_blocks",
+  "size": 1183
+ },
+ {
+  "ea": "0xffffffff80c66720",
+  "name": "ffs_indirtrunc_buf",
+  "size": 1362
+ },
+ {
+  "ea": "0xffffffff80c67b30",
+  "name": "nr_entry_free",
+  "size": 140
+ },
+ {
+  "ea": "0xffffffff80c68080",
+  "name": "nr_entry_build_full_path",
+  "size": 716
+ },
+ {
+  "ea": "0xffffffff80c68350",
+  "name": "nr_cache_init",
+  "size": 94
+ },
+ {
+  "ea": "0xffffffff80c683b0",
+  "name": "nr_node_alloc",
+  "size": 35
+ },
+ {
+  "ea": "0xffffffff80c6a870",
+  "name": "dce_dcp_init_crtc_registers",
+  "size": 1491
+ },
+ {
+  "ea": "0xffffffff80c6de50",
+  "name": "gpu_dcu_program_pipe_color_regs",
+  "size": 1049
+ },
+ {
+  "ea": "0xffffffff80c6e270",
+  "name": "dce_crtc_program_timing_registers",
+  "size": 724
+ },
+ {
+  "ea": "0xffffffff80c6e6c0",
+  "name": "dce_crtc_program_blank_and_scaler",
+  "size": 990
+ },
+ {
+  "ea": "0xffffffff80c72ab0",
+  "name": "hid_nop_stub",
+  "size": 6
+ },
+ {
+  "ea": "0xffffffff80c74010",
+  "name": "sbl_fwd_ctx_track_key_slot",
+  "size": 1027
+ },
+ {
+  "ea": "0xffffffff80c78470",
+  "name": "hid_ctrl_switch_connection_query",
+  "size": 895
+ },
+ {
+  "ea": "0xffffffff80c7d6e0",
+  "name": "nsfs_realpath_resolve_path",
+  "size": 728
+ },
+ {
+  "ea": "0xffffffff80c7dca0",
+  "name": "sec_noop_stub",
+  "size": 6
+ },
+ {
+  "ea": "0xffffffff80c81340",
+  "name": "dpfs2m_host_stat_send_event",
+  "size": 955
+ },
+ {
+  "ea": "0xffffffff80c82de0",
+  "name": "dpfs2m_host_stat",
+  "size": 757
+ },
+ {
+  "ea": "0xffffffff80c83810",
+  "name": "dpfs2m_write_chunklet",
+  "size": 822
+ },
+ {
+  "ea": "0xffffffff80c8d660",
+  "name": "dpfs2m_unlink_invalidated_file",
+  "size": 927
+ },
+ {
+  "ea": "0xffffffff80c8e950",
+  "name": "dpfs2m_invalidate_file",
+  "size": 1084
+ },
+ {
+  "ea": "0xffffffff80c8f760",
+  "name": "dpfs2m_construct_file_refcnt_adjust_task",
+  "size": 1260
+ },
+ {
+  "ea": "0xffffffff80c8fc50",
+  "name": "dpfs2m_construct_file_register_ino2chk",
+  "size": 1490
+ },
+ {
+  "ea": "0xffffffff80c905a0",
+  "name": "dpfs2m_fetchmentry_proc_entry",
+  "size": 1130
+ },
+ {
+  "ea": "0xffffffff80c920f0",
+  "name": "asn1_encode_oid",
+  "size": 1250
+ },
+ {
+  "ea": "0xffffffff80c92bd0",
+  "name": "vm_pool_alloc_chunks_aligned",
+  "size": 890
+ },
+ {
+  "ea": "0xffffffff80c94490",
+  "name": "tcp_wait_list_drain_all_tx_rings",
+  "size": 719
+ },
+ {
+  "ea": "0xffffffff80c94760",
+  "name": "tcp_sendq_flush_and_resume_pcb",
+  "size": 1466
+ },
+ {
+  "ea": "0xffffffff80c95e80",
+  "name": "usb_bus_pipe_flush_all_endpoints",
+  "size": 921
+ },
+ {
+  "ea": "0xffffffff80c96270",
+  "name": "usbd_xfer_frame_length_check_callback",
+  "size": 1215
+ },
+ {
+  "ea": "0xffffffff80c96fe0",
+  "name": "nd6_ns_output_build_packet",
+  "size": 1251
+ },
+ {
+  "ea": "0xffffffff80c974d0",
+  "name": "nd6_na_output_build_packet",
+  "size": 1336
+ },
+ {
+  "ea": "0xffffffff80c982b0",
+  "name": "nd6_dad_start",
+  "size": 511
+ },
+ {
+  "ea": "0xffffffff80c98870",
+  "name": "nd6_dad_timer",
+  "size": 1049
+ },
+ {
+  "ea": "0xffffffff80ca6350",
+  "name": "ip_output_dispatch_inpcb",
+  "size": 778
+ },
+ {
+  "ea": "0xffffffff80ca6ac0",
+  "name": "pru_attach_socket_ioctl_dispatch",
+  "size": 1394
+ },
+ {
+  "ea": "0xffffffff80caa320",
+  "name": "in6_ifa_unlink_locked",
+  "size": 860
+ },
+ {
+  "ea": "0xffffffff80caa880",
+  "name": "in6_addr_format_hex_str",
+  "size": 753
+ },
+ {
+  "ea": "0xffffffff80cadaa0",
+  "name": "pslink_service_v2auth_run_auth_cb",
+  "size": 1263
+ },
+ {
+  "ea": "0xffffffff80caf7e0",
+  "name": "ipmimgr_copyin_and_invoke_sync_method",
+  "size": 1427
+ },
+ {
+  "ea": "0xffffffff80cb3e50",
+  "name": "bignum_add_n",
+  "size": 237
+ },
+ {
+  "ea": "0xffffffff80cb3f40",
+  "name": "bignum_sub_n",
+  "size": 293
+ },
+ {
+  "ea": "0xffffffff80cb5750",
+  "name": "vfs_init_fn_table_populate",
+  "size": 700
+ },
+ {
+  "ea": "0xffffffff80cb6cc0",
+  "name": "scecodec_kmd_phy_register",
+  "size": 787
+ },
+ {
+  "ea": "0xffffffff80cb7130",
+  "name": "tmpfs_alloc_node",
+  "size": 742
+ },
+ {
+  "ea": "0xffffffff80cb77f0",
+  "name": "tmpfs_alloc_vp_locked",
+  "size": 1166
+ },
+ {
+  "ea": "0xffffffff80cb8070",
+  "name": "tmpfs_dirtree_rebalance_insert",
+  "size": 1048
+ },
+ {
+  "ea": "0xffffffff80cb87d0",
+  "name": "uh_td_dup_entries_remove",
+  "size": 731
+ },
+ {
+  "ea": "0xffffffff80cb8ab0",
+  "name": "uh_td_dup_index_tree_remove",
+  "size": 986
+ },
+ {
+  "ea": "0xffffffff80cb90f0",
+  "name": "tmpfs_dir_lookup_node",
+  "size": 1470
+ },
+ {
+  "ea": "0xffffffff80cb9790",
+  "name": "tmpfs_truncate_extend_size",
+  "size": 1049
+ },
+ {
+  "ea": "0xffffffff80cbb140",
+  "name": "perf_stats_dump_report",
+  "size": 1461
+ },
+ {
+  "ea": "0xffffffff80cbbb10",
+  "name": "suspend_stats_print_s4_suspend_summary",
+  "size": 1035
+ },
+ {
+  "ea": "0xffffffff80cbfd50",
+  "name": "unionfs_vnop_rename_lower_dispatch",
+  "size": 1440
+ },
+ {
+  "ea": "0xffffffff80cc1250",
+  "name": "unionfs_vop_lock_type_dispatch",
+  "size": 1465
+ },
+ {
+  "ea": "0xffffffff80cc3220",
+  "name": "bufobj_flush_and_invalidate",
+  "size": 751
+ },
+ {
+  "ea": "0xffffffff80cc3c00",
+  "name": "bufinit_init_pools",
+  "size": 973
+ },
+ {
+  "ea": "0xffffffff80cc5290",
+  "name": "buf_release_locked",
+  "size": 1277
+ },
+ {
+  "ea": "0xffffffff80cc5ca0",
+  "name": "buf_cluster_read_ahead",
+  "size": 1101
+ },
+ {
+  "ea": "0xffffffff80ccaf00",
+  "name": "fifo_is_empty",
+  "size": 15
+ },
+ {
+  "ea": "0xffffffff80ccbe50",
+  "name": "pslink_hid_app_controller_alloc",
+  "size": 1340
+ },
+ {
+  "ea": "0xffffffff80ccd8c0",
+  "name": "luke_ctrl_xfer_submit",
+  "size": 778
+ },
+ {
+  "ea": "0xffffffff80cd5c40",
+  "name": "camera_set_mirror",
+  "size": 930
+ },
+ {
+  "ea": "0xffffffff80cd5ff0",
+  "name": "camera_resume",
+  "size": 1245
+ },
+ {
+  "ea": "0xffffffff80cd9f50",
+  "name": "camera_select_fsync_cycle",
+  "size": 1190
+ },
+ {
+  "ea": "0xffffffff80cdaa30",
+  "name": "amm_load_config_page_table_sizes",
+  "size": 1021
+ },
+ {
+  "ea": "0xffffffff80cdb320",
+  "name": "a53mm_pte_validate_pt_entry",
+  "size": 896
+ },
+ {
+  "ea": "0xffffffff80cdb6b0",
+  "name": "a53mm_pg_check_pde_consistency",
+  "size": 960
+ },
+ {
+  "ea": "0xffffffff80cdbc00",
+  "name": "a53mm_pt_map_range",
+  "size": 1232
+ },
+ {
+  "ea": "0xffffffff80cdc660",
+  "name": "a53mm_pt_check_pte_all",
+  "size": 1428
+ },
+ {
+  "ea": "0xffffffff80cde300",
+  "name": "a53mm_page_table_validate_mapper_va",
+  "size": 737
+ },
+ {
+  "ea": "0xffffffff80cdef40",
+  "name": "gpu_ps_submit_dcep_msg_with_pasid",
+  "size": 736
+ },
+ {
+  "ea": "0xffffffff80ce09f0",
+  "name": "vm_map_range_pmap_referenced_scan",
+  "size": 1337
+ },
+ {
+  "ea": "0xffffffff80ce12c0",
+  "name": "vm_map_insert_fault_wire",
+  "size": 921
+ },
+ {
+  "ea": "0xffffffff80ce21f0",
+  "name": "gpu_vmem_build_mapping_entry",
+  "size": 1261
+ },
+ {
+  "ea": "0xffffffff80ce3140",
+  "name": "gpu_vmem_fclk_pstate_check",
+  "size": 792
+ },
+ {
+  "ea": "0xffffffff80ce3460",
+  "name": "vm_mmap_copyout_pages",
+  "size": 1014
+ },
+ {
+  "ea": "0xffffffff80ce3940",
+  "name": "vm_mmap_copyin_mode_commit",
+  "size": 1348
+ },
+ {
+  "ea": "0xffffffff80ce41f0",
+  "name": "gpu_smu_get_fw_info_copyout",
+  "size": 755
+ },
+ {
+  "ea": "0xffffffff80ce47a0",
+  "name": "gpu_smu_fetch_perfmon_snapshot",
+  "size": 821
+ },
+ {
+  "ea": "0xffffffff80ce4bd0",
+  "name": "gpu_smu_collect_vm_page_stats",
+  "size": 818
+ },
+ {
+  "ea": "0xffffffff80ce70c0",
+  "name": "mp1_debug_print_st_mp1_regs",
+  "size": 759
+ },
+ {
+  "ea": "0xffffffff80ce73c0",
+  "name": "mp1_debug_print_st_rlc_regs",
+  "size": 795
+ },
+ {
+  "ea": "0xffffffff80ce8a40",
+  "name": "rm_tracker_add_wlock",
+  "size": 870
+ },
+ {
+  "ea": "0xffffffff80cea5d0",
+  "name": "unionfs_vfsops_statfs",
+  "size": 752
+ },
+ {
+  "ea": "0xffffffff80ceaa80",
+  "name": "ia_hw_init_all_ports",
+  "size": 780
+ },
+ {
+  "ea": "0xffffffff80ceae30",
+  "name": "prng_mt_seed_state",
+  "size": 730
+ },
+ {
+  "ea": "0xffffffff80cec8c0",
+  "name": "tcp_cc_newreno_init_module",
+  "size": 895
+ },
+ {
+  "ea": "0xffffffff80ced650",
+  "name": "ip6_ifa_addr_lookup_and_send",
+  "size": 860
+ },
+ {
+  "ea": "0xffffffff80cf0070",
+  "name": "ps5_kernel_sub_tx_build_msg",
+  "size": 1357
+ },
+ {
+  "ea": "0xffffffff80cf08c0",
+  "name": "ps5_kernel_sub_update_ctx_table",
+  "size": 705
+ },
+ {
+  "ea": "0xffffffff80cf1e90",
+  "name": "dce_buffer_validate_flip_params",
+  "size": 795
+ },
+ {
+  "ea": "0xffffffff80cf21b0",
+  "name": "dce_buffer_check_pixel_format_modifier",
+  "size": 731
+ },
+ {
+  "ea": "0xffffffff80cf4690",
+  "name": "dipsw_set_bit",
+  "size": 139
+ },
+ {
+  "ea": "0xffffffff80cf7aa0",
+  "name": "timecounter_step_time",
+  "size": 747
+ },
+ {
+  "ea": "0xffffffff80cf7d90",
+  "name": "timecounter_tick_update_locked",
+  "size": 827
+ },
+ {
+  "ea": "0xffffffff80cf9e80",
+  "name": "hmd2_gen_data_reset",
+  "size": 794
+ },
+ {
+  "ea": "0xffffffff80cfa8a0",
+  "name": "hmd2_gen_data_submit_request",
+  "size": 734
+ },
+ {
+  "ea": "0xffffffff80cfbbb0",
+  "name": "usbc_ctrl_disable_vbus",
+  "size": 892
+ },
+ {
+  "ea": "0xffffffff80cfd370",
+  "name": "usbc_check_usbc_available_locked",
+  "size": 1481
+ },
+ {
+  "ea": "0xffffffff80d01790",
+  "name": "pslink_profile_v2_controller_request_handler",
+  "size": 1194
+ },
+ {
+  "ea": "0xffffffff80d01d50",
+  "name": "pslink_profile_v2_controller_cb_hdlr",
+  "size": 1211
+ },
+ {
+  "ea": "0xffffffff80d022f0",
+  "name": "hdmi_ic_context_init",
+  "size": 758
+ },
+ {
+  "ea": "0xffffffff80d02690",
+  "name": "ajm_context_cleanup",
+  "size": 1429
+ },
+ {
+  "ea": "0xffffffff80d02eb0",
+  "name": "gc_ctx_dump_entry",
+  "size": 846
+ },
+ {
+  "ea": "0xffffffff80d034c0",
+  "name": "dbggc_wfdebug_debugresume_all_wavefronts",
+  "size": 1301
+ },
+ {
+  "ea": "0xffffffff80d03c00",
+  "name": "sdma_copy_window_new_nonblocking",
+  "size": 948
+ },
+ {
+  "ea": "0xffffffff80d05910",
+  "name": "gpu_ih_ring_drain_and_dispatch",
+  "size": 753
+ },
+ {
+  "ea": "0xffffffff80d05e40",
+  "name": "gbase_ih_noop",
+  "size": 8
+ },
+ {
+  "ea": "0xffffffff80d05e50",
+  "name": "gbase_ih_dump_ring_state",
+  "size": 934
+ },
+ {
+  "ea": "0xffffffff80d08340",
+  "name": "netlink_msg_alloc_typed_buf",
+  "size": 763
+ },
+ {
+  "ea": "0xffffffff80d096c0",
+  "name": "netisr_route_handle_rtmsg_request",
+  "size": 1240
+ },
+ {
+  "ea": "0xffffffff80d0c320",
+  "name": "sdma_module_event_handler",
+  "size": 1400
+ },
+ {
+  "ea": "0xffffffff80d0e790",
+  "name": "sa6_pcb_send_route_output",
+  "size": 770
+ },
+ {
+  "ea": "0xffffffff80d0f450",
+  "name": "ioctl_copyin_dispatch",
+  "size": 811
+ },
+ {
+  "ea": "0xffffffff80d0fd70",
+  "name": "regmgr_set_value_locked",
+  "size": 712
+ },
+ {
+  "ea": "0xffffffff80d10610",
+  "name": "regmgr_ipc_request_dispatch",
+  "size": 1057
+ },
+ {
+  "ea": "0xffffffff80d13f50",
+  "name": "sbl_sysctl_scan_and_register_handlers",
+  "size": 768
+ },
+ {
+  "ea": "0xffffffff80d14270",
+  "name": "sbl_service_request_dispatch",
+  "size": 792
+ },
+ {
+  "ea": "0xffffffff80d145e0",
+  "name": "sbl_get_pad_param_value",
+  "size": 884
+ },
+ {
+  "ea": "0xffffffff80d15990",
+  "name": "sbl_marshal_service_buffer",
+  "size": 1029
+ },
+ {
+  "ea": "0xffffffff80d15fd0",
+  "name": "regmgr_entry_read_block",
+  "size": 792
+ },
+ {
+  "ea": "0xffffffff80d16cf0",
+  "name": "pfs_mount_cdev_iter_blocks",
+  "size": 1334
+ },
+ {
+  "ea": "0xffffffff80d215e0",
+  "name": "ffs_blkno_to_fsbn_offset",
+  "size": 749
+ },
+ {
+  "ea": "0xffffffff80d218d0",
+  "name": "ffs_block_pref_alloc_hint",
+  "size": 1036
+ },
+ {
+  "ea": "0xffffffff80d224d0",
+  "name": "ffs_freefile_alloc_block_range",
+  "size": 840
+ },
+ {
+  "ea": "0xffffffff80d23cb0",
+  "name": "ffs_block_coloring_adjust_sharded_bitmap",
+  "size": 1205
+ },
+ {
+  "ea": "0xffffffff80d253b0",
+  "name": "ffs_cg_zone_block_coloring_entry",
+  "size": 1012
+ },
+ {
+  "ea": "0xffffffff80d258f0",
+  "name": "ffs_block_coloring_contig_alloc",
+  "size": 1371
+ },
+ {
+  "ea": "0xffffffff80d26290",
+  "name": "ffs_block_coloring_sync",
+  "size": 965
+ },
+ {
+  "ea": "0xffffffff80d31eb0",
+  "name": "geom_ntb_table_build_segments",
+  "size": 717
+ },
+ {
+  "ea": "0xffffffff80d32180",
+  "name": "geom_ntb_table_validate_entries",
+  "size": 1435
+ },
+ {
+  "ea": "0xffffffff80d352c0",
+  "name": "nvme_io_prp_list_build",
+  "size": 1360
+ },
+ {
+  "ea": "0xffffffff80d37af0",
+  "name": "pslink_service_v1adapter_attach",
+  "size": 861
+ },
+ {
+  "ea": "0xffffffff80d38880",
+  "name": "pslink_sys_xfer_dispatch_ccb",
+  "size": 983
+ },
+ {
+  "ea": "0xffffffff80d3e5a0",
+  "name": "hmd_driver_init_mutexes_and_state",
+  "size": 833
+ },
+ {
+  "ea": "0xffffffff80d3f0f0",
+  "name": "a53mm_dpfs2_detach_teardown",
+  "size": 735
+ },
+ {
+  "ea": "0xffffffff80d409d0",
+  "name": "hmd_3daudio_attach_setup_xfer",
+  "size": 1122
+ },
+ {
+  "ea": "0xffffffff80d413a0",
+  "name": "hdmi_hdcp_attach_device",
+  "size": 912
+ },
+ {
+  "ea": "0xffffffff80d42ca0",
+  "name": "hdcp_session_process_status_and_update",
+  "size": 747
+ },
+ {
+  "ea": "0xffffffff80d43cb0",
+  "name": "hdmi_disable_encode_icc_query",
+  "size": 754
+ },
+ {
+  "ea": "0xffffffff80d43fb0",
+  "name": "hdmi_hdcp_set_mode",
+  "size": 733
+ },
+ {
+  "ea": "0xffffffff80d44ad0",
+  "name": "hdmi_hdcp_register_callbacks",
+  "size": 776
+ },
+ {
+  "ea": "0xffffffff80d45980",
+  "name": "console_noop",
+  "size": 6
+ },
+ {
+  "ea": "0xffffffff80d469b0",
+  "name": "cmdring_setup_queue_options",
+  "size": 753
+ },
+ {
+  "ea": "0xffffffff80d472d0",
+  "name": "tmpfs_lookup_create_or_open",
+  "size": 758
+ },
+ {
+  "ea": "0xffffffff80d485e0",
+  "name": "rman_reserve_region_locked",
+  "size": 1251
+ },
+ {
+  "ea": "0xffffffff80d48c30",
+  "name": "rman_manage_region",
+  "size": 900
+ },
+ {
+  "ea": "0xffffffff80d49380",
+  "name": "rman_adjust_resource_bounds",
+  "size": 1239
+ },
+ {
+  "ea": "0xffffffff80d4a140",
+  "name": "rtld_obj_unlink_queue_remove",
+  "size": 1421
+ },
+ {
+  "ea": "0xffffffff80d4ab10",
+  "name": "rtld_dynlib_create_request",
+  "size": 850
+ },
+ {
+  "ea": "0xffffffff80d4b170",
+  "name": "rtld_dynlib_alloc_init",
+  "size": 891
+ },
+ {
+  "ea": "0xffffffff80d4f670",
+  "name": "dynlib_load_object_dependencies",
+  "size": 1075
+ },
+ {
+  "ea": "0xffffffff80d4feb0",
+  "name": "dynlib_obj_free_relocs_and_lists",
+  "size": 972
+ },
+ {
+  "ea": "0xffffffff80d52a30",
+  "name": "rtld_resolve_symbol_lookup_ex",
+  "size": 1053
+ },
+ {
+  "ea": "0xffffffff80d53170",
+  "name": "rtld_obj_destroy_pfi",
+  "size": 1159
+ },
+ {
+  "ea": "0xffffffff80d538f0",
+  "name": "obj_noop_stub",
+  "size": 6
+ },
+ {
+  "ea": "0xffffffff80d53c80",
+  "name": "dynlib_parse_mangled_name_nid",
+  "size": 746
+ },
+ {
+  "ea": "0xffffffff80d554f0",
+  "name": "dynlib_load_object",
+  "size": 1458
+ },
+ {
+  "ea": "0xffffffff80d55ab0",
+  "name": "dynlib_find_and_load_common_lib",
+  "size": 736
+ },
+ {
+  "ea": "0xffffffff80d560b0",
+  "name": "dynlib_initialize_pltgot_each",
+  "size": 1422
+ },
+ {
+  "ea": "0xffffffff80d56830",
+  "name": "rtld_dump_loader_debug_state",
+  "size": 854
+ },
+ {
+  "ea": "0xffffffff80d58f00",
+  "name": "rtld_obj_find_symdef",
+  "size": 1179
+ },
+ {
+  "ea": "0xffffffff80d5acc0",
+  "name": "dynlib_calc_sce_dynlibdata_layout",
+  "size": 785
+ },
+ {
+  "ea": "0xffffffff80d5ce20",
+  "name": "netinet_tcp_nat_translate_ipv4_checksum",
+  "size": 960
+ },
+ {
+  "ea": "0xffffffff80d5d1f0",
+  "name": "netinet_tcp_nat_translate_ipv4_rewrite_addr",
+  "size": 709
+ },
+ {
+  "ea": "0xffffffff80d5d4c0",
+  "name": "netinet_tcp_nat_translate_ipv4_port_update",
+  "size": 795
+ },
+ {
+  "ea": "0xffffffff80d5d950",
+  "name": "net_ipv6_tcp_in_rewrite_ports",
+  "size": 826
+ },
+ {
+  "ea": "0xffffffff80d5dc90",
+  "name": "net_ipv6_tcp_checksum_verify_csum_recalc",
+  "size": 874
+ },
+ {
+  "ea": "0xffffffff80d5e000",
+  "name": "net_ipv6_tcp_out_rewrite_checksum_ports",
+  "size": 1018
+ },
+ {
+  "ea": "0xffffffff80d5e7d0",
+  "name": "ufs_dirent_readdir_entries",
+  "size": 1160
+ },
+ {
+  "ea": "0xffffffff80d63d50",
+  "name": "acpi_tb_print_table_header",
+  "size": 864
+ },
+ {
+  "ea": "0xffffffff80d64cf0",
+  "name": "metavp_dino_load_inode",
+  "size": 942
+ },
+ {
+  "ea": "0xffffffff80d652a0",
+  "name": "metavp_dino_resolve_inode",
+  "size": 1207
+ },
+ {
+  "ea": "0xffffffff80d65e10",
+  "name": "ufs_bfs_inode_resolve_fbn",
+  "size": 1210
+ },
+ {
+  "ea": "0xffffffff80d67e90",
+  "name": "ufs_indir_release_block_range",
+  "size": 971
+ },
+ {
+  "ea": "0xffffffff80d68740",
+  "name": "ufs_bmap_alloc_indir_nsid2_link",
+  "size": 1019
+ },
+ {
+  "ea": "0xffffffff80d6b1a0",
+  "name": "ffs_bmap_truncate_indirect_range",
+  "size": 838
+ },
+ {
+  "ea": "0xffffffff80d6b4f0",
+  "name": "ufs_indir_inode_cache_lookup_or_alloc",
+  "size": 818
+ },
+ {
+  "ea": "0xffffffff80d6dc90",
+  "name": "ipmimgr_send_message_channel",
+  "size": 1483
+ },
+ {
+  "ea": "0xffffffff80d6f580",
+  "name": "pslink_queue_copy_out",
+  "size": 848
+ },
+ {
+  "ea": "0xffffffff80d6fb90",
+  "name": "pslink_queue_xfer_and_complete",
+  "size": 1495
+ },
+ {
+  "ea": "0xffffffff80d72540",
+  "name": "cam_periph_ioctl_passthrough_dispatch",
+  "size": 1318
+ },
+ {
+  "ea": "0xffffffff80d72e60",
+  "name": "cam_periph_done_devstat_complete",
+  "size": 1002
+ },
+ {
+  "ea": "0xffffffff80d73330",
+  "name": "cam_periph_queue_drain_and_release",
+  "size": 958
+ },
+ {
+  "ea": "0xffffffff80d77e70",
+  "name": "ps5_kernel_lookup_cached_mapping_entry",
+  "size": 1136
+ },
+ {
+  "ea": "0xffffffff80d782f0",
+  "name": "mtwl_join_send_assoc_req",
+  "size": 1310
+ },
+ {
+  "ea": "0xffffffff80d7a5f0",
+  "name": "wlc_sta_auth_send_mgmt_frame",
+  "size": 1229
+ },
+ {
+  "ea": "0xffffffff80d7b6e0",
+  "name": "trtw_set_mode",
+  "size": 157
+ },
+ {
+  "ea": "0xffffffff80d7ba50",
+  "name": "trtw_nop_stub",
+  "size": 6
+ },
+ {
+  "ea": "0xffffffff80d7c010",
+  "name": "mtkwl_join_auth_sae_start",
+  "size": 1117
+ },
+ {
+  "ea": "0xffffffff80d7d9d0",
+  "name": "wlc_suspend_ctx_enter",
+  "size": 981
+ },
+ {
+  "ea": "0xffffffff80d7f600",
+  "name": "mtkwl_intr_thread_main",
+  "size": 872
+ },
+ {
+  "ea": "0xffffffff80d7f970",
+  "name": "wlan_wlc_fw_version_report",
+  "size": 712
+ },
+ {
+  "ea": "0xffffffff80d7ff30",
+  "name": "wlan_wlc_frame_build_scan_request",
+  "size": 1027
+ },
+ {
+  "ea": "0xffffffff80d80ec0",
+  "name": "isnan_double",
+  "size": 15
+ },
+ {
+  "ea": "0xffffffff80d81960",
+  "name": "hdmi_event_loop_thread",
+  "size": 1073
+ },
+ {
+  "ea": "0xffffffff80d83e50",
+  "name": "ssd_health_keeper_thread",
+  "size": 1297
+ },
+ {
+  "ea": "0xffffffff80d86d50",
+  "name": "kern_json_parse_number",
+  "size": 1160
+ },
+ {
+  "ea": "0xffffffff80d87300",
+  "name": "pfs_generate_icv_sub",
+  "size": 857
+ },
+ {
+  "ea": "0xffffffff80d87ee0",
+  "name": "pfs_icv_enc_sub_async",
+  "size": 973
+ },
+ {
+  "ea": "0xffffffff80d883d0",
+  "name": "pfs_sbl_inflate_init",
+  "size": 1017
+ },
+ {
+  "ea": "0xffffffff80d890f0",
+  "name": "ccp_sbl_auth_load_verify_fw",
+  "size": 835
+ },
+ {
+  "ea": "0xffffffff80d896e0",
+  "name": "elf_apply_reloc_entry_x86_64",
+  "size": 705
+ },
+ {
+  "ea": "0xffffffff80d8a9e0",
+  "name": "bt_hid_create_device_bdaddr",
+  "size": 1164
+ },
+ {
+  "ea": "0xffffffff80d8c0d0",
+  "name": "pfs_reset_child_state",
+  "size": 955
+ },
+ {
+  "ea": "0xffffffff80d8c5a0",
+  "name": "ps5_session_handle_cmd_request",
+  "size": 1157
+ },
+ {
+  "ea": "0xffffffff80d8cd10",
+  "name": "ps5_session_dispatch_msg_type",
+  "size": 1351
+ },
+ {
+  "ea": "0xffffffff80d8d260",
+  "name": "ps5_session_process_state_event",
+  "size": 823
+ },
+ {
+  "ea": "0xffffffff80d8d5a0",
+  "name": "ipv6_pktinfo_mcast_filter_lookup",
+  "size": 711
+ },
+ {
+  "ea": "0xffffffff80d8db10",
+  "name": "ngx_sock_slot_attach_and_notify",
+  "size": 811
+ },
+ {
+  "ea": "0xffffffff80d8de40",
+  "name": "ngx_pipe_send_packet_queued",
+  "size": 1301
+ },
+ {
+  "ea": "0xffffffff80d8f390",
+  "name": "ccp_rsa_set_power_state",
+  "size": 914
+ },
+ {
+  "ea": "0xffffffff80d90890",
+  "name": "icc_nvs_request_partition_op",
+  "size": 833
+ },
+ {
+  "ea": "0xffffffff80d94040",
+  "name": "ipmi_session_exec_transfer_loop",
+  "size": 990
+ },
+ {
+  "ea": "0xffffffff80d945e0",
+  "name": "authmgr_reply_resume_block",
+  "size": 1295
+ },
+ {
+  "ea": "0xffffffff80d94b00",
+  "name": "authmgr_sense_ctrl_report_flags",
+  "size": 1342
+ },
+ {
+  "ea": "0xffffffff80d967f0",
+  "name": "ipfw_table_entry_unlink_kidx",
+  "size": 715
+ },
+ {
+  "ea": "0xffffffff80d978f0",
+  "name": "sony_authmgr_block_time_info_get",
+  "size": 1242
+ },
+ {
+  "ea": "0xffffffff80d983c0",
+  "name": "pppoe_enqueue",
+  "size": 364
+ },
+ {
+  "ea": "0xffffffff80d99270",
+  "name": "pppoe_fsm_state_transition",
+  "size": 862
+ },
+ {
+  "ea": "0xffffffff80d9c520",
+  "name": "dce_rb_count",
+  "size": 23
+ },
+ {
+  "ea": "0xffffffff80d9dbf0",
+  "name": "ttydisc_read_canonical_locked",
+  "size": 770
+ },
+ {
+  "ea": "0xffffffff80d9e0a0",
+  "name": "ttydisc_write_locked",
+  "size": 1009
+ },
+ {
+  "ea": "0xffffffff80d9e6d0",
+  "name": "ttydisc_echo_input_char",
+  "size": 1231
+ },
+ {
+  "ea": "0xffffffff80d9f950",
+  "name": "camera_proc_config_copy_settings",
+  "size": 934
+ },
+ {
+  "ea": "0xffffffff80da0010",
+  "name": "camera_handle_alloc",
+  "size": 747
+ },
+ {
+  "ea": "0xffffffff80da28f0",
+  "name": "perf_counter_aggregate_sample",
+  "size": 1492
+ },
+ {
+  "ea": "0xffffffff80da4b30",
+  "name": "rsa_mod_exp_bn_with_sbuf_resize",
+  "size": 1123
+ },
+ {
+  "ea": "0xffffffff80da5e90",
+  "name": "dce_init_flip_and_vblank_threads",
+  "size": 1064
+ },
+ {
+  "ea": "0xffffffff80da6770",
+  "name": "dce_taskq_get_bucket_for_type",
+  "size": 791
+ },
+ {
+  "ea": "0xffffffff80da7bd0",
+  "name": "aiomtx_list_insert_request_tail",
+  "size": 899
+ },
+ {
+  "ea": "0xffffffff80da8830",
+  "name": "aio_job_physio_setup",
+  "size": 1275
+ },
+ {
+  "ea": "0xffffffff80daa1f0",
+  "name": "aio_job_unlink_plist_allist_lioj",
+  "size": 904
+ },
+ {
+  "ea": "0xffffffff80daa950",
+  "name": "aio_kthread_worker_loop",
+  "size": 996
+ },
+ {
+  "ea": "0xffffffff80daafe0",
+  "name": "aio_job_run_vmspace_io",
+  "size": 877
+ },
+ {
+  "ea": "0xffffffff80dad120",
+  "name": "a53mm_input_ring_init",
+  "size": 1442
+ },
+ {
+  "ea": "0xffffffff80dad790",
+  "name": "kern_suspend_thread_suspend_main",
+  "size": 946
+ },
+ {
+  "ea": "0xffffffff80dadcf0",
+  "name": "a53mm_bio_queue_dequeue_locked",
+  "size": 862
+ },
+ {
+  "ea": "0xffffffff80daee60",
+  "name": "rangelock_unlock_range_list",
+  "size": 1133
+ },
+ {
+  "ea": "0xffffffff80daf440",
+  "name": "rangelock_wlock_insert_request",
+  "size": 916
+ },
+ {
+  "ea": "0xffffffff80db0a30",
+  "name": "a53mm_input_ring_calc_buffer_size",
+  "size": 969
+ },
+ {
+  "ea": "0xffffffff80db1070",
+  "name": "a53mm_input_ring_check_state_running_and_dispatch",
+  "size": 983
+ },
+ {
+  "ea": "0xffffffff80db1450",
+  "name": "a53mm_input_ring_validate_dormant_state_and_reset",
+  "size": 890
+ },
+ {
+  "ea": "0xffffffff80db1a80",
+  "name": "a53mm_input_ring_save_app_rings",
+  "size": 1071
+ },
+ {
+  "ea": "0xffffffff80db2140",
+  "name": "a53mm_input_ring_dump_future_cbs",
+  "size": 1131
+ },
+ {
+  "ea": "0xffffffff80db3860",
+  "name": "vm_page_free_toq",
+  "size": 798
+ },
+ {
+  "ea": "0xffffffff80db5180",
+  "name": "vm_page_alloc_vpar_scan",
+  "size": 1432
+ },
+ {
+  "ea": "0xffffffff80db5d30",
+  "name": "vm_phys_scan_free_pages",
+  "size": 1097
+ },
+ {
+  "ea": "0xffffffff80db71b0",
+  "name": "vm_page_wire",
+  "size": 80
+ },
+ {
+  "ea": "0xffffffff80db8430",
+  "name": "vpar_tqe_drain_bucket",
+  "size": 1024
+ },
+ {
+  "ea": "0xffffffff80db8990",
+  "name": "vm_page_queue_build_runs",
+  "size": 1013
+ },
+ {
+  "ea": "0xffffffff80db92f0",
+  "name": "sched_cpu_update_runq_loop",
+  "size": 1456
+ },
+ {
+  "ea": "0xffffffff80dbcdb0",
+  "name": "thread_suspend_wait_stopped",
+  "size": 919
+ },
+ {
+  "ea": "0xffffffff80dbfd60",
+  "name": "ppr_pfs_hmac_slot_dispatch",
+  "size": 1462
+ },
+ {
+  "ea": "0xffffffff80dc0af0",
+  "name": "avcntl_pslink_request_dispatch",
+  "size": 1245
+ },
+ {
+  "ea": "0xffffffff80dc0fd0",
+  "name": "avcntl_pslink_teardown_request",
+  "size": 744
+ },
+ {
+  "ea": "0xffffffff80dc3fe0",
+  "name": "nand_flash_write_pages",
+  "size": 1473
+ },
+ {
+  "ea": "0xffffffff80dc5390",
+  "name": "callout_list_insert",
+  "size": 893
+ },
+ {
+  "ea": "0xffffffff80dc5710",
+  "name": "callout_process_list",
+  "size": 1187
+ },
+ {
+  "ea": "0xffffffff80dc5da0",
+  "name": "callout_reset_on_cpu",
+  "size": 1414
+ },
+ {
+  "ea": "0xffffffff80dc7930",
+  "name": "sflash_worker_thread_main",
+  "size": 944
+ },
+ {
+  "ea": "0xffffffff80dd6210",
+  "name": "ucred_fifo_prepend_entry_xor_fc",
+  "size": 1256
+ },
+ {
+  "ea": "0xffffffff80dda340",
+  "name": "lockf_list_insert_exclusive_wait",
+  "size": 1317
+ },
+ {
+  "ea": "0xffffffff80de0480",
+  "name": "pslink_service_v2_pd_reqhdlr",
+  "size": 1415
+ },
+ {
+  "ea": "0xffffffff80de0a10",
+  "name": "pslink_service_v2_pd_process_req",
+  "size": 802
+ },
+ {
+  "ea": "0xffffffff80de5140",
+  "name": "hid_dispatch_report_request",
+  "size": 864
+ },
+ {
+  "ea": "0xffffffff80de5ed0",
+  "name": "pslink_gpu_dev_match_or_check",
+  "size": 759
+ },
+ {
+  "ea": "0xffffffff80de91b0",
+  "name": "hid_build_pad_input_report",
+  "size": 1199
+ },
+ {
+  "ea": "0xffffffff80de9670",
+  "name": "hid_update_led_state_from_report",
+  "size": 1092
+ },
+ {
+  "ea": "0xffffffff80de9c00",
+  "name": "hid_build_feature_report",
+  "size": 806
+ },
+ {
+  "ea": "0xffffffff80dea7b0",
+  "name": "sysctl_fill_thr_ccb_info",
+  "size": 1061
+ },
+ {
+  "ea": "0xffffffff80deb6e0",
+  "name": "ps5_gpu_sdma_request_build",
+  "size": 1017
+ },
+ {
+  "ea": "0xffffffff80debae0",
+  "name": "ps5_gpu_dev_check_and_forward_request",
+  "size": 1317
+ },
+ {
+  "ea": "0xffffffff80dec010",
+  "name": "ps5_gpu_dev_ctl_set_state",
+  "size": 1034
+ },
+ {
+  "ea": "0xffffffff80dec4c0",
+  "name": "ps5_gpu_dev_req_permission_check",
+  "size": 810
+ },
+ {
+  "ea": "0xffffffff80df4e80",
+  "name": "aeolia_sc_apply_port_state",
+  "size": 742
+ },
+ {
+  "ea": "0xffffffff80df61b0",
+  "name": "ps5_gpu_program_ring_regs_for_chan",
+  "size": 1040
+ },
+ {
+  "ea": "0xffffffff80df8040",
+  "name": "gpu_dce_mode_set_program_timing",
+  "size": 801
+ },
+ {
+  "ea": "0xffffffff80df8460",
+  "name": "gpu_dce_crtc_get_vblank_counters",
+  "size": 1165
+ },
+ {
+  "ea": "0xffffffff80df8e60",
+  "name": "sony_pad_ctrl_get_state_report_copy",
+  "size": 716
+ },
+ {
+  "ea": "0xffffffff80df9130",
+  "name": "sony_pad_ctrl_fill_report_from_slot_cfg",
+  "size": 1035
+ },
+ {
+  "ea": "0xffffffff80e02670",
+  "name": "hmd2_handle_hid_report_state_transition",
+  "size": 889
+ },
+ {
+  "ea": "0xffffffff80e029f0",
+  "name": "hmd2_copy_hid_report_block",
+  "size": 764
+ },
+ {
+  "ea": "0xffffffff80e05b10",
+  "name": "hid_dmem_verify_hmac_and_dispatch",
+  "size": 894
+ },
+ {
+  "ea": "0xffffffff80e06200",
+  "name": "gpu_pm4_encode_sq_mask_check",
+  "size": 806
+ },
+ {
+  "ea": "0xffffffff80e07fa0",
+  "name": "gpu_pm4_emit_dma_cs_partial_flush",
+  "size": 753
+ },
+ {
+  "ea": "0xffffffff80e093b0",
+  "name": "pslink_slot_allocate_id",
+  "size": 763
+ },
+ {
+  "ea": "0xffffffff80e09a50",
+  "name": "hmd2_imu_read_sample_record",
+  "size": 749
+ },
+ {
+  "ea": "0xffffffff80e09f40",
+  "name": "hmd2_imu_init",
+  "size": 463
+ },
+ {
+  "ea": "0xffffffff80e0f6e0",
+  "name": "sha1_init_ctx",
+  "size": 52
+ },
+ {
+  "ea": "0xffffffff80e0fc00",
+  "name": "ata_sata_pm_xfer_cdb_decode_drive_identity",
+  "size": 1236
+ },
+ {
+  "ea": "0xffffffff80e11a10",
+  "name": "atasusp_channel_complete_request",
+  "size": 1052
+ },
+ {
+  "ea": "0xffffffff80e12d10",
+  "name": "proc_p_sibling_unlink",
+  "size": 721
+ },
+ {
+  "ea": "0xffffffff80e15330",
+  "name": "proc_terminate_pid",
+  "size": 1378
+ },
+ {
+  "ea": "0xffffffff80e19cb0",
+  "name": "aes_cbc_encrypt_blocks_ni",
+  "size": 720
+ },
+ {
+  "ea": "0xffffffff80e1bb40",
+  "name": "dce_md_vm_map_contiguous_chunks",
+  "size": 1440
+ },
+ {
+  "ea": "0xffffffff80e1c300",
+  "name": "dce_md_validate_plane_params",
+  "size": 755
+ },
+ {
+  "ea": "0xffffffff80e1cf60",
+  "name": "pslink_device_ioctl_dispatch",
+  "size": 975
+ },
+ {
+  "ea": "0xffffffff80e21ef0",
+  "name": "ps5_bus_alloc_resource_with_rid",
+  "size": 760
+ },
+ {
+  "ea": "0xffffffff80e235a0",
+  "name": "acpi_bus_probe_add_pnp_resources",
+  "size": 1251
+ },
+ {
+  "ea": "0xffffffff80e23c30",
+  "name": "acpi_device_wake_setup_resources",
+  "size": 903
+ },
+ {
+  "ea": "0xffffffff80e24310",
+  "name": "acpi_wake_prepare_device",
+  "size": 1145
+ },
+ {
+  "ea": "0xffffffff80e24d80",
+  "name": "acpi_debug_set_from_sysctl",
+  "size": 742
+ },
+ {
+  "ea": "0xffffffff80e254b0",
+  "name": "acpi_resource_match_irq_cpu_mask",
+  "size": 1257
+ },
+ {
+  "ea": "0xffffffff80e25e10",
+  "name": "gc_submit_commit_state_machine",
+  "size": 1066
+ },
+ {
+  "ea": "0xffffffff80e2e6f0",
+  "name": "ipmimgr_get_kid_info_list_entry",
+  "size": 879
+ },
+ {
+  "ea": "0xffffffff80e2fd20",
+  "name": "g_label_taste_create_provider",
+  "size": 838
+ },
+ {
+  "ea": "0xffffffff80e322f0",
+  "name": "sleepq_wait_timeout_sbt",
+  "size": 1036
+ },
+ {
+  "ea": "0xffffffff80e38260",
+  "name": "tsc_stub_noop",
+  "size": 6
+ },
+ {
+  "ea": "0xffffffff80e38520",
+  "name": "mn_hash_remove_all_locked",
+  "size": 1052
+ },
+ {
+  "ea": "0xffffffff80e39b20",
+  "name": "cpu_read_tsc",
+  "size": 17
+ },
+ {
+  "ea": "0xffffffff80e3cc00",
+  "name": "sbs_compute_gpu_clock_budget",
+  "size": 1032
+ },
+ {
+  "ea": "0xffffffff80e3d060",
+  "name": "sbs_set_dev_flags_and_update",
+  "size": 836
+ },
+ {
+  "ea": "0xffffffff80e3d3b0",
+  "name": "sbs_handle_clock_request",
+  "size": 875
+ },
+ {
+  "ea": "0xffffffff80e3d7e0",
+  "name": "sbs_build_device_status_pkt",
+  "size": 1089
+ },
+ {
+  "ea": "0xffffffff80e3e130",
+  "name": "scf_handle_model_status_request",
+  "size": 1404
+ },
+ {
+  "ea": "0xffffffff80e3f290",
+  "name": "ngbe_ctrl_recv_mailbox_dispatch",
+  "size": 1133
+ },
+ {
+  "ea": "0xffffffff80e40830",
+  "name": "gc_acq_cwsr_suspend_internal",
+  "size": 1162
+ },
+ {
+  "ea": "0xffffffff80e41620",
+  "name": "osem_acquire_resource_timed",
+  "size": 1177
+ },
+ {
+  "ea": "0xffffffff80e41f70",
+  "name": "gnt_free_sem",
+  "size": 194
+ },
+ {
+  "ea": "0xffffffff80e449f0",
+  "name": "hid_pswhs_nop",
+  "size": 6
+ },
+ {
+  "ea": "0xffffffff80e44a20",
+  "name": "hid_pswhs_process_spark_power_status",
+  "size": 733
+ }
+]

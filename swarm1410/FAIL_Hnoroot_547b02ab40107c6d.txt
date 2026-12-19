@@ -1,0 +1,12 @@
+P730A pid=96|gc=5|shm=8|xfer=9|shm2=10|sv=11,12|zero=13|rtmFd=14|err=0
+P730S rec=456|slide=0x11650000|sc=4|sig=0x110=0xffffffff92033db7,0x138=0xffffffff93dcd910,0x170=0xffffffff951ac310,0x180=0xffffffff92358650
+P730B mmP=0xd00000|mmD=0x10000|mmC=0x0|mmS=0x1700000|zero=12582912,16384,16384|ml=0|wc=7168|rc=7168|sub=0|slp=0|pat=524288|ctl=1|firstDup=14|err=0
+P730C mmapP2=0x1200000|mlockP2=0|err=0
+P730D preEndFd=4013|err=0
+P730D2 mpc=0|mpg=0|tr0=0|mpc2=0|mpg2=0|tr2=0|err=0
+P730E firstDup=14|lastDup=8233|range=14..8233:8220:1|mpc2=-3|mpg2=-3|tr2=-3|c1cap8k=149|c1cap16k=|c1tails=|c1pages=AAKKAAKKAAKKAAKKAAKKAAAAAAKKAAKKAAKKAAKKAAKKAAKKAAKKAAKKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAZZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKKAAAAAAAAAAAAAKAAAAAAAAAAAAAAAAKKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAAAAAAAAAA|c2cap8k=|c2cap16k=|c2tails=|c2pages=KKKKKKKZKKKKZKKKZZZOKKKKAAAAAAAAKKKZKKKKKKKZKKKZKKKAAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKKKKKKKKKZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKKKKKKKKKKKKKKKKKKKKKKZKKKZKKKKKKKKKKKKKKKKKKKKZZKZKKKKKKKKKKKKKKKKKKKKZKKKZZKKZZZZKKKKZKKZZKK|c1ptrs=p15+0x118=0xffffff0000000000,p135+0x558=0xffffffed00000000,p135+0x570=0xffffffeb00000000,p135+0x588=0xffffffe900000000,p135+0x5a0=0xffffffe700000000,p135+0x5b8=0xffffffe500000000,p135+0x5d0=0xffffffe300000000,p135+0x5e8=0xffffffe100000000,p135+0x6d8=0xffffffed00000000,p135+0x6f0=0xffffffeb00000000,p135+0x708=0xffffffe900000000,p135+0x720=0xffffffe700000000
+P730F ready=0|p24=-1|c2=0|tbB=-1|tbOff=0x-1|slot=-1|ncand=0|kfake=0x0|want=305419899|hit=-1|ok=0|vals=|wc=-2,-2|rc=-2,-2|sub=-2,-2|sl=-2,-2|err=-1
+P730G ready=0|readSafe=0|hit=-1|twentyTwo=0|origFp=0x0|credLo=0x0|credHi=0x0|cred=0x0|credOk=0|realFo=0x0|derivedFo=0x10|foOk=0|getflAfter=-2|want=305419899|err=-1
+P730H cred=0x0|uidV=0|ruidV=0|svuidV=0|refV=0|gidV=0|crossVal=0x0|capsLo=0x0|capsHi=0x0|preCred=0x0|cross67=0x0|altUid=-2|svuid48=-2|cap62=-2|capHiSet=0x0|fchmodGid=-2|setgid=-2|gid1=-2|egid1=-2|fchmodSvuid=-2|seteuid=-2|uid1=-2|euid1=-2|setuid=-2|uid2=-2|euid2=-2|gid2=-2|egid2=-2|rootOk=0|err=-1
+P730L fail=cond|ready=0|readSafe=0|hit=-1|lastDup=8233|twentyTwo=0|phase=cleanup|err=0
+P730$ leak=none|slide=0x11650000|ready=0|hit=-1|rootOk=0|pid=96|dmap=0x0|alias=0x0|pageOk=0|aliasOk=0|verifyOk=0|rootFinal=0|cleanup=8234|rangeEnd=8233|testOk=0|copyOk=0|gpuDirect=0|liveCred=0x0|jitBits=0|jxOk=0|elfOk=0|jxRet=0x0|jxRetOk=0|jxPidOk=0|jxNotifyOk=0|jxSumOk=0|jxMem=0x0|phase=cleanup|err=0

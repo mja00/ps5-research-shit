@@ -1,0 +1,13 @@
+P730A pid=81|gc=7|shm=8|xfer=9|shm2=10|sv=11,12|zero=13|rtmFd=14|err=0
+P730S rec=456|slide=0x5fde0000|sc=4|sig=0x110=0xffffffffe07c3db7,0x138=0xffffffffe255d910,0x170=0xffffffffe393c310,0x180=0xffffffffe0ae8650
+P730B mmP=0xd00000|mmD=0x10000|mmC=0x0|mmS=0x1700000|zero=12582912,16384,16384|ml=0|wc=7168|rc=7168|sub=0|slp=0|pat=524288|ctl=1|firstDup=14|err=0
+P730C mmapP2=0x1200000|mlockP2=0|err=0
+P730D preEndFd=4013|err=0
+P730D2 mpc=0|mpg=0|tr0=0|mpc2=0|mpg2=0|tr2=0|err=0
+P730E firstDup=14|lastDup=8233|range=14..8233:8220:1|mpc2=-3|mpg2=-3|tr2=-3|c1cap8k=|c1cap16k=|c1tails=c2:p72:0xffffff8014b38000:z2046|c1pages=AAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKKKKKKZZZZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKA|c2cap8k=0|c2cap16k=|c2tails=p72:0xffffff8014b38000:z2046|c2pages=KKKKKKKKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKKKKKZKKKKKKKKKKAAAKZZZZKKKKKKKKKKKKKKKKKKZZZAAZKKKKKZZZZKKKKKKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKKKKKKKAAAAAAAKKKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAZKKKKKZKKKKZKKKKZZZKKKKKKKKKKKKZZZZZKKKKKKKKKKKZKKKKZKKZZZZKKK|c1ptrs=p63+0x8=0xffff9f967b380000,p63+0x70=0xffff9f967c688000|c2ptrs=p72+0x8=0xffffff8014b38000,p133+0x9b8=0xffff9f9a2e308000|note=kBase=0xffffff8014b38000|k24=0xffffff8014b98000|kfakeA=0xffffff8014b98100|kfakeB=0xffffff8014b98200|realFp=0xffff9f9640b0ca80|fops=0xffffffffe255fc98|slide=0x5fde0000|readSafe=1
+P730F ready=1|p24=72|c2=1|tbB=2|tbOff=0x8|slot=-1|ncand=8|kfake=0xffffff8014b98100|want=305419899|hit=-1|ok=0|vals=1024:0,2048:0,3072:0,4096:0,5120:0,6144:0,7168:0,8192:0|wc=28,28|rc=28,28|sub=0,0|sl=0,0|err=0
+P730G ready=1|readSafe=1|hit=-1|twentyTwo=1|origFp=0xffff9f9640b0ca80|credLo=0x0|credHi=0x0|cred=0x0|credOk=0|getflAfter=-2|want=305419899|err=0
+P730H cred=0x0|uidV=0|ruidV=0|svuidV=0|refV=0|gidV=0|crossVal=0x0|capsLo=0x0|capsHi=0x0|preCred=0x0|cross67=0x0|altUid=-2|svuid48=-2|cap62=-2|capHiSet=0x0|fchmodGid=-2|setgid=-2|gid1=-2|egid1=-2|fchmodSvuid=-2|seteuid=-2|uid1=-2|euid1=-2|setuid=-2|uid2=-2|euid2=-2|gid2=-2|egid2=-2|rootOk=0|err=0
+P730L fail=cond|ready=1|readSafe=1|hit=-1|lastDup=8233|twentyTwo=1|phase=restore|err=0
+P730R alias=0|restore=0,16384,0,16384,28,28,0,0|restoreOk=1|uidR=1|euidR=1|gidR=1|egidR=1|rootFinal=0|err=0
+P730$ leak=c2:p72:0xffffff8014b38000:z2046|slide=0x5fde0000|ready=1|hit=-1|rootOk=0|pid=81|dmap=0x0|alias=0x0|pageOk=0|aliasOk=0|verifyOk=0|rootFinal=0|cleanup=8234|rangeEnd=8233|testOk=0|copyOk=0|gpuDirect=0|liveCred=0x0|jitBits=0|jxOk=0|elfOk=0|jxRet=0x0|jxRetOk=0|jxPidOk=0|jxNotifyOk=0|jxSumOk=0|jxMem=0x0|phase=cleanup|err=0
