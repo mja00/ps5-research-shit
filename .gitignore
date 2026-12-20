@@ -80,3 +80,13 @@ dumps/**/*.sprx
 dumps/**/*.self
 dumps/**/*.elf
 dumps/**/*.bin
+
+# === Transient klog capture working-files (receiver overwrites every capture) ===
+elfldr-bootstrap/klogtail/klog_kstuff.txt
+elfldr-bootstrap/klogtail/klog_kstuff.txt.cumulative
+elfldr-bootstrap/klogtail/klog_1400.txt
+*.cumulative
+# === Swarm context: redundant copies of kstuff-ng submodule source (keep only .md findings) ===
+14.22/kstuff-swarm/*.c
+14.22/kstuff-swarm/kstuff_*.h
+14.22/kstuff-swarm/kstuff_offset_list.txt
