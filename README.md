@@ -1,87 +1,150 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+<img src="assets/icon.svg" width="72" height="72" alt="">
 
 # ps5-exploration
 
-Research toward **kernel read/write + root on PlayStation 5 firmware 14.00**, driven
-entirely from artifacts dumped off the console itself. No vendor kernel dumps or SPRX
-for 14.00 exist or are used; all static RE is done against the 14.22 kernel, whose
-`.text` is byte-identical to 14.00.
+**Full homebrew enablement on PlayStation 5 firmware 14.00**, driven entirely from
+artifacts dumped off the console itself. No vendor kernel dumps or SPRX for 14.00 exist
+or are used — all static RE is done against the 14.22 kernel, whose `.text` is
+byte-identical to 14.00.
 
-> Private research notes. Everything here is for understanding the platform on hardware
-> I own. Nothing in this repo is a turnkey exploit.
+> Private research notes on hardware I own. This documents *how the platform works*,
+> not a turnkey exploit. Firmware binaries and large dumps are never committed.
+
+---
+
+## Status
+
+The full chain lands on **retail firmware 14.00**, end to end:
+
+```mermaid
+flowchart LR
+  WK[WebKit R/W<br/>User's Guide webview] --> KR[KASLR + kernel R/W<br/>stale-GPU-PTE]
+  KR --> ROOT[root<br/>ucred patch]
+  ROOT --> DBG[★Debug Settings<br/>persistent, GPU-DMA]
+  ROOT --> CX[unsigned code exec<br/>jitshm]
+  CX --> ELF[ELF64 loader]
+  ELF --> D[elfldr daemon :9021<br/>persistent in SceRedisServer]
+  D --> HEN[AniketosHEN Toolbox :9048]
+```
+
+| milestone | state | evidence |
+|---|:---:|---|
+| WebKit R/W + KASLR defeat | ✅ | reachable via `manuals.playstation.net` webview |
+| Kernel read/write | ✅ | stale-GPU-PTE + IPv6-pktopts/pipe |
+| **root** | ✅ | `rootFinal=1` |
+| Persistent **★Debug Settings** | ✅ | `verifyOk=1 gpuDirect=1` (survives closing the Guide) |
+| Unsigned **code execution** | ✅ | `CODEEXEC=1` (jitshm RX/RW) |
+| **ELF64 loader** | ✅ | `elfOk=1` — loads real homebrew |
+| **elfldr daemon** on TCP 9021 | ✅ | persistent in `SceRedisServer`, survives WebKit death |
+| **AniketosHEN Toolbox** | ✅ | HEN control port `:9048` online |
+| Decrypted system-module dump | ✅ | 326 modules incl. full WebKit/JSC stack |
+| FPKG (fake-package install) | 🚧 | via `kstuff-ng`; async kernel panic diagnosed, in progress |
+| Reboot-persistence / Linux | ❌ | out of scope |
+
+**Reliability:** the WebKit RCE calibration and the fdtable-tail reclaim are
+probabilistic (per-run groom luck). A cold power-cycle gives the cleanest heap. The
+`firstDup`/alignment, donor-freshness, and `ROP_TOO_LONG` fixes land the hit far more
+reliably; the full chain has been brought up to AniketosHEN multiple times.
+
+---
 
 ## The approach
 
-Entry is the WebKit engine reachable through the console's **User's Guide** webview
-(`manuals.playstation.net`), served locally by a fake-DNS + HTTPS host. From a WebKit
-R/W primitive the chain (`probe722`):
+Entry is the WebKit engine reachable through the console's **User's Guide** webview,
+served locally by a fake-DNS + HTTPS host (`manuals.playstation.net` → host). From a
+WebKit R/W primitive the probe (`payload.probe757.js`) walks to a **stale-GPU-PTE**
+kernel read/write, defeats KASLR, patches `ucred` for root, and writes the debug-flag
+page directly via **GPU DMA** (no CPU PTE remap, so the ★Debug Settings menu survives
+closing the Guide). From there it enables **jitshm** RX/RW for unsigned code, runs a
+native ELF loader, and launches the stock **elfldr** (v0.28, 14.00-native) which
+daemonizes a payload server on **TCP 9021** inside `SceRedisServer`. Sending
+`AniketosHEN` over that socket brings up the full **HEN Toolbox**.
 
-1. Leaks the kernel **KASLR slide** and confirms arbitrary kernel read.
-2. Grooms the process **file-descriptor table** onto controlled donor pages, then uses a
-   **stale GPU PTE** (DMA via `/dev/gc`) to read/write kernel memory it shouldn't reach.
-3. Locates the fdtable tail, forges a `file` struct, and swaps a file pointer so a
-   forged fd yields attacker-controlled kernel reads.
-4. Patches `ucred` (`uid = 0`, caps) for **root**, and writes the protected
-   `security_flags` debug page **directly via GPU DMA** through a patched process GPU
-   `vmid` 8 KB leaf — no CPU PTE remap, so it survives leaving the User's Guide.
+Static RE targets `14.22/kernel.elf` (unslid base `0xffffffff80210000`, FreeBSD 11.0
+base); analyses live under `14.22/`.
 
-An earlier approach (`probe714`) reclaimed a parked kernel stack and planted a
-StableEpilogue ROP chain for a clean resume; it remains in the tree as an automatic
-fallback. Static RE targets `14.22/kernel.elf` (unslid base `0xffffffff80210000`,
-FreeBSD 11.0 base); analyses live under `14.22/`.
+---
 
-## Current state
+## What was dumped from the console
 
-- **Achieved on retail 14.00:** WebKit R/W, KASLR defeat, kernel read, **root**
-  (`rootFinal=1`), and a **persistent ★Debug Settings** menu written directly via GPU
-  DMA (`verifyOk=1 gpuDirect=1`) that survives closing the User's Guide (until reboot).
-- **Reliability:** the fdtable-tail reclaim is probabilistic (~per-run groom luck); a
-  cold power-cycle gives the cleanest heap. Alignment-independent hit, slot-flag, and
-  `ROP_TOO_LONG` fixes are in; per-run time is ~2x cut by harness speedups.
-- **Next:** first unsigned code execution via the enabled JIT, toward an ELF loader.
-  Not a reboot-persistent jailbreak or Linux.
+With kernel R/W + root, the FTP payload reads modules through the kernel's own
+self-decryption path, yielding **clean decrypted 14.00 ELFs**:
+
+- **326 decrypted system modules** (`dumps/14.00/`, gitignored) — `libkernel`,
+  `libSceLibcInternal`, the full network/web stack, and more.
+- **The complete WebKit stack** — `libSceNKWebKit.sprx` (60 MB, WebKit 605.1.15),
+  `libSceJsc.sprx` (JavaScriptCore), `NKWebProcess.self` — including the `SceNKBMalloc`
+  / `IsoHeap` / `Gigacage` allocator internals that govern the RCE calibration geometry.
+- Live kernel metadata (slid base, firmware word `0x14000039`).
+
+---
+
+## Payload toolkit
+
+Small freestanding payloads sent to the live `:9021` daemon (all pure-userland, no
+panic risk unless noted):
+
+| payload | purpose |
+|---|---|
+| `ftpsrv-ps5.elf` | root FTP server — pull decrypted modules / configs |
+| `klogtail` | stream `kern.msgbuf` to the PC (kstuff FPKG diagnosis) |
+| `kdump` | panic-safe kernel `.data` dumper (4 KiB chunks) |
+| `dbnuke` | recursive unlink of the WebView localStorage DB |
+| `kstuff_1400*` | `kstuff-ng` FPKG enabler (14.00 build, in progress) |
+
+---
 
 ## Layout
 
 | path | what |
 |---|---|
-| `14.22/` | static RE of the 14.22 kernel (== 14.00 `.text`): findings, the jailbreak plan, epilogue/frame analyses |
+| `14.22/` | static RE of the 14.22 kernel (== 14.00 `.text`): findings, jailbreak/epilogue/frame analyses, the kstuff FPKG swarm |
 | `13.60/` | 13.60 kernel artifacts (earlier reference target) |
-| `galberik-userland/` | submodule: the WebKit probe + on-console harness (`host.py` fake-DNS/HTTPS server, `document/en/ps5/src` probe incl. `payload.probe722.js`, beacon log) |
-| `lua-probes/` | `remote_lua_loader` Lua probes used for loader-based kernel recon on older firmware |
-| `ps5-14.00-kernel-read.md` | writeup of the kernel-read milestone |
-| `ps5wiki/` | teardown/reference mirror (gitignored — large images) |
+| `galberik-userland/` | submodule: the WebKit probe + on-console harness (`host.py` fake-DNS/HTTPS server, `document/en/ps5/src` probe incl. `payload.probe757.js`, beacon log) |
+| `elfldr-bootstrap/` | ELF-loader bringup + the payload toolkit (sources; built `.elf` gitignored) |
+| `kstuff-ng/` | submodule: `kstuff-ng` built for 14.00 (`FPKG_FW_14_PLUS=1`), toward FPKG |
+| `dumps/14.00/` | decrypted module dump (gitignored — copyright + size) |
+| `lua-probes/` | `remote_lua_loader` Lua probes for loader-based recon on older firmware |
+
+---
 
 ## Harness notes
 
 - The console is driven with [`ps5nav`](https://github.com/mja00/ps5nav) over a
   USB-gadget pad; HDMI is captured for screen state.
-- `galberik-userland/host.py` serves the probe (`manuals.playstation.net` → host) and
-  collects `[LOG] beacon …` lines into `logs/host.log`; the on-console run is
-  operator-driven.
+- `galberik-userland/host.py` serves the probe and collects `[LOG] beacon …` lines into
+  `logs/host.log`; the on-console run is operator-driven.
+- Regenerable/oversized artifacts are gitignored: IDA `*.i64` databases, the Ghidra
+  project, full-kernel `*.asm`, raw `*-live.bin` RAM dumps, the `ps5wiki` image mirror,
+  decrypted `dumps/`, built `*.elf` payloads, and transient capture logs.
 
-## Excluded from this mirror
-
-Regenerable or oversized artifacts are gitignored: IDA `*.i64` databases, the Ghidra
-project, full-kernel `*.asm` disassembly, raw `*-live.bin` RAM dumps, the `ps5wiki`
-image mirror, caches/venvs, and separately-tracked upstream clones.
+---
 
 ## Credits
 
 This work stands on a lot of other people's.
 
+- **MotoSquid** ([`MotoSquid/PS5-14.00-Debug-Menu`](https://github.com/MotoSquid/PS5-14.00-Debug-Menu))
+  — the 14.00 stale-GPU-PTE kernel R/W + fdtable-swap debug-menu technique, the
+  `probe714`→`probe757` chain the current kernel-read/root/ELF-loader work is built on,
+  and the published evidence + winning-run logs that were the reference throughout.
+- **ZigZagBoi1** ([`ZigZagBoi1/V14.00-v14.23-Research`](https://github.com/ZigZagBoi1/V14.00-v14.23-Research))
+  — the fat-PS5 / `firstDup` calibration and `fdAlign` reliability work.
+- **Galberik** ([`Andrew-dll/galberik-userland`](https://github.com/Andrew-dll/galberik-userland), @Andriushkajs)
+  — the WebKit userland harness this builds on.
+- **xS3Cx** ([`xS3Cx/AniketosHEN`](https://github.com/xS3Cx/AniketosHEN)) — the HEN
+  toolbox brought up over `:9021`.
+- **EchoStretch** and the **ps5-payload-dev** project
+  ([`kstuff-ng`](https://github.com/EchoStretch/kstuff-ng),
+  [`elfldr`](https://github.com/ps5-payload-dev/elfldr)) — the ELF loader daemon and
+  the FPKG/kernel-patch layer (14.00 FPKG work in progress here).
 - The **PS5 Lua loader** lineage — [`n0llptr/remote_lua_loader`](https://github.com/n0llptr/remote_lua_loader)
-  and everyone it credits in turn: **flatz** (lua primitives + ideas), **specter & chendo**
-  (WebKit implementations referenced throughout), **null_ptr** (umtx work), **gezine**,
-  **al-azif**, **horror**, **ufm42**, and the wider scene that publishes its findings.
-- The original Lua-primitive writeup on [memorycorruption.net](https://memorycorruption.net/posts/rce-lua-factorio/).
-- **Galberik** ([`Andrew-dll/galberik-userland`](https://github.com/Andrew-dll/galberik-userland), @Andriushkajs) — the WebKit userland harness this builds on.
-- **MotoSquid** ([`MotoSquid/PS5-14.00-Debug-Menu`](https://github.com/MotoSquid/PS5-14.00-Debug-Menu)) —
-  the 14.00 stale-GPU-PTE kernel R/W + fdtable-swap + PTE-remap debug-menu technique and the
-  `probe714` chain that the current kernel-read, root, and persistent-menu work is ported from.
-  Their published process, evidence, and winning-run logs were the reference throughout.
-- [`Vicdara/ps5-webkit-1400-findings`](https://github.com/Vicdara/ps5-webkit-1400-findings) — WebKit 14.00 notes referenced here.
-- Tooling: **Ghidra** (NSA), **IDA Pro** (Hex-Rays) for static RE, and
+  and everyone it credits: **flatz**, **specter & chendo**, **null_ptr**, **gezine**,
+  **al-azif**, and the wider scene that publishes its findings. Original Lua-primitive
+  writeup on [memorycorruption.net](https://memorycorruption.net/posts/rce-lua-factorio/).
+- [`Vicdara/ps5-webkit-1400-findings`](https://github.com/Vicdara/ps5-webkit-1400-findings)
+  — WebKit 14.00 notes referenced here.
+- Tooling: **Ghidra** (NSA), **IDA Pro** (Hex-Rays), rizin, and
   [`ps5nav`](https://github.com/mja00/ps5nav) for console control.
 - Everyone else who shared knowledge with the community.
 
