@@ -1,0 +1,1658 @@
+lient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceRnpsAppMgr] BlockAppInstall(): NPXS40048(system_ex,NPXS40048) is blocked by NPXS40087(appId=0x00000007), block_count=1
+[SceShellUI] I/RNPS.ReactAppFactory : Creating app from HERMES TwinTurbo pool. ([HERMES App Pool] available: 0 | capacity: 4 | running: 5)
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/RNPS.ReactAppFactory : App created from HERMES TTPoolInstance [d51f9e34-8be2-4c4d-ba37-f30105c50892]. ([HERMES App Pool] available: 0 | capacity: 4 | running: 6)
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : Render.NPXS40048 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationRenderScene.NPXS40048 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene.NPXS40048 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d51f9e34-8be2-4c4d-ba37-f30105c50892].AppManifest : applicationName : rnps-agent-popupgui
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d51f9e34-8be2-4c4d-ba37-f30105c50892].AppManifest : applicationVersion : 12.0.0+11675
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d51f9e34-8be2-4c4d-ba37-f30105c50892].AppManifest : jsBackend : HERMES
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d51f9e34-8be2-4c4d-ba37-f30105c50892].AppManifest : jscGcHeapMaxSize : 0
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d51f9e34-8be2-4c4d-ba37-f30105c50892].AppManifest : enableHttpCache : 
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d51f9e34-8be2-4c4d-ba37-f30105c50892].AppManifest : titleId : NPXS40048
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d51f9e34-8be2-4c4d-ba37-f30105c50892].AppManifest : enableAccessibility : [textToSpeech,fontEmboldening,fontScaling]
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d51f9e34-8be2-4c4d-ba37-f30105c50892].AppManifest : jsdebugger : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d51f9e34-8be2-4c4d-ba37-f30105c50892].AppManifest : stopOnMain : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d51f9e34-8be2-4c4d-ba37-f30105c50892].AppManifest : reactNativePlaystationVersion : 0.70.6-6.5
+[SceShellUI] I/RNPS.rnps-agent-popupgui.NPXS40048 : instance promoted from HERMES TTPoolInstance [d51f9e34-8be2-4c4d-ba37-f30105c50892]
+[RNPS]: Hermes runtime description: HermesRuntime[rnps-agent-popupgui (NPXS40048) [d51f9e34-8be2-4c4d-ba37-f30105c50892]]
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : CaptureMenuScreen : ReactScene
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] I/RNPS.rnps-agent-popupgui.NPXS40048 : MountApp runApplication
+[SceShellUI] W/RNPS.universal-checkout.NPXS40062 : JS thread was busy for 186.588595286375 milliseconds
+MSG AsyncStorageInternal(_getItem, 1275): key(@@.rnps-home-ui:query-cache:cached:experiences:322357703:38851) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(@@.rnps-home-ui:query-cache:cached:experiences:322357703:38851) is not found.
+[SceShellUI] I/RNPS.universal-checkout.NPXS40062 : MountApp runApplication
+[IsIduMode] ERROR: Get SCE_REGMGR_ENT_KEY_SYSTEM_SPECIFIC_idu_mode : ret=0xffffffff(-1)
+[IsIduMode] ERROR: Get SCE_REGMGR_ENT_KEY_SYSTEM_SPECIFIC_idu_mode : ret=0xffffffff(-1)
+[VnaUI I] Enabled agent language was updated. 9
+[VnaUI I]   kJapanese
+[VnaUI I]   kEnglish_US
+[VnaUI I]   kFrench
+[VnaUI I]   kSpanish
+[VnaUI I]   kGerman
+[VnaUI I]   kItalian
+[VnaUI I]   kEnglish_GB
+[VnaUI I]   kSpanish_LA
+[VnaUI I]   kFrench_CA
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : MainFlow : ReactScene
+[VnaNM I] from:   to:
+[SceShellUI] I/RNPS : StringResourceModule::registerStringResource: rnpsAppInstance=universal-checkout
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS.ReactAppFactory : Populating HERMES TwinTurbo pool. ([HERMES App Pool] available: 1 | capacity: 4 | running: 6)
+[SceShellUI] I/RNPS : PreInit HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04]
+[SceShellUI] I/RNPS.ReactAppFactory : Populating HERMES TwinTurbo pool. ([HERMES App Pool] available: 2 | capacity: 4 | running: 6)
+[SceShellUI] I/RNPS : PreInit HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9]
+[SceShellUI] I/RNPS.ReactAppFactory : Populating HERMES TwinTurbo pool. ([HERMES App Pool] available: 3 | capacity: 4 | running: 6)
+[SceShellUI] I/RNPS.ReactAppFactory : Populating HERMES TwinTurbo pool. ([HERMES App Pool] available: 4 | capacity: 4 | running: 6)
+[SceShellUI] I/RNPS : PreInit HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72]
+[SceShellUI] I/RNPS : PreInit HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616]
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9] : LifecycleStopwatch should already be running, but it is not. Starting now.
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04] : LifecycleStopwatch should already be running, but it is not. Starting now.
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72] : LifecycleStopwatch should already be running, but it is not. Starting now.
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616] : LifecycleStopwatch should already be running, but it is not. Starting now.
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9] : created SceRnJs-HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9] thread, count = 7
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72] : created SceRnJs-HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72] thread, count = 9
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616] : created SceRnJs-HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616] thread, count = 8
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04] : created SceRnJs-HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04] thread, count = 10
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9] : created SceRnNm-HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9] thread, count = 7
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04] : created SceRnNm-HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04] thread, count = 8
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616] : created SceRnNm-HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616] thread, count = 9
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72] : created SceRnNm-HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72] thread, count = 10
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Render.NPXS40009 : AppScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationRenderScene.NPXS40009 : RenderScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationScene.NPXS40009 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: LoginMgrRnps : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: MatScene : Scene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Processing : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Processing : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Processing : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Processing : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Processing : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Processing : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Processing : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Processing : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Processing : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Processing : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Processing : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Processing : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: PfLogin.UserSelectionScreen : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Processing : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Root : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[9.73msec] : Render.NPXS40009 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Processing : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Processing : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Processing : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Processing : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Processing : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Processing : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Processing : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Processing : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Processing : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Processing : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Processing : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Processing : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : PfLogin.UserSelectionScreen : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Processing : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Root : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Render.NPXS40009 : AppScene
+[SceShellUI] I/RNPS.millennium-falcon.NPXS40009.PUIReactApp : Terminate() start 21252.171463125
+[SceShellUI] I/RNPS.millennium-falcon.NPXS40009.OnTerminate : ReactContexts to be finalized. (1)
+[SceShellUI] I/RNPS.ReactAppFactory : App terminated. ([HERMES App Pool] available: 4 | capacity: 4 | running: 5)
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/RNPS.millennium-falcon.NPXS40009.PUIReactApp : Terminate() end 21252.8093631089 (duration 0.637899983885291 ms)
+[SceShellUI] I/RNPS.millennium-falcon.NPXS40009 : JSGlobalContextDispose
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS.millennium-falcon.NPXS40009 : terminated SceRnJs-HERMES TTPoolInstance [c6f7191b-ce07-46df-82e2-b51a4bf9bbbb] thread, count = 9
+MSG AutoMounterWrapper(int32_t sce::AutoMounterWrapper::unblockExternalHddMount(int32_t) 336):
+	Unblocks external hdd mounting by (blockId=0x3).
+[SceShellUI] I/RNPS.millennium-falcon.NPXS40009 : terminated SceRnNm-HERMES TTPoolInstance [c6f7191b-ce07-46df-82e2-b51a4bf9bbbb] thread, count = 9
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.01msec] : ReactApplicationRenderScene.NPXS40009 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ReactApplicationScene.NPXS40009 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.03msec] : LoginMgrRnps : ReactApplicationStackScene
+[SceRnpsAppMgr] UnblockAppInstall(): NPXS40009(system_ex,NPXS40009) is unblocked by NPXS40087(appId=0x00000007)
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.21msec] : MatScene : Scene
+[CloudMessaging] ERROR SendRequestAsync(146) : SceCloudMessaging::IpcClientStub::SendRequestAsync : 0x811aa010(addr=9)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 223.790194346584 milliseconds
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 49.3501987533091 milliseconds
+MSG AsyncStorageInternal(_getItem, 1275): key(@@.rnps-home-ui:query-cache:cached:experiences:322357703:38851) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(@@.rnps-home-ui:query-cache:cached:experiences:322357703:38851) is not found.
+[RNPS]: Hermes Options:
+EnableEval: false
+InitialSize: 8388608
+SoftLimit: 104857600
+MaxLimit: 134217728
+EnableDebugger: false
+[RNPS]: Hermes runtime description: HermesRuntime[HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616]]
+[RNPS]: Hermes Options:
+EnableEval: false
+InitialSize: 8388608
+SoftLimit: 104857600
+MaxLimit: 134217728
+EnableDebugger: false
+[RNPS]: Hermes runtime description: HermesRuntime[HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9]]
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo" already exists. This command will be overwritten.
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo_HERMES" already exists. This command will be overwritten.
+[RNPS]: Hermes Options:
+EnableEval: false
+InitialSize: 8388608
+SoftLimit: 104857600
+MaxLimit: 134217728
+EnableDebugger: false
+[RNPS]: Hermes runtime description: HermesRuntime[HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72]]
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo" already exists. This command will be overwritten.
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo_HERMES" already exists. This command will be overwritten.
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Hermes Options:
+EnableEval: false
+InitialSize: 8388608
+SoftLimit: 104857600
+MaxLimit: 134217728
+EnableDebugger: false
+[RNPS]: Hermes runtime description: HermesRuntime[HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04]]
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo" already exists. This command will be overwritten.
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo_HERMES" already exists. This command will be overwritten.
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] I/PSM.UI : [StyleManagerModule] activated
+[SceShellUI] I/PSM.UI : [StyleManagerModule] activated
+[SceShellUI] I/PSM.UI : [StyleManagerModule] activated
+[SceShellUI] I/PSM.UI : [StyleManagerModule] activated
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 194.848295077718 milliseconds
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceRnpsAppMgr] BlockAppInstall(): NPXS40063(system_ex,NPXS40063) is blocked by NPXS40087(appId=0x00000007), block_count=1
+[SceShellUI] I/RNPS.ReactAppFactory : Creating app from HERMES TwinTurbo pool. ([HERMES App Pool] available: 3 | capacity: 4 | running: 5)
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/RNPS.ReactAppFactory : App created from HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04]. ([HERMES App Pool] available: 3 | capacity: 4 | running: 6)
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : Render.NPXS40063 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.01msec] : ReactApplicationRenderScene.NPXS40063 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene.NPXS40063 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactAppModuleScene : AppModuleScene
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04].AppManifest : applicationName : rnps-explore-hub
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04].AppManifest : applicationVersion : 14.0.0+14894
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04].AppManifest : jsBackend : HERMES
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04].AppManifest : jscGcHeapMaxSize : 0
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04].AppManifest : enableHttpCache : 
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04].AppManifest : titleId : NPXS40063
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04].AppManifest : enableAccessibility : [textToSpeech,fontEmboldening,fontScaling]
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04].AppManifest : jsdebugger : True
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04].AppManifest : stopOnMain : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04].AppManifest : reactNativePlaystationVersion : 0.70.6-6.68
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : instance promoted from HERMES TTPoolInstance [c2d8c48a-2689-4f56-9863-c9caa15a0e04]
+[RNPS]: Hermes runtime description: HermesRuntime[rnps-explore-hub (NPXS40063) [c2d8c48a-2689-4f56-9863-c9caa15a0e04]]
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : MountApp runApplication
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/ControlCenter : LoadDelay End 1 sec
+[SceRnpsAppMgr] BlockAppInstall(): NPXS40003(system_ex,NPXS40003) is blocked by NPXS40087(appId=0x00000007), block_count=1
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : Render.NPXS40003 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationRenderScene.NPXS40003 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene.NPXS40003 : ReactApplicationScene
+[SceShellUI] I/RNPS.ReactAppFactory : Creating app from HERMES TwinTurbo pool. ([HERMES App Pool] available: 2 | capacity: 4 | running: 6)
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/RNPS.ReactAppFactory : App created from HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9]. ([HERMES App Pool] available: 2 | capacity: 4 | running: 7)
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9].AppManifest : applicationName : rnps-control-center
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9].AppManifest : applicationVersion : 14.0.0+97166
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9].AppManifest : jsBackend : HERMES
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9].AppManifest : jscGcHeapMaxSize : 0
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9].AppManifest : enableHttpCache : 
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9].AppManifest : titleId : NPXS40003
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9].AppManifest : enableAccessibility : [textToSpeech,fontEmboldening,fontScaling]
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9].AppManifest : jsdebugger : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9].AppManifest : stopOnMain : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9].AppManifest : reactNativePlaystationVersion : 0.70.6-6.121
+[SceShellUI] I/RNPS.rnps-control-center.NPXS40003 : instance promoted from HERMES TTPoolInstance [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9]
+[RNPS]: Hermes runtime description: HermesRuntime[rnps-control-center (NPXS40003) [b6b4b36a-0ab4-4c5f-bc41-a14a85954ff9]]
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 61.4643984472787 milliseconds
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS.ReactAppFactory : Populating HERMES TwinTurbo pool. ([HERMES App Pool] available: 3 | capacity: 4 | running: 7)
+[SceShellUI] I/RNPS : PreInit HERMES TTPoolInstance [1ba16bd2-baa3-4d7e-aeb3-bcc46773da18]
+[SceShellUI] I/RNPS : PreInit HERMES TTPoolInstance [431807f5-cff8-4bd1-9f8d-b45fc2344a6e]
+[SceShellUI] I/RNPS.ReactAppFactory : Populating HERMES TwinTurbo pool. ([HERMES App Pool] available: 4 | capacity: 4 | running: 7)
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [1ba16bd2-baa3-4d7e-aeb3-bcc46773da18] : LifecycleStopwatch should already be running, but it is not. Starting now.
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [431807f5-cff8-4bd1-9f8d-b45fc2344a6e] : LifecycleStopwatch should already be running, but it is not. Starting now.
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [1ba16bd2-baa3-4d7e-aeb3-bcc46773da18] : created SceRnJs-HERMES TTPoolInstance [1ba16bd2-baa3-4d7e-aeb3-bcc46773da18] thread, count = 10
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [431807f5-cff8-4bd1-9f8d-b45fc2344a6e] : created SceRnJs-HERMES TTPoolInstance [431807f5-cff8-4bd1-9f8d-b45fc2344a6e] thread, count = 11
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [1ba16bd2-baa3-4d7e-aeb3-bcc46773da18] : created SceRnNm-HERMES TTPoolInstance [1ba16bd2-baa3-4d7e-aeb3-bcc46773da18] thread, count = 10
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [431807f5-cff8-4bd1-9f8d-b45fc2344a6e] : created SceRnNm-HERMES TTPoolInstance [431807f5-cff8-4bd1-9f8d-b45fc2344a6e] thread, count = 11
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] W/RNPS.rnps-control-center.NPXS40003 : JS thread was busy for 63.2472984022388 milliseconds
+MSG AsyncStorageInternal(_getItem, 1275): key(theme:matchSystem) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(theme:matchSystem) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(personalize:screensaver:settings) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(personalize:screensaver:settings) is not found.
+[SceShellUI] I/RNPS.rnps-control-center.NPXS40003 : MountApp runApplication
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : Root : ReactScene
+PRINT_TIME_TICK#: 29287 msec -- [Performance Warning] framedrop count : 1
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:template) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:template) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:customTemplates) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:customTemplates) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:editTutorial) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:editTutorial) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:overviewTutorial) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:overviewTutorial) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:layoutMode) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:layoutMode) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:onboardingImpressions) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:onboardingImpressions) is not found.
+[RNPS]: Hermes Options:
+EnableEval: false
+InitialSize: 8388608
+SoftLimit: 104857600
+MaxLimit: 134217728
+EnableDebugger: false
+[RNPS]: Hermes runtime description: HermesRuntime[HERMES TTPoolInstance [431807f5-cff8-4bd1-9f8d-b45fc2344a6e]]
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo" already exists. This command will be overwritten.
+[RNPS]: Hermes Options:
+EnableEval: false
+InitialSize: 8388608
+SoftLimit: 104857600
+MaxLimit: 134217728
+EnableDebugger: false
+[RNPS]: Hermes runtime description: HermesRuntime[HERMES TTPoolInstance [1ba16bd2-baa3-4d7e-aeb3-bcc46773da18]]
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo" already exists. This command will be overwritten.
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo_HERMES" already exists. This command will be overwritten.
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] I/PSM.UI : [StyleManagerModule] activated
+[SceShellUI] I/PSM.UI : [StyleManagerModule] activated
+ERROR AsyncStorageInternal(_removeItem, 1442): key(widget:layoutMode) has 0 record.
+[SceShellUI] W/RNPS.rnps-control-center.NPXS40003 : JS thread was busy for 132.978396640683 milliseconds
+MSG AsyncStorageInternal(_getItem, 1275): key(CC_AC_PERSISTED_REMOVED_CARDS) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(CC_AC_PERSISTED_REMOVED_CARDS) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(CC_AC_CARD_FRESHNESS) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(CC_AC_CARD_FRESHNESS) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(CC_LAST_USED_PINP_POS_MODE) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(CC_LAST_USED_PINP_POS_MODE) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(CC_LAST_USED_SPLIT_SCREEN_POS_MODE) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(CC_LAST_USED_SPLIT_SCREEN_POS_MODE) is not found.
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 90.6943977088667 milliseconds
+PRINT_TIME_TICK#: 29420 msec -- [Performance Warning] framedrop count : 1
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+PRINT_TIME_TICK#: 29458 msec -- [Performance Warning] framedrop count : 1
+ShellCoreUtil: stat: 0x80020002
+[SceShellUI] W/RNPS.rnps-explore-hub.NPXS40063 : JS thread was busy for 191.004095174831 milliseconds
+[SceShellUI] W/RNPS.rnps-control-center.NPXS40003 : JS thread was busy for 177.061195527058 milliseconds
+MSG AsyncStorageInternal(_getItem, 1275): key(RTC_LAST_JOINABLE_PARTIES) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(RTC_LAST_JOINABLE_PARTIES) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(RTC_ACTIVE_SPEAKER_INDICATOR_SETTINGS) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(RTC_ACTIVE_SPEAKER_INDICATOR_SETTINGS) is not found.
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS : createFromParts 87d20eaa-9726-49aa-b8ae-e45c93a97d2c
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : Noname : ReactModalScene
+ThemeOverrideType: InheritProperties from supposedParent(Type:ReactNative.Vsh.Common.AppScene, Name:Render.NPXS40003) to (Type:ReactNative.Views.UI3.View.ReactModalScene, Name:FocusCapture)
+PRINT_TIME_TICK#: 29611 msec -- [Performance Warning] framedrop count : 5
+[SceShellCore] VM Stats: RSS 896.3 0.0, kernel 304.0 0.0, wire count 381.6 0.0, swap out 0.0, page table CPU 4498/8192 GPU 121/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.0/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  79.9/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 544.2/3494.7   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.5/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  38.9/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.6/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  44.4/ 762.4   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  10.9/  46.7   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.2/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request c00000001 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/categories/9d0e6baa-b5ab-496b-ac8d-44de0f631dff?age=36&country=us&language=en&limit=10&offset=0
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+MSG AutoMounter(C#) AutoMounterEventModule::Register(): eventName=OnUsbStorageFatUnmounted
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request c00000002 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/categories/24fc4364-e5bd-43be-943a-714afcc3a5c0?age=36&country=us&language=en&limit=10&offset=0
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+PRINT_TIME_TICK#: 29811 msec -- [Performance Warning] framedrop count : 11
+MSG AutoMounter(C#) AutoMounterEventModule::Register(): OnUsbStorageFatUnmounted will be registered
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 16516msec since last call) ID=1 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/system_ex/vsh_asset/bg_NPXS40063.dds.zst NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/AppSystem : SCE_BOOT_STAT_BIGAPP_LAUNCH_READY
+SERIAL_PRINT_TIME_TICK : 7290 msec -- ShellCore : start
+SERIAL_PRINT_TIME_TICK : 7840 msec -- ShellCore spawn shellui: start
+SERIAL_PRINT_TIME_TICK : 8191 msec -- ShellCore : end
+SERIAL_PRINT_TIME_TICK : 8070 msec -- ShellUI : start
+SERIAL_PRINT_TIME_TICK : 8504 msec -- ShellUI PSMFW : start
+SERIAL_PRINT_TIME_TICK : 8530 msec -- ShellUI CSHARP MAIN : start
+SERIAL_PRINT_TIME_TICK : 20015 msec -- ShellUI BGLAYER BOOT ANIMATION : start
+SERIAL_PRINT_TIME_TICK : 26020 msec -- ShellUI BGLAYER BOOT ANIMATION : end
+SERIAL_PRINT_TIME_TICK : 31037 msec -- ShellUI : end
+
+[BVT] Cold boot time : 31037 msec
+[BVT] frame drop : 26
+[notification] Post7 isCronos= 0 logged= 0 useCaseId= SUPPRESS_OFF buflen= 39 
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 62.3421984251036 milliseconds
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 40.3088989817115 milliseconds
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellCore] VM Stats: RSS 918.6 0.0, kernel 342.9 0.0, wire count 399.7 0.0, swap out 0.0, page table CPU 4522/8192 GPU 126/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.0/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.2/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 565.8/3521.2   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.5/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.0/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  44.7/ 762.4   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  10.9/  46.7   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.2/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceRnpsAppMgr] BlockAppInstall(): NPXS40008(system_ex,NPXS40008) is blocked by NPXS40087(appId=0x00000007), block_count=1
+[CloudMessaging] ERROR SendRequestAsync(146) : SceCloudMessaging::IpcClientStub::SendRequestAsync : 0x811aa010(addr=9)
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [Render.NPXS40002 : AppScene] -> []
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : Render.NPXS40008 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationRenderScene.NPXS40008 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene.NPXS40008 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/RNPS.ReactAppFactory : Creating app from HERMES TwinTurbo pool. ([HERMES App Pool] available: 3 | capacity: 4 | running: 7)
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/RNPS.ReactAppFactory : App created from HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72]. ([HERMES App Pool] available: 3 | capacity: 4 | running: 8)
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : Noname : ReactNativePlugin
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [] -> [Render.NPXS40008 : AppScene]
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72].AppManifest : applicationName : rnps-settings
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72].AppManifest : applicationVersion : 14.0.0+58556
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72].AppManifest : jsBackend : HERMES
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72].AppManifest : jscGcHeapMaxSize : 0
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72].AppManifest : enableHttpCache : 
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72].AppManifest : titleId : NPXS40008
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72].AppManifest : enableAccessibility : [textToSpeech,fontEmboldening,fontScaling]
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72].AppManifest : jsdebugger : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72].AppManifest : stopOnMain : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72].AppManifest : reactNativePlaystationVersion : 0.70.6-6.94
+[SceShellUI] I/RNPS.rnps-settings.NPXS40008 : instance promoted from HERMES TTPoolInstance [d430c736-8bfe-4f7c-a7d1-051380e14a72]
+[RNPS]: Hermes runtime description: HermesRuntime[rnps-settings (NPXS40008) [d430c736-8bfe-4f7c-a7d1-051380e14a72]]
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] W/RNPS.rnps-settings.NPXS40008 : JS thread was busy for 169.022395730135 milliseconds
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS.rnps-settings.NPXS40008 : MountApp runApplication
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : ps5:settings:main : ReactScene
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 4565msec since last call) ID=2 TransitionType=CustomImageFade Degree=CrossFade NextImageUri= NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : Fallback Transition ID=2
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [Render.NPXS40008 : AppScene] -> [ps5:settings:main : ReactScene]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[SceShellUI] I/RNPS.ReactAppFactory : Populating HERMES TwinTurbo pool. ([HERMES App Pool] available: 4 | capacity: 4 | running: 8)
+[SceShellUI] I/RNPS : PreInit HERMES TTPoolInstance [2ab2d852-8001-4435-a264-c8bb5de9a227]
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [2ab2d852-8001-4435-a264-c8bb5de9a227] : LifecycleStopwatch should already be running, but it is not. Starting now.
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2ab2d852-8001-4435-a264-c8bb5de9a227] : created SceRnJs-HERMES TTPoolInstance [2ab2d852-8001-4435-a264-c8bb5de9a227] thread, count = 12
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2ab2d852-8001-4435-a264-c8bb5de9a227] : created SceRnNm-HERMES TTPoolInstance [2ab2d852-8001-4435-a264-c8bb5de9a227] thread, count = 12
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Retry SetBackgroundTransition ID=3 TransitionType=CustomImageFade Degree=CrossFade NextImageUri= NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=True UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : cancelBackgroundTransition ID=2
+[RNPS]: Hermes Options:
+EnableEval: false
+InitialSize: 8388608
+SoftLimit: 104857600
+MaxLimit: 134217728
+EnableDebugger: false
+[RNPS]: Hermes runtime description: HermesRuntime[HERMES TTPoolInstance [2ab2d852-8001-4435-a264-c8bb5de9a227]]
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo" already exists. This command will be overwritten.
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] I/PSM.UI : [StyleManagerModule] activated
+[SceShellUI] I/BGLayer : Fallback Transition ID=3
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellCore] VM Stats: RSS 943.2 0.0, kernel 375.5 0.0, wire count 431.8 0.0, swap out 0.0, page table CPU 4592/8192 GPU 123/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.0/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.2/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 588.8/3670.3   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.5/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.0/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  46.3/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  10.9/  46.7   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.2/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] Libc Heap Status: free 38%, in-use 4527.8 KB, trend +8763.6 KB/min, peak 6863.6 KB, when 31 [sec]
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : ps5:settings:about : ReactScene
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [ps5:settings:main : ReactScene] -> [ps5:settings:about : ReactScene]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 59.6291984936397 milliseconds
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 43.2338989078198 milliseconds
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 58.5940985197885 milliseconds
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 45.755098844129 milliseconds
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[CloudMessaging] ERROR SendRequestAsync(146) : SceCloudMessaging::IpcClientStub::SendRequestAsync : 0x811aa010(addr=9)
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [ps5:settings:about : ReactScene] -> [FocusCapture : ReactModalScene]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[SceRnpsAppMgr] BlockAppInstall(): NPXS40036(system_ex,NPXS40036) is blocked by NPXS40087(appId=0x00000007), block_count=1
+MSG AsyncStorageInternal(_getItem, 1275): key(CC_FD_HAS_COMPLETED) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(CC_FD_HAS_COMPLETED) is not found.
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : Render.NPXS40036 : AppScene
+[SceShellUI] I/RNPS.ReactAppFactory : Creating app from HERMES TwinTurbo pool. ([HERMES App Pool] available: 3 | capacity: 4 | running: 8)
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationRenderScene.NPXS40036 : RenderScene
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene.NPXS40036 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactAppModuleScene : AppModuleScene
+[SceShellUI] I/RNPS.ReactAppFactory : App created from HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616]. ([HERMES App Pool] available: 3 | capacity: 4 | running: 9)
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616].AppManifest : applicationName : rnps-action-cards
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616].AppManifest : applicationVersion : 14.0.0+97166
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616].AppManifest : jsBackend : HERMES
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616].AppManifest : jscGcHeapMaxSize : 0
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616].AppManifest : enableHttpCache : 
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616].AppManifest : titleId : NPXS40036
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616].AppManifest : enableAccessibility : [textToSpeech,fontEmboldening,fontScaling]
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616].AppManifest : jsdebugger : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616].AppManifest : stopOnMain : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616].AppManifest : reactNativePlaystationVersion : 0.70.6-6.121
+[SceShellUI] I/RNPS.rnps-action-cards.NPXS40036 : instance promoted from HERMES TTPoolInstance [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616]
+[RNPS]: Hermes runtime description: HermesRuntime[rnps-action-cards (NPXS40036) [2b8ec0c4-9ad9-4eee-8ec4-7198077ea616]]
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : Noname : ReactModalScene
+ThemeOverrideType: InheritProperties from supposedParent(Type:ReactNative.Vsh.Common.AppScene, Name:Render.NPXS40003) to (Type:ReactNative.Views.UI3.View.ReactModalScene, Name:Noname)
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [FocusCapture : ReactModalScene] -> [Noname : ReactModalScene]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] W/RNPS.rnps-action-cards.NPXS40036 : JS thread was busy for 51.9604986873674 milliseconds
+[SceShellUI] I/RNPS.rnps-action-cards.NPXS40036 : MountApp runApplication
+[SceShellUI] I/PSM.UI : [WebRunLoop] Initialize
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40036 : speakSceneChangeText tag:95 scene:Render.NPXS40036 : AppScene
+[SceShellUI] W/RNPS.AccessibilityInfoModule.NPXS40036 : speakSceneChangeText: no valid target.
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : Noname : Scene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : Noname : Scene
+[SceLncService] sandboxType={0x00000001}
+[Syscore App] Start sceApplicationAddProcess /KTgjqN1VCi/common_ex/lib/NKUIProcess.self
+[Syscore App] calling add process
+[Syscore App] processSpawn(pid, 0x7, 0x10007141, appParam, processParam, 0, 0, 0, param, debug, 0)
+[Syscore App] appParam: appType = 0x5, titleId = NPXS40087
+[Syscore App] new pid=0x4f[Syscore App] attributeExe= 0
+[Syscore App] Ready to exec
+[Syscore App] wait for NOTE_EXIT|NOTE_EXEC
+dipsw(161) == 0 NPTXO Path Enabled
+[NPTXO] ==== stats /KTgjqN1VCi/common_ex/lib/NKUIProcess.self ====
+[NPTXO] ==================================
+[Syscore App] Add event : pid=0x4f
+[AppMgr Trace]: New Process, pid=0x4f, created.
+[NPTXO] proc_name: NKUIProcess.self(79), exec_time: 12849 usec (category=shell_ui)
+[NPTXO] sys_execve(NPXS40087, appid=7) end: 39993110 usec
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [Noname : ReactModalScene] -> [Render.NPXS40036 : AppScene]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[SceShellCore] VM Stats: RSS 978.4 0.0, kernel 375.7 0.0, wire count 432.8 0.0, swap out 0.0, page table CPU 4649/8192 GPU 123/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.0/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.2/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.2/3680.8   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.5/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.0/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  46.3/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  10.9/  46.7   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.2/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM   9.7/  58.4   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellUI] I/RNPS.ReactAppFactory : Populating HERMES TwinTurbo pool. ([HERMES App Pool] available: 4 | capacity: 4 | running: 9)
+[SceShellUI] I/RNPS : PreInit HERMES TTPoolInstance [57dfdfd6-3212-4b9f-938c-b9f3a581acdf]
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [57dfdfd6-3212-4b9f-938c-b9f3a581acdf] : LifecycleStopwatch should already be running, but it is not. Starting now.
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [57dfdfd6-3212-4b9f-938c-b9f3a581acdf] : created SceRnJs-HERMES TTPoolInstance [57dfdfd6-3212-4b9f-938c-b9f3a581acdf] thread, count = 13
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [57dfdfd6-3212-4b9f-938c-b9f3a581acdf] : created SceRnNm-HERMES TTPoolInstance [57dfdfd6-3212-4b9f-938c-b9f3a581acdf] thread, count = 13
+[RNPS]: Hermes Options:
+EnableEval: false
+InitialSize: 8388608
+SoftLimit: 104857600
+MaxLimit: 134217728
+EnableDebugger: false
+[RNPS]: Hermes runtime description: HermesRuntime[HERMES TTPoolInstance [57dfdfd6-3212-4b9f-938c-b9f3a581acdf]]
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo" already exists. This command will be overwritten.
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] I/PSM.UI : [StyleManagerModule] activated
+[SceSysCore] System CPU cores: ea00
+[SceSysCore] spk: failed to open data file, errno 2
+[SceSysCore] spk: failed to open device, errno 2
+[SceLncService] sandboxType={0x00000005}
+[Syscore App] Start sceApplicationAddProcess /KTgjqN1VCi/common_ex/lib/NKNetworkProcess.self
+[Syscore App] calling add process
+[Syscore App] processSpawn(pid, 0x7, 0x10007152, appParam, processParam, 0, 0, 0, param, debug, 0)
+[Syscore App] appParam: appType = 0x5, titleId = NPXS40087
+[SceSystemStateMgr] Power Mode Change: NAVIGATION_ACTIVE_0
+[Syscore App] new pid=0x50[Syscore App] attributeExe= 0
+[Syscore App] Ready to exec
+[Syscore App] wait for NOTE_EXIT|NOTE_EXEC
+dipsw(161) == 0 NPTXO Path Enabled
+[SceSystemStateMgr] CPU                                     HLT GC     GFX  F    U   ID       FAN BAPM
+[SceSystemStateMgr]  800  800  800  800 3200 3200 3200 3200   1   gen2  900 1200 875 00840f80   0 off
+[NPTXO] ==== stats /KTgjqN1VCi/common_ex/lib/NKNetworkProcess.self ====
+[NPTXO] ==================================
+[Syscore App] Add event : pid=0x50
+[AppMgr Trace]: New Process, pid=0x50, created.
+[NPTXO] proc_name: NKNetworkProcess.self(80), exec_time: 13960 usec (category=shell_ui)
+[NPTXO] sys_execve(NPXS40087, appid=7) end: 40604324 usec
+[SceLncService] sandboxType={0x00000005}
+[Syscore App] Start sceApplicationAddProcess /KTgjqN1VCi/common_ex/lib/NKWebProcess.self
+[Syscore App] calling add process
+[Syscore App] processSpawn(pid, 0x7, 0x10007163, appParam, processParam, 0, 0, 0, param, debug, 0)
+[Syscore App] appParam: appType = 0x5, titleId = NPXS40087
+[Syscore App] new pid=0x51[Syscore App] attributeExe= 0
+[Syscore App] Ready to exec
+[Syscore App] wait for NOTE_EXIT|NOTE_EXEC
+dipsw(161) == 0 NPTXO Path Enabled
+[NPTXO] ==== stats /KTgjqN1VCi/common_ex/lib/NKWebProcess.self ====
+[NPTXO] ==================================
+[Syscore App] Add event : pid=0x51
+[AppMgr Trace]: New Process, pid=0x51, created.
+[NPTXO] proc_name: NKWebProcess.self(81), exec_time: 8638 usec (category=shell_ui)
+[NPTXO] sys_execve(NPXS40087, appid=7) end: 40809876 usec
+SUPER-4221: pid=81 proc=SceNKWebProcess: DENIED to load libfontconfig.sprx
+SUPER-4221: pid=81 proc=SceNKWebProcess: DENIED to load libcairo.sprx
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : Noname : CertificationVerificationDialog
+ThemeOverrideType: InheritProperties from supposedParent(Type:ReactNative.Vsh.Common.AppScene, Name:Render.NPXS40036) to (Type:Sce.PlayStation.PUI.UI3.CertificationVerificationDialog, Name:Noname)
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [Render.NPXS40036 : AppScene] -> [Noname : CertificationVerificationDialog]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [Noname : CertificationVerificationDialog] -> [Render.NPXS40036 : AppScene]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[SceShellCore] VM Stats: RSS 1114.7 0.0, kernel 384.1 0.0, wire count 440.9 0.0, swap out 0.0, page table CPU 4932/8192 GPU 121/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.2/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 613.6/3820.3   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  47.8/ 762.6   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  10.9/  46.7   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  51.5/ 128.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  45.0/ 127.7   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM  47.8/ 252.3   0.0/   0.0 NPXS40087 SceNKWebProcess
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Noname : CertificationVerificationDialog
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.02msec] : Noname : CertificationVerificationDialog
+[RNPS Curl] request b00000001 failed: SSL peer certificate or SSH remote key was not OK
+  url: https://manuals.playstation.net/document/en/ps5/
+[RNPS Curl] SSL certificate problem: self signed certificate
+[SceShellUI] I/RNPS : createFromParts 4b911bf8-e4b1-443d-96af-a61709390a04
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellCore] VM Stats: RSS 1145.4 0.0, kernel 385.6 0.0, wire count 443.0 0.0, swap out 0.0, page table CPU 4948/8192 GPU 123/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.2/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.5/3822.3   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  47.9/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.0/  46.7   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  54.2/ 128.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  48.3/ 129.1   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM  71.3/ 272.7   0.0/   0.0 NPXS40087 SceNKWebProcess
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+DBG AutoMounter(_getEventDetail 562):
+	NoChg.
+[ResArbitrator][UPDATE   ]UpdateCheck             [18958](190)  : lastModified[Thu, 27 Aug 2020 07:50:26 GMT
+Server: AkamaiNetStorage
+Conten]
+[ResArbitrator][UPDATE   ]UpdateCheck             [18958](204)*E: sceHttpSendRequest() 0x804101e6
+[ResArbitrator][RA_main  ]UpdateCheckDone         [18958](214)  : Updated[false]
+[SceWorkaroundCtl] PERIODIC_DOWNLOAD_INTERVAL_SEC={86400} elapsed={46} isFirstTime={1}
+[SceWorkaroundCtl] start DownloadFile
+[SceWorkaroundCtl] ifModifiedSince={Tue, 06 Oct 2026 08:59:44 +0000}
+[SceWorkaroundCtl] W:\Build\J03984647\vsh\shell\shell_core\workaround_ctl\http_client.cpp(141) Get: WC_ISOK::0x804101e6
+[SceWorkaroundCtl] W:\Build\J03984647\vsh\shell\shell_core\workaround_ctl\log_util.cpp(71) rtcReformatRFC2822toRFC3339: WC_ISOK::0x80b50007
+[SceWorkaroundCtl] W:\Build\J03984647\vsh\shell\shell_core\workaround_ctl\log_util.cpp(99) SetLastModifiedDate: WC_ISOK::0x80b50007
+[SceWorkaroundCtl] W:\Build\J03984647\vsh\shell\shell_core\workaround_ctl\workaround_ctl_manager.cpp(343) DownloadFile: WC_ISOK::0x804101e6
+[SceWorkaroundCtl] W:\Build\J03984647\vsh\shell\shell_core\workaround_ctl\workaround_ctl_manager.cpp(515) Run: WC_CONTINUE::0x804101e6
+[SceWorkaroundCtl] PERIODIC_CHECK_INTERVAL_SEC={420}
+### GFX(pipe0) Game. proc gen:2 gpu gen:2 ub:0 vmid:6 pid:81
+ +++ num clients 2
+[SceShellCore] VM Stats: RSS 1166.2 0.0, kernel 385.9 0.0, wire count 459.0 0.0, swap out 0.0, page table CPU 4961/8192 GPU 137/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.2/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.5/3822.4   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  48.0/ 762.6   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.0/  46.7   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  54.5/ 128.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.3/ 130.4   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM  90.6/ 291.2   0.0/   0.0 NPXS40087 SceNKWebProcess
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellCore] VM Stats: RSS 1187.9 0.0, kernel 386.0 0.0, wire count 458.9 0.0, swap out 0.0, page table CPU 4971/8192 GPU 137/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.2/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.5/3822.4   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  48.0/ 762.6   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.0/  46.7   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  54.6/ 128.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.3/ 130.1   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM 112.3/ 312.2   0.0/   0.0 NPXS40087 SceNKWebProcess
+[SceLncUtil] blockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={1}
+[SceLncUtil] unblockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={0}
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceLncUtil] blockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={1}
+[SceLncUtil] unblockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={0}
+[SceLncUtil] blockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={1}
+[SceLncUtil] unblockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={0}
+[SceShellCore] VM Stats: RSS 1192.5 0.0, kernel 386.2 0.0, wire count 463.5 0.0, swap out 0.0, page table CPU 4974/8192 GPU 139/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.3/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.5/3822.4   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  48.3/ 762.6   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.0/  46.7   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  54.6/ 128.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.5/ 130.4   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM 116.4/ 316.2   0.0/   0.0 NPXS40087 SceNKWebProcess
+[SceShellCore] VM Stats: RSS 1208.0 0.0, kernel 388.0 0.0, wire count 465.2 0.0, swap out 0.0, page table CPU 4981/8192 GPU 139/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.3/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.5/3822.4   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  48.5/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.0/  46.7   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  54.6/ 128.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.5/ 130.1   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM 131.6/ 331.2   0.0/   0.0 NPXS40087 SceNKWebProcess
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellCore] VM Stats: RSS 1210.0 0.0, kernel 388.0 0.0, wire count 465.7 0.0, swap out 0.0, page table CPU 4983/8192 GPU 139/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.3/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.5/3822.4   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  48.5/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.0/  46.7   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  54.6/ 128.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.5/ 130.1   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM 133.6/ 335.2   0.0/   0.0 NPXS40087 SceNKWebProcess
+[SceConsoleFeatureFlagChecker] CFF update check started (download: 1, validate: 1, reason: 5)
+[SceConsoleFeatureFlagChecker] Download CFF config file
+[SceConsoleFeatureFlagChecker] ifModifiedSince={Mon, 16 Feb 2026 06:09:53 +0000}
+[SceConsoleFeatureFlagChecker] W:\Build\J03984647\vsh\shell\shell_core\console_feature_flag_checker\cffchecker_http_client.cpp(142) Get: CFFCHECKER_ISOK::0x804101e6
+[SceConsoleFeatureFlagChecker] W:\Build\J03984647\vsh\shell\shell_core\console_feature_flag_checker\cffchecker.cpp(547) downloadCffConfigFile: CFFCHECKER_ISOK::0x804101e6
+[SceConsoleFeatureFlagChecker] W:\Build\J03984647\vsh\shell\shell_core\console_feature_flag_checker\cffchecker.cpp(1018) updateCff: CFFCHECKER_RTRACE::0x804101e6
+[SceConsoleFeatureFlagChecker] Validate CFF conditions
+[SceConsoleFeatureFlagChecker] CFF update check finished
+[SceConsoleFeatureFlagChecker] W:\Build\J03984647\vsh\shell\shell_core\console_feature_flag_checker\cffchecker.cpp(1310) invokeCffUpdate: CFFCHECKER_RTRACE::0x804101e6
+[SceShellCore] Libc Heap Status: free 36%, in-use 4663.2 KB, trend +435.0 KB/min, peak 6863.6 KB, when 62 [sec]
+[SceShellUI] I/PSM.UI : UI system timer elapsed 00:01:00
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceSystemStateMgr] Power Mode Change: NAVIGATION_ACTIVE_1
+[AvControl] Waiting for the pstate event 
+[Syscore Umd] Set memory pstate (hasRunningGame=0, hasRunningMiniApp=0, isSplashDisplayed=0
+[AvControl] Waiting for the pstate event : done
+[SceSystemStateMgr] CPU                                     HLT GC     GFX  F    U   ID       FAN BAPM
+[SceSystemStateMgr]  800  800  800  800 3200 3200 3200 3200   1   gen2  900  750 425 00840f80   0 off
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_567.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_988.pdb
+### HP3D(pipe1) Agc/Gnm Compositor. proc gen:2 gpu gen:2 vmid:4 
+ +++ num clients 1
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_579.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_229.pdb
+[SceSystemStateMgr] Power Mode Change: NAVIGATION_ACTIVE_0
+[AvControl] Waiting for the pstate event 
+[Syscore Umd] Set memory pstate (hasRunningGame=0, hasRunningMiniApp=0, isSplashDisplayed=0
+[AvControl] Waiting for the pstate event : done
+[SceSystemStateMgr] CPU                                     HLT GC     GFX  F    U   ID       FAN BAPM
+[SceSystemStateMgr]  800  800  800  800 3200 3200 3200 3200   1   gen2  900 1200 875 00840f80   0 off
+[SceShellCore] VM Stats: RSS 1210.8 0.0, kernel 389.1 0.0, wire count 466.1 0.0, swap out 0.0, page table CPU 4980/8192 GPU 137/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.3/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.5/3822.4   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  48.5/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.3/  46.9   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  54.8/ 128.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.7/ 130.1   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM 133.8/ 335.1   0.0/   0.0 NPXS40087 SceNKWebProcess
+[SceShellUI] W/PSM.UI : EventDispatcher is suspended during 1 frames.
+[SceShellUI] W/PSM.UI : EventDispatcher was suspended during 2 frames.
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [Render.NPXS40036 : AppScene] -> [ps5:settings:about : ReactScene]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_915.pdb
+# process pid=81, SceNKWebProcess calls exit() exit_value=0.
+[KERNEL] WARNING: called fdescfree(), but remain BUDGET_FD_FILE (ret=333)
+[NPTXO] proc_name: SceNKWebProcess, exit_time: 104490 usec
+[Syscore App] EVFILT_PROC NOTE_EXIT received : pid=0x51
+[Syscore App] process delete event : pid=0x51
+[AppMgr Trace]: pid=0x51, deleted.
+[Syscore App] Syscore Event Queue Push : SCE_SYSCORE_EVENT_ON_PROCESS_UNLOADED
+[AppMgr] checkAppTerminated pid=0x3c is still alive in 0x7
+[Syscore App]  ExpandCpuSetMode : enable
+[Syscore App] Syscore Event Queue Pop : SCE_SYSCORE_EVENT_ON_PROCESS_UNLOADED
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Noname : ReactModalScene
+[SceShellUI] I/PSM.UI : **** Ignored unload request because of unload is already enqueued : Noname
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.01msec] : Noname : ReactModalScene
+[CloudMessaging] ERROR SendRequestAsync(146) : SceCloudMessaging::IpcClientStub::SendRequestAsync : 0x811aa010(addr=9)
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [ps5:settings:about : ReactScene] -> [FocusCapture : ReactModalScene]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+MSG AsyncStorageInternal(_getItem, 1275): key(CC_FD_HAS_COMPLETED) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(CC_FD_HAS_COMPLETED) is not found.
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : Noname : ReactModalScene
+ThemeOverrideType: InheritProperties from supposedParent(Type:ReactNative.Vsh.Common.AppScene, Name:Render.NPXS40003) to (Type:ReactNative.Views.UI3.View.ReactModalScene, Name:Noname)
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [FocusCapture : ReactModalScene] -> [Noname : ReactModalScene]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40036 : speakSceneChangeText tag:205 scene:Render.NPXS40036 : AppScene
+[SceShellUI] W/RNPS.AccessibilityInfoModule.NPXS40036 : speakSceneChangeText: no valid target.
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_742.pdb
+[SceLncService] sandboxType={0x00000005}
+[Syscore App] Start sceApplicationAddProcess /KTgjqN1VCi/common_ex/lib/NKWebProcess.self
+[Syscore App] calling add process
+[Syscore App] processSpawn(pid, 0x7, 0x10007173, appParam, processParam, 0, 0, 0, param, debug, 0)
+[Syscore App] appParam: appType = 0x5, titleId = NPXS40087
+[Syscore App] new pid=0x52[Syscore App] attributeExe= 0
+[Syscore App] Ready to exec
+[Syscore App] wait for NOTE_EXIT|NOTE_EXEC
+dipsw(161) == 0 NPTXO Path Enabled
+[NPTXO] ==== stats /KTgjqN1VCi/common_ex/lib/NKWebProcess.self ====
+[NPTXO] ==================================
+[Syscore App] Add event : pid=0x52
+[AppMgr Trace]: New Process, pid=0x52, created.
+[NPTXO] proc_name: NKWebProcess.self(82), exec_time: 9094 usec (category=shell_ui)
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [Noname : ReactModalScene] -> [Render.NPXS40036 : AppScene]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[NPTXO] sys_execve(NPXS40087, appid=7) end: 89941700 usec
+SUPER-4221: pid=82 proc=SceNKWebProcess: DENIED to load libfontconfig.sprx
+SUPER-4221: pid=82 proc=SceNKWebProcess: DENIED to load libcairo.sprx
+[SceShellCore] VM Stats: RSS 1135.0 0.0, kernel 387.7 0.0, wire count 445.1 0.0, swap out 0.0, page table CPU 4943/8192 GPU 121/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.3/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.2/3819.2   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  48.5/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.3/  46.9   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  60.3/ 135.0   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  50.0/ 130.3   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM  52.4/ 253.7   0.0/   0.0 NPXS40087 SceNKWebProcess
+[RNPS Curl] request b00000002 failed: SSL peer certificate or SSH remote key was not OK
+  url: https://manuals.playstation.net/document/en/ps5/
+[RNPS Curl] SSL certificate problem: self signed certificate
+[SceShellUI] I/RNPS : createFromParts 19e7fb9b-d768-4bf9-bae1-a8042a8afb78
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_744.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_215.pdb
+[SceShellCore] VM Stats: RSS 1156.3 0.0, kernel 387.8 0.0, wire count 444.4 0.0, swap out 0.0, page table CPU 4954/8192 GPU 121/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.3/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.8/3819.8   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  48.5/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.3/  46.9   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  60.3/ 135.0   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.9/ 130.3   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM  73.1/ 273.7   0.0/   0.0 NPXS40087 SceNKWebProcess
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_451.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_941.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_269.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_101.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_926.pdb
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_5.pdb
+### GFX(pipe0) Game. proc gen:2 gpu gen:2 ub:0 vmid:6 pid:82
+ +++ num clients 2
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_95.pdb
+[SceShellCore] VM Stats: RSS 1175.7 0.0, kernel 387.9 0.0, wire count 460.9 0.0, swap out 0.0, page table CPU 4966/8192 GPU 135/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.3/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.9/3819.9   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  48.7/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.3/  46.9   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  60.3/ 135.0   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  50.2/ 130.8   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM  92.0/ 292.0   0.0/   0.0 NPXS40087 SceNKWebProcess
+[SceShellCore] Libc Heap Status: free 34%, in-use 4791.9 KB, trend +264.8 KB/min, peak 6863.6 KB, when 93 [sec]
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_706.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_773.pdb
+[SceShellCore] VM Stats: RSS 1195.8 0.0, kernel 387.9 0.0, wire count 461.0 0.0, swap out 0.0, page table CPU 4976/8192 GPU 135/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.3/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.9/3819.9   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  48.7/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.3/  46.9   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  60.3/ 135.0   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.9/ 130.3   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM 112.5/ 312.1   0.0/   0.0 NPXS40087 SceNKWebProcess
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_786.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_627.pdb
+[SceShellCore] VM Stats: RSS 1201.6 0.0, kernel 388.3 0.0, wire count 465.5 0.0, swap out 0.0, page table CPU 4979/8192 GPU 137/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.3/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.9/3819.9   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  48.7/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.3/  46.9   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  60.3/ 135.0   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  51.5/ 132.3   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM 116.5/ 316.1   0.0/   0.0 NPXS40087 SceNKWebProcess
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_1001.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_423.pdb
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellCore] VM Stats: RSS 1214.3 0.0, kernel 389.5 0.0, wire count 466.5 0.0, swap out 0.0, page table CPU 4986/8192 GPU 137/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.3/ 749.6   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 614.9/3819.9   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.5/  30.5   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  48.7/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.3/  46.9   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  60.3/ 135.0   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.9/ 130.3   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM 131.0/ 331.1   0.0/   0.0 NPXS40087 SceNKWebProcess
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_821.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_399.pdb
+[SceSystemStateMgr] Power Mode Change: NAVIGATION_ACTIVE_1
+[AvControl] Waiting for the pstate event 
+[Syscore Umd] Set memory pstate (hasRunningGame=0, hasRunningMiniApp=0, isSplashDisplayed=0
+[AvControl] Waiting for the pstate event : done
+[SceSystemStateMgr] CPU                                     HLT GC     GFX  F    U   ID       FAN BAPM
+[SceSystemStateMgr]  800  800  800  800 3200 3200 3200 3200   1   gen2  900  750 425 00840f80   0 off
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_973.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_893.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_35.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_783.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_318.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_796.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_188.pdb
+[SceShellCore] Delete /user/TRASH/0/patch/cache_entry_infos/content_infos_365.pdb
+[SceShellCore] Delete /user/TRASH/0/_temp.dat
+[SceLncUtil] blockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={1}
+[SceLncUtil] unblockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={0}
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceLncUtil] blockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={1}
+[SceLncUtil] unblockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={0}
+[SceLncUtil] blockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={1}
+[SceLncUtil] unblockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={0}
+[SceShellCore] Libc Heap Status: free 38%, in-use 4534.6 KB, trend -261.7 KB/min, peak 6863.6 KB, when 124 [sec]
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[NotificationDb2] ERROR(int32_t sce::NotificationDb2Psn::PsnTransaction::getNotificationList(ndb2_time, std::string &) 435):
+	sceNpWebApi2SendRequest(0x804101e6) reqid=0x400010000000f
+[NotificationDb2] ERROR(int32_t sce::NotificationDb2Psn::PsnTransaction::getNotificationList(ndb2_time, std::string &) 436):
+	httpStatus = 0, pErrorObject=
+[NotificationDb2] ERROR (void (anonymous namespace)::postNetworkErrorEvent(SceUserServiceUserId, const std::string &, SceNpWebApi2HttpMethod, int32_t, const std::string &, int32_t, const std::string &) 199): sce::Json::Parser::parse(valRoot, json.c_str(), json.length()) returned 0x80848101.
+[NotificationDb2] ERROR (auto sce::NotificationDb2ListDownloader::updateList(void *)::(lambda)::operator()(const EventInfo &) const 65): sptrPsnTransaction->getNotificationList(lastUpdateTime, json) returned 0x804101e6.
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[KERNEL] WARNING: pmap_unwire: pte 0x8000000004d64125 is missing PG_W, va: 0x601714000
+pte error, pmap=0xffffffffffffffff, va=0x601714000, pte for va@0xffffffffffffffff = 0x8000000004d64125, pte for va+0x1000@0xffffffffffffffff = 0x8000000442f45c65
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceSystemStateMgr] No user input for 60 seconds
+<118>[SceNKWebProcess] Bootstrapping elfldr.elf...
+<118>[SceRedisServer] Spawning elfldr.elf...
+dipsw(161) == 0 NPTXO Path Enabled
+[NPTXO] ==== stats /system/vsh/app/NPXS40112/eboot.bin ====
+[NPTXO] ==================================
+[NPTXO] proc_name: eboot.bin(83), exec_time: 4643 usec (category=unknown)
+<83> EXEC /system/vsh/app/NPXS40112/eboot.bin [unspecified], vm#0, dmem#0 abi=native category=unknown <167702 msec>
+[NPTXO] sys_execve(, appid=0) end: 167707899 usec
+<118>[elfldr.elf] Socket server was compiled at Nov 19 2026 22:44:21
+<118>[elfldr.elf] Serving ELF loader on 192.168.48.93:9021
+[SceShellCore] VM Stats: RSS 1227.6 0.0, kernel 389.9 0.0, wire count 467.8 0.0, swap out 0.0, page table CPU 5009/8192 GPU 137/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.6/ 749.7   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 616.3/3820.0   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  49.2/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.4/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  60.4/ 135.0   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  51.7/ 131.9   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM 135.6/ 336.2   0.0/   0.0 NPXS40087 SceNKWebProcess
+[SceShellCore] FMEM   4.0/  18.6   0.0/   0.0 elfldr.elf
+[SceShellCore] VM Stats: RSS 1212.0 0.0, kernel 377.4 0.0, wire count 454.7 0.0, swap out 0.0, page table CPU 5010/8192 GPU 137/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.6/ 749.7   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 597.4/3820.0   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  49.2/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.4/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  60.5/ 135.0   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  53.8/ 133.8   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM 136.9/ 336.3   0.0/   0.0 NPXS40087 SceNKWebProcess
+[SceShellCore] FMEM   4.0/  18.6   0.0/   0.0 elfldr.elf
+### HP3D(pipe1) Agc/Gnm Compositor. proc gen:2 gpu gen:2 vmid:4 
+ +++ num clients 1
+[SceShellCore] VM Stats: RSS 1209.6 0.0, kernel 377.6 0.0, wire count 454.7 0.0, swap out 0.0, page table CPU 5014/8192 GPU 139/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.6/ 749.7   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 597.4/3820.2   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  49.1/ 762.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.4/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  60.5/ 135.0   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  51.4/ 131.3   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM 136.9/ 336.3   0.0/   0.0 NPXS40087 SceNKWebProcess
+[SceShellCore] FMEM   4.0/  18.6   0.0/   0.0 elfldr.elf
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+<118>[elfldr.elf] socksrv.c:246:recv: No such file or directory
+dipsw(161) == 0 NPTXO Path Enabled
+[NPTXO] ==== stats /system/vsh/app/NPXS40112/eboot.bin ====
+[NPTXO] ==================================
+[NPTXO] proc_name: eboot.bin(84), exec_time: 4691 usec (category=unknown)
+<84> EXEC /system/vsh/app/NPXS40112/eboot.bin [unspecified], vm#0, dmem#0 abi=native category=unknown <189949 msec>
+[NPTXO] sys_execve(, appid=0) end: 189954314 usec
+[PlayGoCore][GetStorageInfo] begin (EP4837-PPSA28824_00-XXXXXXXXXXXXXXXX)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (EP4837-PPSA28824_00-XXXXXXXXXXXXXXXX, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP3864-CUSA13967_00-APP0990000000022)
+[PlayGoCore][GetStorageInfo] end (UP3864-CUSA13967_00-APP0990000000022, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP2034-PPSA02110_00-NOMANSSKYHG00001)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (UP2034-PPSA02110_00-NOMANSSKYHG00001, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP4176-PPSA02118_00-OBSERVER0SR00000)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (UP4176-PPSA02118_00-OBSERVER0SR00000, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP6714-PPSA06389_00-SYSTSHOCKREPS5US)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[SceShellCore] VM Stats: RSS 1213.0 0.0, kernel 377.9 0.0, wire count 455.7 0.0, swap out 0.0, page table CPU 5029/8192 GPU 139/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  80.6/ 749.7   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 597.4/3820.2   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  17.8/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  49.2/ 762.6   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM  11.4/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[PlayGoCore][GetStorageInfo] end (UP6714-PPSA06389_00-SYSTSHOCKREPS5US, 0x00000000)
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  60.5/ 135.0   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  51.4/ 131.3   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM 136.9/ 336.3   0.0/   0.0 NPXS40087 SceNKWebProcess
+[SceShellCore] FMEM   4.0/  18.6   0.0/   0.0 elfldr.elf
+[SceShellCore] FMEM   3.2/  18.6   0.0/   0.0 payload.elf
+[PlayGoCore][GetStorageInfo] begin (UP9000-PPSA21564_00-0000000000000000)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (UP9000-PPSA21564_00-0000000000000000, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (EP0001-PPSA17419_00-GAME000000000000)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (EP0001-PPSA17419_00-GAME000000000000, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP9000-PPSA05030_00-GHOSTSHIP0000000)
+[PlayGoCore][GetStorageInfo] end (UP9000-PPSA05030_00-GHOSTSHIP0000000, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP9000-PPSA23479_00-MLBTHESHOW25SHIP)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (UP9000-PPSA23479_00-MLBTHESHOW25SHIP, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP1004-PPSA03420_00-GTAONLINEDIGITAL)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (UP1004-PPSA03420_00-GTAONLINEDIGITAL, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP4433-PPSA17221_00-MINECRAFTPS50000)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (UP4433-PPSA17221_00-MINECRAFTPS50000, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP1018-CUSA13504_00-THELEGOMOVIE2019)
+[PlayGoCore][GetStorageInfo] end (UP1018-CUSA13504_00-THELEGOMOVIE2019, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP1018-CUSA00348_00-LEGOHOBBIT000000)
+[PlayGoCore][GetStorageInfo] end (UP1018-CUSA00348_00-LEGOHOBBIT000000, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP2058-CUSA32326_00-PBAPROBOWLING220)
+[SceShellCore] Libc Heap Status: free 38%, in-use 4552.0 KB, trend +17.7 KB/min, peak 6863.6 KB, when 184 [sec]
+[PlayGoCore][GetStorageInfo] end (UP2058-CUSA32326_00-PBAPROBOWLING220, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (EP2187-PPSA25009_00-BLUEPRINCE000000)
+[PlayGoCore][GetStorageInfo] end (EP2187-PPSA25009_00-BLUEPRINCE000000, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (JP2551-CUSA27389_00-3774973743463259)
+[PlayGoCore][GetStorageInfo] end (JP2551-CUSA27389_00-3774973743463259, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP0181-PPSA13676_00-0778223055950244)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (UP0181-PPSA13676_00-0778223055950244, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (EP3495-PPSA26012_00-0867930864684348)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (EP3495-PPSA26012_00-0867930864684348, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP6665-PPSA05060_00-ROB0000000000000)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (UP6665-PPSA05060_00-ROB0000000000000, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP9000-CUSA04687_00-0011223344556677)
+[PlayGoCore][GetStorageInfo] end (UP9000-CUSA04687_00-0011223344556677, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UP4664-PPSA04159_00-GS3MAINGAMEPACK0)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (UP4664-PPSA04159_00-GS3MAINGAMEPACK0, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UB0046-PPSA24600_00-0528451001987257)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (UB0046-PPSA24600_00-0528451001987257, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UB0046-PPSA24602_00-0361316214436572)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (UB0046-PPSA24602_00-0361316214436572, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (UB0046-PPSA24601_00-0688906713281357)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (UB0046-PPSA24601_00-0688906713281357, 0x00000000)
+[PlayGoCore][GetStorageInfo] begin (IV9999-MOUU12023_00-XXXXXXXXXXXXXXXX)
+[PlayGoCore][GetStorageInfo] not found PlayGoScenario json
+[PlayGoCore][GetStorageInfo] end (IV9999-MOUU12023_00-XXXXXXXXXXXXXXXX, 0x00000000)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceLncUtil] blockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={1}
+[SceLncUtil] unblockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={0}
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceLncUtil] blockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={1}
+[SceLncUtil] unblockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={0}
+[SceLncUtil] blockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={1}
+[SceLncUtil] unblockAppSuspend: name={SceNpUds}, appId={0x00000006}, refCount={0}
+DBG AutoMounter(_getEventDetail 562):
+	NoChg.
+[SceShellCore] Libc Heap Status: free 38%, in-use 4534.3 KB, trend -0.3 KB/min, peak 6863.6 KB, when 215 [sec]
+dipsw(161) == 0 NPTXO Path Enabled
+[NPTXO] ==== stats /system/vsh/app/NPXS40112/eboot.bin ====
+[NPTXO] ==================================
+[NPTXO] proc_name: eboot.bin(85), exec_time: 4019 usec (category=unknown)
+<85> EXEC /system/vsh/app/NPXS40112/eboot.bin [unspecified], vm#0, dmem#0 abi=native category=unknown <223271 msec>
+[NPTXO] sys_execve(, appid=0) end: 223276521 usec
+[SceLncService] W:\Build\J03984647\vsh\shell\shell_core\lnc_service\lnc_util_ipc_event_handler.cpp(43) create: LNC_RTRACE::0x80aa000c
+<118>[kstuff.elf] kstuff-ng: args ok rwpair=3/4 kpipe=ffffc1c83c0e0900
+<118>[kstuff.elf] kstuff-ng: preparing FPKG resume gate
+<118>[kstuff.elf] kstuff-ng: fpkg-resume: resident probe enter fw=1400 getpid=839de05c0 gate=839de05c7
+<118>[kstuff.elf] kstuff-ng: fpkg-resume: resident probe return=0x53
+<118>[kstuff.elf] kstuff-ng: fpkg-resume: gate prepared; timeout_us=60000000
+<118>[kstuff.elf] kstuff-ng: fpkg_manager_prepare_resume_gate -> 0
+<118>[kstuff.elf] kstuff-ng: entering core_main
+<118>[kstuff.elf] kstuff-ng: core_main entry
+<118>[kstuff.elf] kstuff-ng: r0gdb_init ok, kekcall check
+<118>[kstuff.elf] kstuff-ng: libkernel kekcall gate=839de05c7
+<118>[kstuff.elf] kstuff-ng: kekcall ok
+<118>[kstuff.elf] kstuff-ng: DIAG shellcore_patches n=35 ptr=2004f2360
+<118>[kstuff.elf] kstuff-ng: DIAG TSS read start: TSS(0)=0xffffffff86ec7000 read_addr=0xffffffff86ec703c
+<118>[kstuff.elf] kstuff-ng: DIAG TSS read ok; IDT read start: IDT=0xffffffff86ec4300
+<118>[kstuff.elf] kstuff-ng: DIAG IDT int1 ok
+<118>[kstuff.elf] kstuff-ng: DIAG int3 read start addr=0xffffffff86ec4330
+<118>[kstuff.elf] kstuff-ng: DIAG int3 ok
+<118>[kstuff.elf] kstuff-ng: DIAG int13 read start addr=0xffffffff86ec43d0
+<118>[kstuff.elf] kstuff-ng: DIAG int13 ok
+<118>[kstuff.elf] kstuff-ng: DIAG IDT int1/3/13 read ok; getting fwver
+<118>[kstuff.elf] kstuff-ng: DIAG fwver got
