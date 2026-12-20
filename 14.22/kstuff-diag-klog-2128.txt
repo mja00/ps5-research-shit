@@ -1,0 +1,1473 @@
+                                    HLT GC     GFX  F    U   ID       FAN BAPM
+[SceSystemStateMgr]  800  800  800  800 3200 3200 3200 3200   1   gen2  900 1200 875 00840f80   0 off
+[SceShellUI] I/PSM.UI : ** Unload enqueue: id_pkginstaller : SettingPage
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.01msec] : id_pkginstaller : SettingPage
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [id_game : SettingPage] -> [ps5:settings:debug settings : ReactScene]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[SceShellUI] I/PSM.UI : ** Unload enqueue: SettingsBGScene : Scene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: id_game : SettingPage
+[SceShellUI] I/PSM.UI : ** Unload enqueue: NormalStack : SettingPageNormalStack
+[SceShellUI] I/PSM.UI : ** Unload enqueue: SettingsAppScene : SettingsAppSceneUI3
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ps5:settings:debug settings:nuic : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : SettingsBGScene : Scene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : id_game : SettingPage
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [ps5:settings:debug settings : ReactScene] -> [ps5:settings:main : ReactScene]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.03msec] : NormalStack : SettingPageNormalStack
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.08msec] : SettingsAppScene : SettingsAppSceneUI3
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ps5:settings:debug settings:nuic : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Noname : ReactNativePlugin
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 57056msec since last call) ID=7 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/system_ex/vsh_asset/bg_NPXS40063.dds.zst NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [ps5:settings:main : ReactScene] -> [Render.NPXS40002 : AppScene]
+ShellCoreUtil: stat: 0x80020002
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 63.6177983928937 milliseconds
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 48.7915987673914 milliseconds
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ps5:settings:debug settings : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Render.NPXS40008 : AppScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationRenderScene.NPXS40008 : RenderScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationScene.NPXS40008 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.02msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ps5:settings:main : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[1.11msec] : Render.NPXS40008 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ps5:settings:main : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Render.NPXS40008 : AppScene
+[SceShellUI] I/RNPS.rnps-settings.NPXS40008.PUIReactApp : Terminate() start 778472.936834119
+[SceShellUI] I/RNPS.rnps-settings.NPXS40008.OnTerminate : ReactContexts to be finalized. (1)
+[SceShellUI] I/RNPS.ReactAppFactory : App terminated. ([HERMES App Pool] available: 4 | capacity: 4 | running: 8)
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/RNPS.rnps-settings.NPXS40008.PUIReactApp : Terminate() end 778473.346534109 (duration 0.409699989599176 ms)
+[SceShellUI] I/RNPS.rnps-settings.NPXS40008 : JSGlobalContextDispose
+[SceShellUI] I/RNPS.rnps-settings.NPXS40008 : terminated SceRnJs-HERMES TTPoolInstance [a6c5e770-7560-44f9-a858-0f1c51d6ecb7] thread, count = 12
+MSG AutoMounterWrapper(int32_t sce::AutoMounterWrapper::unblockExternalHddMount(int32_t) 336):
+	Unblocks external hdd mounting by (blockId=0x3).
+[SceShellUI] I/RNPS.rnps-settings.NPXS40008 : terminated SceRnNm-HERMES TTPoolInstance [a6c5e770-7560-44f9-a858-0f1c51d6ecb7] thread, count = 12
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.02msec] : ReactApplicationRenderScene.NPXS40008 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ReactApplicationScene.NPXS40008 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.01msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.02msec] : Noname : ReactNativePlugin
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ps5:settings:debug settings : ReactScene
+[SceRnpsAppMgr] UnblockAppInstall(): NPXS40008(system_ex,NPXS40008) is unblocked by NPXS40087(appId=0x00000007)
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 72.0369981802069 milliseconds
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 50.0521987355314 milliseconds
+[SceShellCore] VM Stats: RSS 1090.1 0.0, kernel 390.4 0.0, wire count 447.3 0.0, swap out 1.0, page table CPU 4806/8192 GPU 124/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  98.4/ 749.7   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 606.7/3700.4   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  16.9/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  49.9/ 766.7   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  11.7/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  49.1/ 134.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.3/ 131.2   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM   4.1/  18.7   0.0/   0.0 elfldr.elf
+[SceShellCore] FMEM   3.6/  18.8   0.0/   0.0 ftpsrv.elf
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 1872msec since last call) ID=8 TransitionType=CustomImageSlideInLeft Degree=Normal NextImageUri=/user/appmeta/PPSA25009/pic0.dds?ts=1797733513 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceRnpsAppMgr] BlockAppInstall(): NPXS40033(system_ex,NPXS40033) is blocked by NPXS40087(appId=0x00000007), block_count=1
+[SceShellUI] I/RNPS.ReactAppFactory : Creating app from HERMES TwinTurbo pool. ([HERMES App Pool] available: 3 | capacity: 4 | running: 8)
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/RNPS.ReactAppFactory : App created from HERMES TTPoolInstance [4d7b900e-9e67-455e-ad1c-c32bb52a5a7f]. ([HERMES App Pool] available: 3 | capacity: 4 | running: 9)
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : Render.NPXS40033 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationRenderScene.NPXS40033 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene.NPXS40033 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactAppModuleScene : AppModuleScene
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [4d7b900e-9e67-455e-ad1c-c32bb52a5a7f].AppManifest : applicationName : rnps-game-hub
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [4d7b900e-9e67-455e-ad1c-c32bb52a5a7f].AppManifest : applicationVersion : 14.0.0+39827
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [4d7b900e-9e67-455e-ad1c-c32bb52a5a7f].AppManifest : jsBackend : HERMES
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [4d7b900e-9e67-455e-ad1c-c32bb52a5a7f].AppManifest : jscGcHeapMaxSize : 0
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [4d7b900e-9e67-455e-ad1c-c32bb52a5a7f].AppManifest : enableHttpCache : 
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [4d7b900e-9e67-455e-ad1c-c32bb52a5a7f].AppManifest : titleId : NPXS40033
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [4d7b900e-9e67-455e-ad1c-c32bb52a5a7f].AppManifest : enableAccessibility : [textToSpeech,fontEmboldening,fontScaling]
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [4d7b900e-9e67-455e-ad1c-c32bb52a5a7f].AppManifest : jsdebugger : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [4d7b900e-9e67-455e-ad1c-c32bb52a5a7f].AppManifest : stopOnMain : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [4d7b900e-9e67-455e-ad1c-c32bb52a5a7f].AppManifest : reactNativePlaystationVersion : 0.70.6-6.2
+[SceShellUI] I/RNPS.rnps-game-hub.NPXS40033 : instance promoted from HERMES TTPoolInstance [4d7b900e-9e67-455e-ad1c-c32bb52a5a7f]
+[RNPS]: Hermes runtime description: HermesRuntime[rnps-game-hub (NPXS40033) [4d7b900e-9e67-455e-ad1c-c32bb52a5a7f]]
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] I/RNPS.rnps-game-hub.NPXS40033 : MountApp runApplication
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS : createFromParts 4a557de9-31d1-4b90-a93d-098d2a8dfba6
+[RNPS Curl] request e00000001 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA25009_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] W/RNPS.rnps-game-hub.NPXS40033 : JS thread was busy for 41.0779989622533 milliseconds
+[RNPS Curl] request e00000002 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/EP2187-PPSA25009_00-BLUEPRINCE000000?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000003 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10012002?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000004 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA25009_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request e00000005 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10012002?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS.ReactAppFactory : Populating HERMES TwinTurbo pool. ([HERMES App Pool] available: 4 | capacity: 4 | running: 9)
+[SceShellUI] I/RNPS : PreInit HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97]
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97] : LifecycleStopwatch should already be running, but it is not. Starting now.
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97] : created SceRnJs-HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97] thread, count = 13
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97] : created SceRnNm-HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97] thread, count = 13
+[RNPS]: Hermes Options:
+EnableEval: false
+InitialSize: 8388608
+SoftLimit: 104857600
+MaxLimit: 134217728
+EnableDebugger: false
+[RNPS]: Hermes runtime description: HermesRuntime[HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97]]
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo" already exists. This command will be overwritten.
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] I/PSM.UI : [StyleManagerModule] activated
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97] : JS thread was busy for 41.5866989494534 milliseconds
+[SceShellUI] W/RNPS.rnps-game-hub.NPXS40033 : JS thread was busy for 45.3305988548091 milliseconds
+[CloudMessaging] ERROR SendRequestAsync(146) : SceCloudMessaging::IpcClientStub::SendRequestAsync : 0x811aa010(addr=9)
+MSG AsyncStorageInternal(_getItem, 1275): key(@@.rnps-home-ui:query-cache:cached:experiences:322357703:38844) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(@@.rnps-home-ui:query-cache:cached:experiences:322357703:38844) is not found.
+#LOGIN MGR# : \morpheus_mgr.cpp(1029) : IsMk3FromUSB : ERROR : [IsMk3FromUSB] sceHmdInternalCheckDeviceModelMk3(): 0x81110004
+#LOGIN MGR# : \morpheus_mgr.cpp(541) : GetHmdConnectionStatus : ERROR : sceHmdInternalGetPUVersion : -2129592316(0x81110004)
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [Render.NPXS40002 : AppScene] -> [SplashScreen.PPSA25009 : SplashScreen]
+SetDeviceIndexBehavior: mode=MergeAllConnectedDevice, param=null
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : SplashScreen.PPSA25009 : SplashScreen
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : LaunchFlow.PPSA25009 : LaunchFlow
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 1072msec since last call) ID=9 TransitionType=LaunchingGame Degree=Strong NextImageUri=/user/appmeta/PPSA25009/pic1.dds NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=/user/appmeta/PPSA25009/pic2.dds  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Render.NPXS40063 : AppScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationRenderScene.NPXS40063 : RenderScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationScene.NPXS40063 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactAppModuleScene : AppModuleScene
+MSG AsyncStorageInternal(_getItem, 1275): key(@@.rnps-home-ui:query-cache:cached:experiences:322357703:38844) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(@@.rnps-home-ui:query-cache:cached:experiences:322357703:38844) is not found.
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Root : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[4.31msec] : Render.NPXS40063 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Root : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Render.NPXS40063 : AppScene
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063.PUIReactApp : Terminate() start 781195.187965349
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063.OnTerminate : ReactContexts to be finalized. (1)
+[SceShellUI] I/RNPS.ReactAppFactory : App terminated. ([HERMES App Pool] available: 4 | capacity: 4 | running: 8)
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063.PUIReactApp : Terminate() end 781195.702465336 (duration 0.514499987009913 ms)
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : JSGlobalContextDispose
+[SceLncService] launchApp(PPSA25009)
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : terminated SceRnJs-HERMES TTPoolInstance [e186b7d8-5ed4-4a65-b58e-cba2f986a864] thread, count = 12
+[SceLncService] category={gd} appCategoryType={0x00000000} isVRMode={0}
+[SceLncService] hnm,psnf,pc,tk,ns,pf,htm,at,ts,es,lf={1,0,0,0,0,1,0,0,1,0,0} appBootMode={2} appBootSubMode={0}
+[SceLncService] appType={SCE_LNC_APP_TYPE_BIG_APP} [] appVer={} contentVersion={02.001.000} appCategoryType={0x00000000}
+[SceLncService] Waiting for LoginMgr
+[SceLncService] Num. of logged-in users is 1
+[SceLncService] BigApp Launch Ready: Waiting
+[SceLncService] BigApp Launch Ready: OK
+[SceLncService] PrepareProcessLaunchDirCheck()
+MSG AutoMounterWrapper(int32_t sce::AutoMounterWrapper::unblockExternalHddMount(int32_t) 336):
+	Unblocks external hdd mounting by (blockId=0x3).
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : terminated SceRnNm-HERMES TTPoolInstance [e186b7d8-5ed4-4a65-b58e-cba2f986a864] thread, count = 12
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.02msec] : ReactApplicationRenderScene.NPXS40063 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ReactApplicationScene.NPXS40063 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.01msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceRnpsAppMgr] UnblockAppInstall(): NPXS40063(system_ex,NPXS40063) is unblocked by NPXS40087(appId=0x00000007)
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.01msec] : ReactAppModuleScene : AppModuleScene
+[PlayGoCore][UpdateSelectiveChunks] begin (PPSA25009)
+[PlayGoCore][UpdateSelectiveChunks] end (0, 0x00000000)
+[PlayGoCore][CheckIniChunksInstall] begin (PPSA25009)
+[PlayGoCore][CheckIniChunksInstall] end (PPSA25009, 0x00000000)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PS]Error: W:\Build\J03984647\vsh\shell\shell_core\process_starter\process_starter_util.cpp at 1405
+sceSaveDataCheckSyncStatus() ret = 0x804101e6
+[PS]Error: W:\Build\J03984647\vsh\shell\shell_core\process_starter\process_check.cpp at 4151
+sceRifManagerEntitlementStatOnHDD() ret =0x80e90015
+pft_ent.activeFlag = 1
+pft_ent.featureType = 3
+[PS]Error: W:\Build\J03984647\vsh\shell\shell_core\process_starter\process_check.cpp at 4187
+not PFT
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 64.8921983606415 milliseconds
+[PS]Error: W:\Build\J03984647\vsh\shell\shell_core\process_starter\process_check.cpp at 4233
+sceRifManagerEntitlementStatOnHDD() ret = 0x80e90015
+[PS]Error: W:\Build\J03984647\vsh\shell\shell_core\process_starter\process_mount.cpp at 7602
+CheckPrepareProcessLaunchPkgApp() ret = 80e90015 errorData = [1336c9c7]
+[SceLncService] W:\Build\J03984647\vsh\shell\shell_core\lnc_service\lnc_application.cpp(228) preLaunchCheck: LNC_ISOK::0x80e90015
+[SceLncService] W:\Build\J03984647\vsh\shell\shell_core\lnc_service\lnc_manager.cpp(531) launchApp: LNC_ISOK::0x80e90015
+[SceLncService] W:\Build\J03984647\vsh\shell\shell_core\lnc_service\lnc_mapfile.cpp(1801) finalize: LNC_RTRACE::0xffffffff
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : Noname : BodyFactoryDialog
+ThemeOverrideType: InheritProperties from supposedParent(Type:Sce.PlayStation.PUI.UI3.Scene, Name:LaunchFlowError.PPSA25009) to (Type:Sce.Vsh.ErrorDialog.ErrorDialog+BodyFactoryDialog, Name:Noname)
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : LaunchFlowError.PPSA25009 : Scene
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [SplashScreen.PPSA25009 : SplashScreen] -> [Noname : BodyFactoryDialog]
+SetDeviceIndexBehavior: mode=MergeAllConnectedDevice, param=null
+[SceLncUtil] W:\Build\J03984647\vsh\common_lib\lnc_util\src\lnc_util_ipc_client.cpp(211) launchApp: LNC_ISOK::0x80e90015
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 53.6557986445259 milliseconds
+[SceShellCore] VM Stats: RSS 1103.7 0.0, kernel 390.8 0.0, wire count 448.2 0.0, swap out 1.0, page table CPU 4825/8192 GPU 132/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  98.5/ 749.8   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 619.9/3707.3   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  16.9/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  50.0/ 766.6   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  11.7/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  49.1/ 134.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.4/ 131.2   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM   4.1/  18.7   0.0/   0.0 elfldr.elf
+[SceShellCore] FMEM   3.6/  18.8   0.0/   0.0 ftpsrv.elf
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 1584msec since last call) ID=10 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/user/appmeta/PPSA25009/pic0.dds?ts=1797733513 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : cancelBackgroundTransition ID=9
+[SceShellUI] I/PSM.UI : OnFocusActiveSceneChanged [Noname : BodyFactoryDialog] -> [Render.NPXS40002 : AppScene]
+SetDeviceIndexBehavior: mode=SpecificUser, param=0x1336c9c7
+#LOGIN MGR# : \morpheus_mgr.cpp(1029) : IsMk3FromUSB : ERROR : [IsMk3FromUSB] sceHmdInternalCheckDeviceModelMk3(): 0x81110004
+#LOGIN MGR# : \morpheus_mgr.cpp(541) : GetHmdConnectionStatus : ERROR : sceHmdInternalGetPUVersion : -2129592316(0x81110004)
+[SceShellUI] I/PSM.UI : ** Unload enqueue: SplashScreen.PPSA25009 : SplashScreen
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Noname : BodyFactoryDialog
+[SceShellUI] I/PSM.UI : ** Unload enqueue: LaunchFlowError.PPSA25009 : Scene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: LaunchFlow.PPSA25009 : LaunchFlow
+[SceShellUI] I/PSM.UI : **** Ignored unload request because of unload is already enqueued : LaunchFlowError.PPSA25009
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.02msec] : SplashScreen.PPSA25009 : SplashScreen
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Noname : BodyFactoryDialog
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : LaunchFlowError.PPSA25009 : Scene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : LaunchFlow.PPSA25009 : LaunchFlow
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request e00000006 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/EP2187-PPSA25009_00-BLUEPRINCE000000?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request e00000007 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10012002?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 65.7356983394129 milliseconds
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 43.9563988895388 milliseconds
+[SceShellCore] VM Stats: RSS 1105.0 0.0, kernel 390.9 0.0, wire count 448.2 0.0, swap out 1.0, page table CPU 4811/8192 GPU 125/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  98.5/ 749.8   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 621.0/3707.3   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  16.9/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  50.2/ 766.6   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  11.7/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  49.1/ 134.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.4/ 131.2   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM   4.1/  18.7   0.0/   0.0 elfldr.elf
+[SceShellCore] FMEM   3.6/  18.8   0.0/   0.0 ftpsrv.elf
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 1152msec since last call) ID=11 TransitionType=CustomImageSlideInLeft Degree=Normal NextImageUri=/user/appmeta/CUSA27389/pic0.dds?ts=1793653994 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] E/Base.BgmController : invalid path /user/appmeta/CUSA27389/snd0.at9?ts=1793653994
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request e00000008 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/CUSA27389_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000009 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10002655?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e0000000a failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/CUSA27389_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request e0000000b failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10002655?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 70.8302982107271 milliseconds
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] W/RNPS.rnps-home.NPXS40002 : JS thread was busy for 45.2526988567552 milliseconds
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 688msec since last call) ID=12 TransitionType=CustomImageSlideInLeft Degree=Normal NextImageUri=/user/catalog_downloader/conceptmeta/10014397/pic0.png?ts=1789551160 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] E/Base.BgmController : invalid path /user/appmeta/PPSA28824/snd0.at9?ts=1789804882
+[SceShellUI] E/PSM.UI : bgm p wrapper : StopBgmPlayer already stopped [snd0.at9]
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request e0000000c failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA28824_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[RNPS Curl] request e0000000d failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10014397?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e0000000e failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA28824_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request e0000000f failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA17221_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 288msec since last call) ID=13 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/user/catalog_downloader/conceptmeta/212779/pic0.jpg?ts=1783899164 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : cancelBackgroundTransition ID=12
+[SceShellUI] E/PSM.UI : bgm p wrapper : StopBgmPlayer already stopped [snd0.at9]
+[RNPS Curl] request e00000010 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/UP4433-PPSA17221_00-MINECRAFTPS50000?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000011 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/212779?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000012 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA17221_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] E/Base.BgmController : invalid path /user/appmeta/PPSA17221/snd0.at9?ts=1789551207
+[SceShellUI] E/PSM.UI : bgm p wrapper : StopBgmPlayer already stopped [snd0.at9]
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 192msec since last call) ID=14 TransitionType=CustomImageSlideInLeft Degree=Normal NextImageUri=/user/catalog_downloader/conceptmeta/10001519/pic0.jpg?ts=1783899169 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : Dispose transition before executing ID=13
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.01msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[RNPS Curl] request e00000013 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA02118_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000014 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/UP4176-PPSA02118_00-8840415776217330?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000015 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10001519?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000016 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA02118_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 272msec since last call) ID=15 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/user/catalog_downloader/conceptmeta/10008578/pic0.jpg?ts=1760235884 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : cancelBackgroundTransition ID=14
+[RNPS Curl] request e00000017 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/UB0046-PPSA24602_00-0388055963388374?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000018 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA24601_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e0000001a failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA24601_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000019 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10008578?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellCore] VM Stats: RSS 1135.1 0.0, kernel 391.5 0.0, wire count 449.0 0.0, swap out 1.0, page table CPU 4881/8192 GPU 160/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  98.5/ 749.8   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 651.0/3713.1   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  16.9/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  50.3/ 766.6   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  11.7/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  49.1/ 134.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.4/ 131.2   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM   4.1/  18.7   0.0/   0.0 elfldr.elf
+[SceShellCore] FMEM   3.6/  18.8   0.0/   0.0 ftpsrv.elf
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request e0000001b failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10008578?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 944msec since last call) ID=16 TransitionType=CustomImageSlideInLeft Degree=Normal NextImageUri=/user/catalog_downloader/conceptmeta/10008577/pic0.jpg?ts=1760235873 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[RNPS Curl] request e0000001c failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA24602_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e0000001d failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/UB0046-PPSA24602_00-0388055963388374?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e0000001e failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10008577?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e0000001f failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA24602_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 336msec since last call) ID=17 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/user/catalog_downloader/conceptmeta/10008579/pic0.png?ts=1760235862 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : cancelBackgroundTransition ID=16
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[RNPS Curl] request e00000020 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA24600_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000021 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/UB0046-PPSA24602_00-0388055963388374?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000022 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10008579?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000023 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA24600_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[RNPS Curl] request e00000024 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA04159_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 192msec since last call) ID=18 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/user/catalog_downloader/conceptmeta/10003123/pic0.jpg?ts=1789725923 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : Dispose transition before executing ID=17
+[RNPS Curl] request e00000025 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/UP4664-PPSA04159_00-GS3MAINGAMEPACK0?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000026 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10003123?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e00000027 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA04159_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request e00000028 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10003123?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 672msec since last call) ID=19 TransitionType=CustomImageSlideInLeft Degree=Normal NextImageUri=/user/catalog_downloader/conceptmeta/10008585/pic0.jpg?ts=1763805792 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[RNPS Curl] request e00000029 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA17419_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e0000002a failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/EP0001-PPSA17419_00-GAME000000000000?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellCore] VM Stats: RSS 1172.6 0.0, kernel 391.6 0.0, wire count 449.0 0.0, swap out 1.0, page table CPU 4889/8192 GPU 162/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  98.5/ 749.8   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 688.3/3749.6   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  16.9/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  50.5/ 766.6   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  11.7/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  49.1/ 134.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.4/ 131.2   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM   4.1/  18.7   0.0/   0.0 elfldr.elf
+[SceShellCore] FMEM   3.6/  18.8   0.0/   0.0 ftpsrv.elf
+[RNPS Curl] request e0000002c failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/titles/PPSA17419_00/tmdb?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request e0000002b failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10008585?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request e0000002d failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10008585?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 1040msec since last call) ID=20 TransitionType=CustomImageSlideInRight Degree=Normal NextImageUri=/user/catalog_downloader/conceptmeta/10003123/pic0.jpg?ts=1789725923 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request e0000002e failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/UP4664-PPSA04159_00-GS3MAINGAMEPACK0?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 256msec since last call) ID=21 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/user/catalog_downloader/conceptmeta/10008579/pic0.png?ts=1760235862 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : cancelBackgroundTransition ID=20
+[RNPS Curl] request e0000002f failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/UB0046-PPSA24602_00-0388055963388374?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 192msec since last call) ID=22 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/user/catalog_downloader/conceptmeta/10008577/pic0.jpg?ts=1760235873 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : Dispose transition before executing ID=21
+[RNPS Curl] request e00000030 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/UB0046-PPSA24602_00-0388055963388374?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 144msec since last call) ID=23 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/user/catalog_downloader/conceptmeta/10008578/pic0.jpg?ts=1760235884 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : cancelBackgroundTransition ID=22
+[RNPS Curl] request e00000031 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/UB0046-PPSA24602_00-0388055963388374?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[RNPS Curl] request e00000032 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/UP4176-PPSA02118_00-8840415776217330?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 336msec since last call) ID=24 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/user/catalog_downloader/conceptmeta/212779/pic0.jpg?ts=1783899164 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : cancelBackgroundTransition ID=23
+[RNPS Curl] request e00000033 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/UP4433-PPSA17221_00-MINECRAFTPS50000?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[SceShellCore] VM Stats: RSS 1167.8 0.0, kernel 391.7 0.0, wire count 449.1 0.0, swap out 1.0, page table CPU 4889/8192 GPU 152/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  98.5/ 749.8   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 683.5/3755.1   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  16.9/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  50.4/ 766.6   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  11.7/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  49.1/ 134.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.4/ 131.2   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM   4.1/  18.7   0.0/   0.0 elfldr.elf
+[SceShellCore] FMEM   3.6/  18.8   0.0/   0.0 ftpsrv.elf
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 224msec since last call) ID=25 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/user/catalog_downloader/conceptmeta/10014397/pic0.png?ts=1789551160 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : cancelBackgroundTransition ID=24
+[SceShellUI] E/PSM.UI : bgm p wrapper : StopBgmPlayer already stopped [snd0.at9]
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 144msec since last call) ID=26 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/user/appmeta/CUSA27389/pic0.dds?ts=1793653994 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : cancelBackgroundTransition ID=25
+[SceShellUI] E/PSM.UI : bgm p wrapper : StopBgmPlayer already stopped [snd0.at9]
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: GameHubRoot : ReactScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : GameHubRoot : ReactScene
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : GameHubRoot : ReactScene
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 128msec since last call) ID=27 TransitionType=CustomImageFade Degree=CrossFade NextImageUri=/user/appmeta/PPSA25009/pic0.dds?ts=1797733513 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : Dispose transition before executing ID=26
+[SceShellUI] E/PSM.UI : bgm p wrapper : StopBgmPlayer already stopped [snd0.at9]
+[RNPS Curl] request e00000034 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/EP2187-PPSA25009_00-BLUEPRINCE000000?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceRnpsAppMgr] BlockAppInstall(): NPXS40063(system_ex,NPXS40063) is blocked by NPXS40087(appId=0x00000007), block_count=1
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : Render.NPXS40063 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationRenderScene.NPXS40063 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene.NPXS40063 : ReactApplicationScene
+[SceShellUI] I/RNPS.ReactAppFactory : Creating app from HERMES TwinTurbo pool. ([HERMES App Pool] available: 3 | capacity: 4 | running: 8)
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactAppModuleScene : AppModuleScene
+[SceShellUI] I/RNPS.ReactAppFactory : App created from HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0]. ([HERMES App Pool] available: 3 | capacity: 4 | running: 9)
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0].AppManifest : applicationName : rnps-explore-hub
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0].AppManifest : applicationVersion : 14.0.0+14894
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0].AppManifest : jsBackend : HERMES
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0].AppManifest : jscGcHeapMaxSize : 0
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0].AppManifest : enableHttpCache : 
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0].AppManifest : titleId : NPXS40063
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0].AppManifest : enableAccessibility : [textToSpeech,fontEmboldening,fontScaling]
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0].AppManifest : jsdebugger : True
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0].AppManifest : stopOnMain : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0].AppManifest : reactNativePlaystationVersion : 0.70.6-6.68
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : instance promoted from HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0]
+[RNPS]: Hermes runtime description: HermesRuntime[rnps-explore-hub (NPXS40063) [546feead-dde9-419a-9cdb-42e36099bef0]]
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : MountApp runApplication
+MSG AsyncStorageInternal(_getItem, 1275): key(personalize:screensaver:settings) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(personalize:screensaver:settings) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(theme:matchSystem) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(theme:matchSystem) is not found.
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : Root : ReactScene
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:template) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:template) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:customTemplates) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:customTemplates) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:editTutorial) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:editTutorial) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:overviewTutorial) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:overviewTutorial) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:layoutMode) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:layoutMode) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:onboardingImpressions) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:onboardingImpressions) is not found.
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+ERROR AsyncStorageInternal(_removeItem, 1442): key(widget:layoutMode) has 0 record.
+[SceRnpsAppMgr] BlockAppInstall(): NPXS40047(system_ex,NPXS40047) is blocked by NPXS40087(appId=0x00000007), block_count=1
+[SceShellUI] I/RNPS.ReactAppFactory : Creating app from HERMES TwinTurbo pool. ([HERMES App Pool] available: 2 | capacity: 4 | running: 9)
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/RNPS.ReactAppFactory : App created from HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d]. ([HERMES App Pool] available: 2 | capacity: 4 | running: 10)
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : Render.NPXS40047 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationRenderScene.NPXS40047 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene.NPXS40047 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactAppModuleScene : AppModuleScene
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d].AppManifest : applicationName : elysion
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d].AppManifest : applicationVersion : 14.0.0+15232
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d].AppManifest : jsBackend : HERMES
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d].AppManifest : jscGcHeapMaxSize : 0
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d].AppManifest : enableHttpCache : 
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d].AppManifest : titleId : NPXS40047
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d].AppManifest : enableAccessibility : [textToSpeech,fontEmboldening,fontScaling]
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d].AppManifest : jsdebugger : True
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d].AppManifest : stopOnMain : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d].AppManifest : reactNativePlaystationVersion : 0.70.6-6.1
+[SceShellUI] I/RNPS.elysion.NPXS40047 : instance promoted from HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d]
+[RNPS]: Hermes runtime description: HermesRuntime[elysion (NPXS40047) [ab39f354-25d7-4b27-bd60-ab95c47c0b5d]]
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] W/RNPS.elysion.NPXS40047 : JS thread was busy for 65.2096983527299 milliseconds
+[SceShellUI] I/RNPS.elysion.NPXS40047 : MountApp runApplication
+ShellCoreUtil: stat: 0x80020002
+[SceShellUI] W/RNPS.rnps-explore-hub.NPXS40063 : JS thread was busy for 167.63159576524 milliseconds
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS : createFromParts c217aa82-302e-4a6f-8b51-93720e085042
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : Main : ReactScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Render.NPXS40063 : AppScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationRenderScene.NPXS40063 : RenderScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationScene.NPXS40063 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactAppModuleScene : AppModuleScene
+[SceShellUI] I/RNPS : createFromParts 0ba47a47-6b81-4c0c-886b-959e3fdf45c6
+[SceRnpsAppMgr] BlockAppInstall(): NPXS40037(system_ex,NPXS40037) is blocked by NPXS40087(appId=0x00000007), block_count=1
+[SceShellUI] I/RNPS.ReactAppFactory : Creating app from HERMES TwinTurbo pool. ([HERMES App Pool] available: 1 | capacity: 4 | running: 10)
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/RNPS.ReactAppFactory : App created from HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549]. ([HERMES App Pool] available: 1 | capacity: 4 | running: 11)
+[RNPS Curl] request 1000000001 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/categories/9d0e6baa-b5ab-496b-ac8d-44de0f631dff?age=36&country=us&language=en&limit=10&offset=0
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Root : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[8.15msec] : Render.NPXS40063 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Root : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Render.NPXS40063 : AppScene
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063.PUIReactApp : Terminate() start 790891.850320391
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063.OnTerminate : ReactContexts to be finalized. (1)
+[SceShellUI] I/RNPS.ReactAppFactory : App terminated. ([HERMES App Pool] available: 1 | capacity: 4 | running: 10)
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063.PUIReactApp : Terminate() end 790892.353520378 (duration 0.503199987229891 ms)
+[RNPS Curl] request 1100000001 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/ems/v2/experiences?age=36&clientId=e7dc936a-4f0c-11ed-856c-6aba6f010f5a&country=US&includeAllLinkedViews=true&language=en-US&psPlus=never_none_false_false_false&psPlusTier=NONE&recsSettings=disabled
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[RNPS Curl] request 1000000002 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/categories/24fc4364-e5bd-43be-943a-714afcc3a5c0?age=36&country=us&language=en&limit=10&offset=0
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.01msec] : ReactApplicationRenderScene.NPXS40063 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ReactApplicationScene.NPXS40063 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.01msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ReactAppModuleScene : AppModuleScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : Render.NPXS40037 : AppScene
+[SceRnpsAppMgr] UnblockAppInstall(): NPXS40063(system_ex,NPXS40063) is unblocked by NPXS40087(appId=0x00000007)
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationRenderScene.NPXS40037 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene.NPXS40037 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactAppModuleScene : AppModuleScene
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549].AppManifest : applicationName : service-hub
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549].AppManifest : applicationVersion : 14.0.0-pre.8-12.2026+48772
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549].AppManifest : jsBackend : HERMES
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549].AppManifest : jscGcHeapMaxSize : 0
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549].AppManifest : enableHttpCache : 
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549].AppManifest : titleId : NPXS40037
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549].AppManifest : enableAccessibility : [textToSpeech,fontEmboldening,fontScaling]
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549].AppManifest : jsdebugger : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549].AppManifest : stopOnMain : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549].AppManifest : reactNativePlaystationVersion : 0.70.6-6.1
+[SceShellUI] I/RNPS.service-hub.NPXS40037 : instance promoted from HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549]
+[RNPS]: Hermes runtime description: HermesRuntime[service-hub (NPXS40037) [fff38e01-6d60-496b-bacf-23c0fc245549]]
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : JSGlobalContextDispose
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : terminated SceRnJs-HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0] thread, count = 11
+MSG AutoMounterWrapper(int32_t sce::AutoMounterWrapper::unblockExternalHddMount(int32_t) 336):
+	Unblocks external hdd mounting by (blockId=0x3).
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : terminated SceRnNm-HERMES TTPoolInstance [546feead-dde9-419a-9cdb-42e36099bef0] thread, count = 11
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] W/RNPS.service-hub.NPXS40037 : JS thread was busy for 59.8575984878698 milliseconds
+[SceShellUI] I/RNPS.service-hub.NPXS40037 : MountApp runApplication
+[SceShellUI] I/RNPS.ReactAppFactory : Populating HERMES TwinTurbo pool. ([HERMES App Pool] available: 2 | capacity: 4 | running: 10)
+[SceShellUI] I/RNPS : PreInit HERMES TTPoolInstance [a4cf4de6-7ca0-4e8b-8b01-551df55a22b1]
+[SceShellUI] I/RNPS.ReactAppFactory : Populating HERMES TwinTurbo pool. ([HERMES App Pool] available: 3 | capacity: 4 | running: 10)
+[SceShellUI] I/RNPS.ReactAppFactory : Populating HERMES TwinTurbo pool. ([HERMES App Pool] available: 4 | capacity: 4 | running: 10)
+[SceShellUI] I/RNPS : PreInit HERMES TTPoolInstance [67217b69-b5ae-4638-81f4-fa7edfeaf685]
+[SceShellUI] I/RNPS : PreInit HERMES TTPoolInstance [60d078cb-ffba-4c60-8d22-57f95e0309d1]
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [67217b69-b5ae-4638-81f4-fa7edfeaf685] : LifecycleStopwatch should already be running, but it is not. Starting now.
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [60d078cb-ffba-4c60-8d22-57f95e0309d1] : LifecycleStopwatch should already be running, but it is not. Starting now.
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [a4cf4de6-7ca0-4e8b-8b01-551df55a22b1] : LifecycleStopwatch should already be running, but it is not. Starting now.
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [a4cf4de6-7ca0-4e8b-8b01-551df55a22b1] : created SceRnJs-HERMES TTPoolInstance [a4cf4de6-7ca0-4e8b-8b01-551df55a22b1] thread, count = 12
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [60d078cb-ffba-4c60-8d22-57f95e0309d1] : created SceRnJs-HERMES TTPoolInstance [60d078cb-ffba-4c60-8d22-57f95e0309d1] thread, count = 14
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [67217b69-b5ae-4638-81f4-fa7edfeaf685] : created SceRnJs-HERMES TTPoolInstance [67217b69-b5ae-4638-81f4-fa7edfeaf685] thread, count = 13
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [a4cf4de6-7ca0-4e8b-8b01-551df55a22b1] : created SceRnNm-HERMES TTPoolInstance [a4cf4de6-7ca0-4e8b-8b01-551df55a22b1] thread, count = 12
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [67217b69-b5ae-4638-81f4-fa7edfeaf685] : created SceRnNm-HERMES TTPoolInstance [67217b69-b5ae-4638-81f4-fa7edfeaf685] thread, count = 13
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [60d078cb-ffba-4c60-8d22-57f95e0309d1] : created SceRnNm-HERMES TTPoolInstance [60d078cb-ffba-4c60-8d22-57f95e0309d1] thread, count = 14
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 672msec since last call) ID=28 TransitionType=CustomImageSlideInRight Degree=Normal NextImageUri=/system_ex/vsh_asset/bg_NPXS40037.dds.zst NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] W/RNPS.service-hub.NPXS40037 : JS thread was busy for 45.2336988573661 milliseconds
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : App : ReactScene
+[RNPS]: Hermes Options:
+EnableEval: false
+InitialSize: 8388608
+SoftLimit: 104857600
+MaxLimit: 134217728
+EnableDebugger: false
+[RNPS]: Hermes runtime description: HermesRuntime[HERMES TTPoolInstance [60d078cb-ffba-4c60-8d22-57f95e0309d1]]
+[RNPS]: Hermes Options:
+EnableEval: false
+InitialSize: 8388608
+SoftLimit: 104857600
+MaxLimit: 134217728
+EnableDebugger: false
+[RNPS]: Hermes runtime description: HermesRuntime[HERMES TTPoolInstance [a4cf4de6-7ca0-4e8b-8b01-551df55a22b1]]
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo" already exists. This command will be overwritten.
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo_HERMES" already exists. This command will be overwritten.
+[RNPS]: Hermes Options:
+EnableEval: false
+InitialSize: 8388608
+SoftLimit: 104857600
+MaxLimit: 134217728
+EnableDebugger: false
+[RNPS]: Hermes runtime description: HermesRuntime[HERMES TTPoolInstance [67217b69-b5ae-4638-81f4-fa7edfeaf685]]
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo" already exists. This command will be overwritten.
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo_HERMES" already exists. This command will be overwritten.
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] W/RNPS : SetDimensions: zero width/height is invalid. App(ReactSceneHostView`1) tag:33 width:0 height:0
+[SceShellUI] W/RNPS : SetDimensions: zero width/height is invalid. StackNavigatorPS(ReactNavigationSceneHostView) tag:19 width:0 height:0
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] I/PSM.UI : [StyleManagerModule] activated
+[SceShellUI] I/PSM.UI : [StyleManagerModule] activated
+[SceShellUI] I/PSM.UI : [StyleManagerModule] activated
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS : createFromParts 4bced896-3083-45fd-91fa-36f7b77c80ef
+[RNPS Curl] request 1200000001 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/ems/v2/experiences?age=36&clientId=336b316f-47eb-11ec-814a-b203dbb7be10&country=US&includeAllLinkedViews=true&language=en-US&psPlus=never_none_false_false_false&psPlusTier=NONE&recsSettings=disabled
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 112msec since last call) ID=29 TransitionType=CustomImageSlideInLeft Degree=Normal NextImageUri=/system_ex/vsh_asset/bg_NPXS40047.dds.zst NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : cancelBackgroundTransition ID=28
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceRnpsAppMgr] BlockAppInstall(): NPXS40063(system_ex,NPXS40063) is blocked by NPXS40087(appId=0x00000007), block_count=1
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : Render.NPXS40063 : AppScene
+[SceShellUI] I/RNPS.ReactAppFactory : Creating app from HERMES TwinTurbo pool. ([HERMES App Pool] available: 3 | capacity: 4 | running: 10)
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationRenderScene.NPXS40063 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene.NPXS40063 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/RNPS.ReactAppFactory : App created from HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97]. ([HERMES App Pool] available: 3 | capacity: 4 | running: 11)
+[SceShellUI] I/PSM.UI : SceneQ : Loaded[0.00msec] : ReactAppModuleScene : AppModuleScene
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97].AppManifest : applicationName : rnps-explore-hub
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97].AppManifest : applicationVersion : 14.0.0+14894
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97].AppManifest : jsBackend : HERMES
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97].AppManifest : jscGcHeapMaxSize : 0
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97].AppManifest : enableHttpCache : 
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97].AppManifest : titleId : NPXS40063
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97].AppManifest : enableAccessibility : [textToSpeech,fontEmboldening,fontScaling]
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97].AppManifest : jsdebugger : True
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97].AppManifest : stopOnMain : False
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97].AppManifest : reactNativePlaystationVersion : 0.70.6-6.68
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : instance promoted from HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97]
+[RNPS]: Hermes runtime description: HermesRuntime[rnps-explore-hub (NPXS40063) [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97]]
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : MountApp runApplication
+MSG AsyncStorageInternal(_getItem, 1275): key(personalize:screensaver:settings) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(personalize:screensaver:settings) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(theme:matchSystem) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(theme:matchSystem) is not found.
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] W/PSM.UI : ** NOTICE: LoadSync : Root : ReactScene
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:template) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:template) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:customTemplates) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:customTemplates) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:editTutorial) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:editTutorial) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:overviewTutorial) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:overviewTutorial) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:layoutMode) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:layoutMode) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:onboardingImpressions) is not found.
+MSG AsyncStorageInternal(_getItem, 1275): key(widget:onboardingImpressions) is not found.
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS.ReactAppFactory : Populating HERMES TwinTurbo pool. ([HERMES App Pool] available: 4 | capacity: 4 | running: 11)
+[SceShellUI] I/RNPS : PreInit HERMES TTPoolInstance [6885cbb7-237a-41ee-964b-074842cb6662]
+[SceShellUI] W/RNPS.HERMES TTPoolInstance [6885cbb7-237a-41ee-964b-074842cb6662] : LifecycleStopwatch should already be running, but it is not. Starting now.
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [6885cbb7-237a-41ee-964b-074842cb6662] : created SceRnJs-HERMES TTPoolInstance [6885cbb7-237a-41ee-964b-074842cb6662] thread, count = 15
+[SceShellUI] I/RNPS.HERMES TTPoolInstance [6885cbb7-237a-41ee-964b-074842cb6662] : created SceRnNm-HERMES TTPoolInstance [6885cbb7-237a-41ee-964b-074842cb6662] thread, count = 15
+ERROR AsyncStorageInternal(_removeItem, 1442): key(widget:layoutMode) has 0 record.
+[RNPS]: Hermes Options:
+EnableEval: false
+InitialSize: 8388608
+SoftLimit: 104857600
+MaxLimit: 134217728
+EnableDebugger: false
+[RNPS]: Hermes runtime description: HermesRuntime[HERMES TTPoolInstance [6885cbb7-237a-41ee-964b-074842cb6662]]
+[SceShellUI] W/PSM.UI : UIConsole.RegisterCommand: Command "rnpsjscoverageinfo" already exists. This command will be overwritten.
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[RNPS]: Evaluating bundle (Bytecode) with the HERMES vm
+[SceShellUI] I/PSM.UI : [StyleManagerModule] activated
+ShellCoreUtil: stat: 0x80020002
+[SceShellUI] W/RNPS.rnps-explore-hub.NPXS40063 : JS thread was busy for 172.798395634745 milliseconds
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellUI] I/RNPS : createFromParts 5ea88fc8-b9b4-4a2f-8a40-e330ba1a5c68
+[RNPS Curl] request 1300000001 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/categories/9d0e6baa-b5ab-496b-ac8d-44de0f631dff?age=36&country=us&language=en&limit=10&offset=0
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request 1300000002 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/categories/24fc4364-e5bd-43be-943a-714afcc3a5c0?age=36&country=us&language=en&limit=10&offset=0
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 464msec since last call) ID=30 TransitionType=CustomImageSlideInLeft Degree=Normal NextImageUri=/system_ex/vsh_asset/bg_NPXS40063.dds.zst NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : cancelBackgroundTransition ID=29
+[SceShellUI] I/RNPS.AccessibilityInfoModule.NPXS40002 : stopAllAnnounce
+[SceShellUI] I/BGLayer : SetBackgroundTransition (Ellapsed 336msec since last call) ID=31 TransitionType=CustomImageSlideInLeft Degree=Normal NextImageUri=/user/appmeta/PPSA25009/pic0.dds?ts=1797733513 NextBlurImageUri= NextFallbackImageUri= OverlayImageUri=  BasematType=None Retry=False UseImageViewerSequence=False Resize2K=False
+[SceShellUI] I/BGLayer : cancelBackgroundTransition ID=30
+[RNPS Curl] request e00000035 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/products/EP2187-PPSA25009_00-BLUEPRINCE000000?age=36&beta=cronos&country=US&includeConcept=false&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[SceShellCore] VM Stats: RSS 1197.5 0.0, kernel 391.7 0.0, wire count 449.3 0.0, swap out 1.0, page table CPU 5080/8192 GPU 147/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  98.5/ 749.8   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 713.1/4156.7   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  16.9/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  50.4/ 766.6   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  11.9/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  49.1/ 134.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.4/ 131.2   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM   4.1/  18.7   0.0/   0.0 elfldr.elf
+[SceShellCore] FMEM   3.6/  18.8   0.0/   0.0 ftpsrv.elf
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[RNPS Curl] request e00000036 failed: Couldn't resolve host name
+  url: https://ps5.np.playstation.net/api/catalog/v2/concepts/10012002?age=36&beta=cronos&country=US&language=en-US&storeFront=PS5
+[RNPS Curl] Could not resolve host: ps5.np.playstation.net
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceShellCore] VM Stats: RSS 1199.7 0.0, kernel 391.7 0.0, wire count 449.4 0.0, swap out 1.0, page table CPU 5075/8192 GPU 144/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  98.5/ 749.8   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 715.3/4160.8   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  16.9/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  50.5/ 766.6   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  11.9/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  49.1/ 134.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.4/ 131.2   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM   4.1/  18.7   0.0/   0.0 elfldr.elf
+[SceShellCore] FMEM   3.6/  18.8   0.0/   0.0 ftpsrv.elf
+[SceShellCore] Libc Heap Status: free 38%, in-use 4533.9 KB, trend -1.3 KB/min, peak 6864.5 KB, when 808 [sec]
+[SceSystemStateMgr] Power Mode Change: NAVIGATION_ACTIVE_1
+[AvControl] Waiting for the pstate event 
+[Syscore Umd] Set memory pstate (hasRunningGame=0, hasRunningMiniApp=0, isSplashDisplayed=0
+[AvControl] Waiting for the pstate event : done
+[SceSystemStateMgr] CPU                                     HLT GC     GFX  F    U   ID       FAN BAPM
+[SceSystemStateMgr]  800  800  800  800 3200 3200 3200 3200   1   gen2  900  750 425 00840f80   0 off
+<118>[elfldr.elf] socksrv.c:246:recv: No such file or directory
+dipsw(161) == 0 NPTXO Path Enabled
+[NPTXO] ==== stats /system/vsh/app/NPXS40112/eboot.bin ====
+[NPTXO] ==================================
+[NPTXO] proc_name: eboot.bin(87), exec_time: 5804 usec (category=unknown)
+<87> EXEC /system/vsh/app/NPXS40112/eboot.bin [unspecified], vm#0, dmem#0 abi=native category=unknown <830017 msec>
+[NPTXO] sys_execve(, appid=0) end: 830022081 usec
+[SceShellCore] VM Stats: RSS 1200.3 0.0, kernel 391.7 0.0, wire count 448.8 0.0, swap out 1.0, page table CPU 5085/8192 GPU 144/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  98.5/ 749.8   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 715.8/4160.2   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  16.9/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  50.5/ 766.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  12.0/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  49.1/ 134.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.4/ 131.2   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM   4.0/  18.6   0.0/   0.0 elfldr.elf
+[SceShellCore] FMEM   3.6/  18.8   0.0/   0.0 ftpsrv.elf
+[SceShellCore] VM Stats: RSS 1203.5 0.0, kernel 391.9 0.0, wire count 448.9 0.0, swap out 1.0, page table CPU 5089/8192 GPU 144/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  98.5/ 749.8   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 715.8/4160.2   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  16.9/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  50.5/ 766.5   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  12.0/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  49.1/ 134.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.4/ 131.2   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM   4.0/  18.6   0.0/   0.0 elfldr.elf
+[SceShellCore] FMEM   3.6/  18.8   0.0/   0.0 ftpsrv.elf
+[SceShellCore] FMEM   3.2/  18.6   0.0/   0.0 payload.elf
+[SceHidConfigService] PERIODIC_DOWNLOAD_INTERVAL_SEC={86400} elapsed={840} isFirstTime={1}
+[SceHidConfigService] start DownloadFile
+[SceHidConfigService] PERIODIC_DOWNLOAD_INTERVAL_SEC={86400} elapsed={840} isFirstTime={1}
+[SceHidConfigService] start DownloadFile
+[SceHidConfigService] PERIODIC_DOWNLOAD_INTERVAL_SEC={86400} elapsed={840} isFirstTime={1}
+[SceHidConfigService] start DownloadFile
+[SceHidConfigService] PERIODIC_DOWNLOAD_INTERVAL_SEC={86400} elapsed={840} isFirstTime={1}
+[SceHidConfigService] start DownloadFile
+[SceHidConfigService] DownloadFileInternal : [NotificationRevokeList]
+[SceHidConfigService] ifModifiedSince={}
+[SceHidConfigService] SERVER_URL={https://ps5cel.np.dl.playstation.net/hid_config_notification_list.xml}
+[SceHidConfigService] DownloadFileInternal : [RevokeList]
+[SceHidConfigService] ifModifiedSince={}
+[SceHidConfigService] SERVER_URL={https://ps5cel.np.dl.playstation.net/hid_config.xml}
+[SceHidConfigService] DownloadFileInternal : [M2SsdDevicelist]
+[SceHidConfigService] ifModifiedSince={}
+[SceHidConfigService] SERVER_URL={https://envelope2.np.dl.playstation.net/envelope2/m2ssddevicelist/np/v00/m2-ssd-devicelist.env}
+[SceHidConfigService] DownloadFileInternal : [PlayGo]
+[SceHidConfigService] ifModifiedSince={Tue, 02 Sep 2025 05:06:38 +0000}
+[SceHidConfigService] SERVER_URL={https://envelope2.np.dl.playstation.net/envelope2/playgo/np/v01/playgo.env}
+[SceHidConfigService] W:\Build\J03984647\vsh\shell\shell_core\hid_config_service\http_client.cpp(141) Get: HCS_ISOK::0x804101e6
+[SceHidConfigService] W:\Build\J03984647\vsh\shell\shell_core\hid_config_service\http_client.cpp(141) Get: HCS_ISOK::0x804101e6
+[SceHidConfigService] W:\Build\J03984647\vsh\shell\shell_core\hid_config_service\http_client.cpp(141) Get: HCS_ISOK::0x804101e6
+[SceHidConfigService] W:\Build\J03984647\vsh\shell\shell_core\hid_config_service\hid_config_service_manager.cpp(290) DownloadFileInternal: HCS_ISOK::0x804101e6
+[SceHidConfigService] W:\Build\J03984647\vsh\shell\shell_core\hid_config_service\hid_config_service_manager.cpp(290) DownloadFileInternal: HCS_ISOK::0x804101e6
+[SceHidConfigService] W:\Build\J03984647\vsh\shell\shell_core\hid_config_service\hid_config_service_manager.cpp(290) DownloadFileInternal: HCS_ISOK::0x804101e6
+[SceHidConfigService] W:\Build\J03984647\vsh\shell\shell_core\hid_config_service\hid_config_service_manager.cpp(420) Run: HCS_CONTINUE::0x804101e6
+[SceHidConfigService] PERIODIC_CHECK_INTERVAL_SEC={420}
+[SceHidConfigService] W:\Build\J03984647\vsh\shell\shell_core\hid_config_service\hid_config_service_manager.cpp(420) Run: HCS_CONTINUE::0x804101e6
+[SceHidConfigService] PERIODIC_CHECK_INTERVAL_SEC={420}
+[SceHidConfigService] W:\Build\J03984647\vsh\shell\shell_core\hid_config_service\hid_config_service_manager.cpp(420) Run: HCS_CONTINUE::0x804101e6
+[SceHidConfigService] PERIODIC_CHECK_INTERVAL_SEC={420}
+[SceHidConfigService] W:\Build\J03984647\vsh\shell\shell_core\hid_config_service\http_client.cpp(141) Get: HCS_ISOK::0x804101e6
+[SceHidConfigService] W:\Build\J03984647\vsh\shell\shell_core\hid_config_service\hid_config_service_manager.cpp(290) DownloadFileInternal: HCS_ISOK::0x804101e6
+[SceHidConfigService] W:\Build\J03984647\vsh\shell\shell_core\hid_config_service\hid_config_service_manager.cpp(420) Run: HCS_CONTINUE::0x804101e6
+[SceHidConfigService] PERIODIC_CHECK_INTERVAL_SEC={420}
+[SceShellCore] Libc Heap Status: free 38%, in-use 4534.5 KB, trend -22.3 KB/min, peak 6864.5 KB, when 841 [sec]
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Render.NPXS40063 : AppScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationRenderScene.NPXS40063 : RenderScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationScene.NPXS40063 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactAppModuleScene : AppModuleScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Render.NPXS40047 : AppScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationRenderScene.NPXS40047 : RenderScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationScene.NPXS40047 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactAppModuleScene : AppModuleScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Render.NPXS40037 : AppScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationRenderScene.NPXS40037 : RenderScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationScene.NPXS40037 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: ReactAppModuleScene : AppModuleScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Root : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[4.23msec] : Render.NPXS40063 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Root : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Render.NPXS40063 : AppScene
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063.PUIReactApp : Terminate() start 852132.645573318
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063.OnTerminate : ReactContexts to be finalized. (2)
+[SceShellUI] I/RNPS.ReactAppFactory : App terminated. ([HERMES App Pool] available: 4 | capacity: 4 | running: 10)
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063.PUIReactApp : Terminate() end 852133.797973289 (duration 1.15239997080062 ms)
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : JSGlobalContextDispose
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : terminated SceRnJs-HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97] thread, count = 14
+MSG AutoMounterWrapper(int32_t sce::AutoMounterWrapper::unblockExternalHddMount(int32_t) 336):
+	Unblocks external hdd mounting by (blockId=0x3).
+[SceShellUI] I/RNPS.rnps-explore-hub.NPXS40063 : terminated SceRnNm-HERMES TTPoolInstance [bb0f8ba8-48f0-4d53-8ad4-8d17e4e6dc97] thread, count = 14
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.03msec] : ReactApplicationRenderScene.NPXS40063 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ReactApplicationScene.NPXS40063 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.02msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ReactAppModuleScene : AppModuleScene
+[SceRnpsAppMgr] UnblockAppInstall(): NPXS40063(system_ex,NPXS40063) is unblocked by NPXS40087(appId=0x00000007)
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: Main : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.50msec] : Render.NPXS40047 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Main : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Render.NPXS40047 : AppScene
+[SceShellUI] I/RNPS.elysion.NPXS40047.PUIReactApp : Terminate() start 852162.417972566
+[SceShellUI] I/RNPS.elysion.NPXS40047.OnTerminate : ReactContexts to be finalized. (3)
+[SceShellUI] I/RNPS.ReactAppFactory : App terminated. ([HERMES App Pool] available: 4 | capacity: 4 | running: 9)
+[SceShellUI] I/RNPS.elysion.NPXS40047 : JSGlobalContextDispose
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/RNPS.elysion.NPXS40047.PUIReactApp : Terminate() end 852163.363972542 (duration 0.945999976131134 ms)
+[SceShellUI] I/RNPS.elysion.NPXS40047 : terminated SceRnJs-HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d] thread, count = 13
+[PUBSUB] [ERROR] redisSubscribeCallback unexpectedly called without a PubSubClient or reply. This typically means the PubSubClient is being disconnected / destroyed with subscriptions not unsubscribed
+[PUBSUB] [ERROR] redisSubscribeCallback unexpectedly called without a PubSubClient or reply. This typically means the PubSubClient is being disconnected / destroyed with subscriptions not unsubscribed
+MSG AutoMounterWrapper(int32_t sce::AutoMounterWrapper::unblockExternalHddMount(int32_t) 336):
+	Unblocks external hdd mounting by (blockId=0x3).
+[SceShellUI] I/RNPS.elysion.NPXS40047 : terminated SceRnNm-HERMES TTPoolInstance [ab39f354-25d7-4b27-bd60-ab95c47c0b5d] thread, count = 13
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.03msec] : ReactApplicationRenderScene.NPXS40047 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ReactApplicationScene.NPXS40047 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.02msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ReactAppModuleScene : AppModuleScene
+[SceRnpsAppMgr] UnblockAppInstall(): NPXS40047(system_ex,NPXS40047) is unblocked by NPXS40087(appId=0x00000007)
+[SceShellUI] I/PSM.UI : ** Unload enqueue: StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : ** Unload enqueue: App : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.45msec] : Render.NPXS40037 : AppScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : StackNavigatorPS : ReactNavigationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : App : ReactScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : Render.NPXS40037 : AppScene
+[SceShellUI] I/RNPS.service-hub.NPXS40037.PUIReactApp : Terminate() start 852195.702471725
+[SceShellUI] I/RNPS.service-hub.NPXS40037.OnTerminate : ReactContexts to be finalized. (4)
+[SceShellUI] I/RNPS.ReactAppFactory : App terminated. ([HERMES App Pool] available: 4 | capacity: 4 | running: 8)
+[SceShellUI] I/RNPS.ReactAppFactory : Delaying HERMES TwinTurbo Pool population for 500ms.
+[SceShellUI] I/RNPS.service-hub.NPXS40037.PUIReactApp : Terminate() end 852196.347171709 (duration 0.64469998376444 ms)
+[SceShellUI] I/RNPS.service-hub.NPXS40037 : JSGlobalContextDispose
+[SceShellUI] I/RNPS.service-hub.NPXS40037 : terminated SceRnJs-HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549] thread, count = 12
+[PUBSUB] [ERROR] redisSubscribeCallback unexpectedly called without a PubSubClient or reply. This typically means the PubSubClient is being disconnected / destroyed with subscriptions not unsubscribed
+[PUBSUB] [ERROR] redisSubscribeCallback unexpectedly called without a PubSubClient or reply. This typically means the PubSubClient is being disconnected / destroyed with subscriptions not unsubscribed
+MSG AutoMounterWrapper(int32_t sce::AutoMounterWrapper::unblockExternalHddMount(int32_t) 336):
+	Unblocks external hdd mounting by (blockId=0x3).
+[SceShellUI] I/RNPS.service-hub.NPXS40037 : terminated SceRnNm-HERMES TTPoolInstance [fff38e01-6d60-496b-bacf-23c0fc245549] thread, count = 12
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.03msec] : ReactApplicationRenderScene.NPXS40037 : RenderScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ReactApplicationScene.NPXS40037 : ReactApplicationScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.02msec] : ReactApplicationScene : ReactApplicationStackScene
+[SceShellUI] I/PSM.UI : SceneQ : Unloaded[0.00msec] : ReactAppModuleScene : AppModuleScene
+[SceRnpsAppMgr] UnblockAppInstall(): NPXS40037(system_ex,NPXS40037) is unblocked by NPXS40087(appId=0x00000007)
+[SceShellCore] VM Stats: RSS 1172.1 0.0, kernel 392.1 0.0, wire count 449.2 0.0, swap out 1.0, page table CPU 4873/8192 GPU 144/8192
+[SceShellCore] FMEM   1.8/   4.3   0.0/   0.0 NPXS40095 SceSysAvControl.elf
+[SceShellCore] FMEM  15.1/ 104.0   0.0/   0.0 NPXS45091 SceSysCore.elf
+[SceShellCore] FMEM  22.3/  51.0   0.0/   0.0 NPXS40096 orbis_audiod.elf
+[SceShellCore] FMEM   8.2/  33.6   0.0/   0.0 NPXS40135 AgcCompositor.elf
+[SceShellCore] FMEM  98.5/ 749.8   0.0/   0.0 NPXS40082 SceShellCore
+[SceShellCore] FMEM 684.2/3729.3   0.0/   0.0 NPXS40087 SceShellUI
+[SceShellCore] FMEM   5.0/  20.3   0.0/   0.0 NPXS40100 SceAvCapture
+[SceShellCore] FMEM  13.8/  88.0   0.0/   0.0 NPXS40102 SceRemotePlay
+[SceShellCore] FMEM   4.3/  34.9   0.0/   0.0 NPXS40091 SceUpdatePupUtil
+[SceShellCore] FMEM  10.7/  45.2   0.0/   0.0 NPXS40142 SceGameLiveStreaming
+[SceShellCore] FMEM  39.3/ 108.4   0.0/   0.0 NPXS40109 ScePartyDaemon
+[SceShellCore] FMEM   6.8/  42.9   0.0/   0.0 NPXS40039 SceMediaCoreServer
+[SceShellCore] FMEM   7.4/  34.8   0.0/   0.0 NPXS40153 ScePsNowClientDaemon
+[SceShellCore] FMEM   4.4/  20.6   0.0/   0.0 NPXS40112 SceSpZeroConf
+[SceShellCore] FMEM   3.8/  20.3   0.0/   0.0 NPXS40101 SceSocialScreenMgr
+[SceShellCore] FMEM  16.9/  82.6   0.0/   0.0 NPXS40094 SceVoiceAndAgent
+[SceShellCore] FMEM  15.0/ 171.1   0.0/   0.0 NPXS40109 webrtc_daemon.self
+[SceShellCore] FMEM   5.9/  30.8   0.0/   0.0 NPXS40028 SceRedisServer
+[SceShellCore] FMEM  50.7/ 766.7   0.0/   0.0 NPXS40000 SceJSCd
+[SceShellCore] FMEM  12.0/  47.0   0.0/   0.0 NPXS40085 SceSystemLogger2
+[SceShellCore] FMEM   4.1/  26.8   0.0/   0.0 NPXS40173 SceVrTrackerDaemon
+[SceShellCore] FMEM   8.2/ 150.6   0.0/   0.0 NPXS40210 SceDiscordDaemon
+[SceShellCore] FMEM   2.8/  13.7   0.0/   0.0 NPXS45093 fs_cleaner.elf
+[SceShellCore] FMEM  21.5/ 486.8   0.0/   0.0 NPXS40039 SceVideoCore2K
+[SceShellCore] FMEM  49.1/ 134.9   0.0/   0.0 NPXS40087 SceNKUIProcess
+[SceShellCore] FMEM  49.4/ 131.2   0.0/   0.0 NPXS40087 SceNKNetworkProcess
+[SceShellCore] FMEM   4.0/  18.6   0.0/   0.0 elfldr.elf
+[SceShellCore] FMEM   3.6/  18.8   0.0/   0.0 ftpsrv.elf
+[SceShellCore] FMEM   3.2/  18.6   0.0/   0.0 payload.elf
+dipsw(161) == 0 NPTXO Path Enabled
+[NPTXO] ==== stats /system/vsh/app/NPXS40112/eboot.bin ====
+[NPTXO] ==================================
+[NPTXO] proc_name: eboot.bin(88), exec_time: 4138 usec (category=unknown)
+<88> EXEC /system/vsh/app/NPXS40112/eboot.bin [unspecified], vm#0, dmem#0 abi=native category=unknown <863580 msec>
+[NPTXO] sys_execve(, appid=0) end: 863584923 usec
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(464) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client_request_for_ppr.cpp(258) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(84) Failed(ret=0x804101e6)
+[PFAuthClient][ERROR]pf_auth_client.cpp(90) Notified error:(0x804101e6)
+[SceLncService] W:\Build\J03984647\vsh\shell\shell_core\lnc_service\lnc_util_ipc_event_handler.cpp(43) create: LNC_RTRACE::0x80aa000c
+<118>[kstuff.elf] kstuff-ng: args ok rwpair=3/4 kpipe=ffffac99002d6400
+<118>[kstuff.elf] kstuff-ng: preparing FPKG resume gate
+<118>[kstuff.elf] kstuff-ng: fpkg-resume: resident probe enter fw=1400 getpid=8152405c0 gate=8152405c7
+<118>[kstuff.elf] kstuff-ng: fpkg-resume: resident probe return=0x53
+<118>[kstuff.elf] kstuff-ng: fpkg-resume: gate prepared; timeout_us=60000000
+<118>[kstuff.elf] kstuff-ng: fpkg_manager_prepare_resume_gate -> 0
+<118>[kstuff.elf] kstuff-ng: entering core_main
+<118>[kstuff.elf] kstuff-ng: core_main entry
+<118>[kstuff.elf] kstuff-ng: r0gdb_init ok, kekcall check
+<118>[kstuff.elf] kstuff-ng: libkernel kekcall gate=8152405c7
+<118>[kstuff.elf] kstuff-ng: kekcall ok
+<118>[kstuff.elf] kstuff-ng: DIAG shellcore_patches n=35 ptr=20033e360
+<118>[kstuff.elf] kstuff-ng: DIAG TSS read start: TSS(0)=0xffffffffc4e47000 read_addr=0xffffffffc4e4703c
+<118>[kstuff.elf] kstuff-ng: DIAG TSS read ok; IDT read start: IDT=0xffffffffc4e44300
+<118>[kstuff.elf] kstuff-ng: DIAG IDT int1 ok
