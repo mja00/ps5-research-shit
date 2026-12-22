@@ -90,3 +90,14 @@ elfldr-bootstrap/klogtail/klog_1400.txt
 14.22/kstuff-swarm/*.c
 14.22/kstuff-swarm/kstuff_*.h
 14.22/kstuff-swarm/kstuff_offset_list.txt
+
+# === session cruft: cookie jars (contain session secrets), klog dumps, backups, build output ===
+cookie.jar.db*
+*_klog*.txt
+*.filtered.txt
+*.bak
+*.bak-*
+dist/
+*.pkg
+*.elf.lzma
+*.out

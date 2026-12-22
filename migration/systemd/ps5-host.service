@@ -1,0 +1,22 @@
+[Unit]
+Description=PS5 tester host (DNS 53 + HTTPS 443 + HTTP 80 bootstrapper)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Needs root to bind 53/80/443. host.py spawns fakedns (with --noforward after
+# the patch) and serves the exploit page + bootstrapper.
+User=root
+WorkingDirectory=/opt/ps5-host
+# PS5_IP is filled by migrate.sh; empty = auto-detect via local_ip().
+Environment=PS5_IP=__PUBLIC_IP__
+ExecStart=/usr/bin/python3 /opt/ps5-host/host.py
+Restart=always
+RestartSec=3
+# host.py writes its own logs/host.log; capture stray stdout/stderr separately.
+StandardOutput=append:/opt/ps5-host/logs/systemd-host.out
+StandardError=append:/opt/ps5-host/logs/systemd-host.err
+
+[Install]
+WantedBy=multi-user.target

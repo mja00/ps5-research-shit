@@ -11,7 +11,7 @@
 #define PC_IP   "192.168.48.64"
 #define PC_PORT 9099
 #define CHUNK   0x1000            // page-sized, pipe-safe
-#define SPAN    0x1800000         // 24 MB of .data/.bss from DATA_BASE
+#define SPAN    0x3200000         // 50 MB of .data/.bss from DATA_BASE (covers idt/tss/gdt/pcpu @ 0x2f0xxxx)
 
 static int send_all(int s, const void *p, size_t n) {
   const char *b = p; size_t off = 0;

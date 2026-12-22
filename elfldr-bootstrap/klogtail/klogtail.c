@@ -15,6 +15,9 @@
 //
 // Build:  make           (needs PS5_PAYLOAD_SDK; links -lkernel_sys for sysctl)
 // Run  :  recv_klog.py on PC first, then send klogtail.elf to elfldr :9021.
+//
+// klogtail_listen.elf (-DKLOG_LISTEN) listens on the console's :9099 instead, so a
+// shared build works on any network: send it, then `recv_klog.py --connect <PS5_IP>`.
 
 #include <ps5/kernel.h>
 #include <sys/types.h>
@@ -56,12 +59,26 @@ int main(void) {
   size_t got = CAP;
   int first_rc = sysctlbyname("kern.msgbuf", buf, &got, NULL, 0);
 
-  int s = socket(AF_INET, SOCK_STREAM, 0);
-  if (s < 0) return 1;
   struct sockaddr_in sa; memset(&sa, 0, sizeof(sa));
   sa.sin_family = AF_INET; sa.sin_port = htons(PC_PORT);
+#ifdef KLOG_LISTEN
+  int srv = socket(AF_INET, SOCK_STREAM, 0);
+  if (srv < 0) return 1;
+  int one = 1;
+  setsockopt(srv, SOL_SOCKET, SO_REUSEADDR, &one, sizeof(one));
+  sa.sin_addr.s_addr = htonl(INADDR_ANY);
+  if (bind(srv, (struct sockaddr*)&sa, sizeof(sa)) < 0 || listen(srv, 1) < 0) { close(srv); return 2; }
+  // A dropped receiver can reconnect without resending the payload.
+  for (;;) {
+  int s = accept(srv, NULL, NULL);
+  if (s < 0) continue;
+  prev_len = 0xffffffffu;
+#else
+  int s = socket(AF_INET, SOCK_STREAM, 0);
+  if (s < 0) return 1;
   inet_pton(AF_INET, PC_IP, &sa.sin_addr);
   if (connect(s, (struct sockaddr*)&sa, sizeof(sa)) < 0) { close(s); return 2; }
+#endif
 
   struct { char magic[8]; uint32_t fw; int32_t rc; } hdr;
   memcpy(hdr.magic, "PS5KLOG1", 8);
@@ -82,5 +99,8 @@ int main(void) {
     usleep(POLL_US);
   }
   close(s);
+#ifdef KLOG_LISTEN
+  }
+#endif
   return 0;
 }

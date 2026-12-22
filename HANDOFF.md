@@ -2,6 +2,124 @@
 
 **Date:** 2026-12-20 · **Status:** Full jailbreak + AniketosHEN working; FPKG in progress; hit-rate tuning ongoing.
 
+---
+
+## ⏩ UPDATE 2026-12-21 morning
+
+- **p2heal2 verified:** Blue Prince launch → back out → relaunch works (unmount deadlock fixed).
+- **License screen explained:** main profile `0x1336c9c7` has a real expired PS Plus entitlement for
+  PPSA25009 (`entitlement4.db`, type 5, inactive 2026-06-15) that shadows the fake RIF. Second profile
+  `0x1336c9c8` gets past license + mount and fails **CE-100008-9**:
+  `self_pager_activate 2007 sceSblAuthMgrAuthHeader returned unexpected error 46`,
+  `kern_get_self_auth_info error 46`, `sceSblACMgrGetFsSandboxType(...eboot.bin) failed 0x80020008`
+  (`elfldr-bootstrap/klogtail/exec8_klog.txt.cumulative`). Next wall = **FSELF on no-TF**.
+- **FSELF P3 (`KSTUFF_FSELF_P3`, uncommitted, design `14.22/fself-notf-14.00.md`):** always-armed poison of
+  `auth sm sx` (kdata+0x20a4648). fself2: installs clean, handovers=0, Minecraft OK; Blue Prince **execs**
+  (`EXEC /app0/eboot.bin ... native_game`) then the console livelocks ~3 s later (contenders spin on #GP
+  while the holder sleeps in SAMU). Fix in progress: native sleep + native-unlock handoff → fself3.
+- **🎉 BLUE PRINCE BOOTS (combo3, 2026-12-21 ~19:05):** root cause of the post-exec hard hang = fake-signed
+  modules with SELF header word +8 = `0x10000101` (PS5Util.prx, fakelib/libSceAgc, libSceAgcDriver, libScePsml)
+  taking the kernel XO (execute-only) load route. Fix `KSTUFF_FSELF_P3_NOXO` adds the FSELF PAID
+  (0x3100000000000002) to the kernel no-XO PAID list (kdata+0x20a4690) under auth sm sx. Build
+  `elfldr-bootstrap/kstuff_1400_combo3.elf` = fself8 diag + KlogKernel + PrxPath NOXO + P3Concurrency D1-D4
+  and watchdog (uncommitted; patch `dist/swarm/Combo3.patch` vs 1b4e0d9, tree /tmp/kswarm/Combo3). klogk
+  self-disabled on 14.00 (`msgbuf not found ... magic=0x63062 size=0x17fb8`; failing check unknown).
+  Swarm docs: `14.22/swarm-{PrxPath,PkgDiff,P3Concurrency,KlogKernel,GameplayMounts}.md`.
+- **🎉 FIRST fPKG BOOT ON 14.00 (fself5, 12:58):** Katamari (PPSA21906, backup PKG, main profile) booted with
+  `kstuff_1400_fself5.elf` (P2 + FSELF P3, uncommitted in kstuff-ng/src). Klog: `first FSELF event`, trace shows
+  verify swapped / loadable emulated / segment / block / multi emulated, `native=0 deny=0 last_fail=0x0`,
+  `EXEC /app0/eboot.bin [user] ... native_game`. Log: `elfldr-bootstrap/klogtail/fself5launch_klog.txt.cumulative`.
+  fself3/fself4 panics were most likely the stack-resident 0x6a0 header backup (moved to shared area in fself5)
+  [INFERENCE]. Blue Prince on fself5 not yet tested.
+- Outside reports: MotoSquid saw `a63e702` + AniketosHEN crash ShellUI ~6 s after Toolbox injection
+  (`CE-108262-9`; `ceb9959` fine). Not yet reproduced here.
+
+## ⏩ RESUME HERE (2026-12-21 night) — kstuff FPKG on 14.00
+
+**State:** kstuff installs cleanly on 14.00 (no-TF build) and a backup PKG (Blue Prince PPSA25009,
+plaintext `PPRPLAIN-NOAUTH`) **mounts and reaches launch**. Code: `mja00/kstuff-ng` `feat/14.00-no-tf`
+@ `a63e702` (all pushed). Full log of the work: `14.22/swarm-synthesis-nondr.md` (+ `kstuff-rik-probe-result.md`).
+
+**Next fire (after a cold boot):** `scripts/fire_kstuff.sh elfldr-bootstrap/kstuff_1400_p2heal2.elf p2heal2`
+- Install log must show `DIAG FPKG P2 lock SblPfs:sx ... (armed per nmount)` (p2heal had a byte-swapped
+  name check → P2 off; fixed a63e702, verified against the dump).
+- Then: launch Blue Prince → expect license msg; back out → expect `DIAG P2 cleanup planted=1 emulated=1`,
+  `life ... sbl_armed=0 kms_armed=0`; launch again → must reach the license msg, not freeze.
+- Run a klog receiver + size guard during launches (unmount storms can write 400+ MB).
+
+**Build:** `PS5_PAYLOAD_SDK=/tmp/ps5sdk/ps5-payload-sdk make FPKG_FW_14_PLUS=1 KSTUFF_KELF_NO_TF=1
+KSTUFF_FPKG_P2=1 "FPKG_A53_LD=$PS5_PAYLOAD_SDK/bin/clang -fuse-ld=lld -Wl,--image-base=0"` (SDK v0.50 in /tmp
+— re-download if /tmp was wiped; libsqlite3.a built from the cargo-registry sqlite amalgamation).
+
+**Key facts learned:**
+- Retail HV turns any CPL0 #DB and any guest DR write into #SX → all TF/DR-based kstuff is dead on 14.xx.
+- Replacements: r0gdb kernel calls via int9 + ret into add_rsp_iret; KELF CR3 via savectx/resumectx;
+  UELF gadgets return via jmp_int3 (#BP); FPKG hooks via sx lock-owner poisoning (#GP) + return hijack
+  (verifyImage, get_xts/cmac_index, ClearKey, cleanup handshake); max_prot widening for remote mprotect.
+- 14.00 .text == 14.22 only in the low entry region; upstream `14_00.h` is correct (earlier "fixes" reverted).
+- KELF #GP entry shares TSS IST3 with r0gdb's int9 gate → no r0gdb kernel calls after H9 (pool frozen).
+- A53 FPKG patch installs fine on 14.00.
+
+**Open blockers:**
+1. Verify p2heal2 (second-launch freeze fix, cc68dc8).
+2. License: `SetEndTime() ret = 80e9000f` (ShellCore expiry check; likely a time-limited PS Plus RIF on an
+   offline console). Plan in `14.22/npdrm-license-14.00.md`: emulate npdrm ioctls 0xC0204E0D/0E/16 at the
+   int3 ioctl hook (integer-only crypto).
+3. Not done on 14.00: FSELF (fake-signed eboots; verifyHeader), legacy fake-key fPKG (verifySuperBlock +
+   crypt service), npdrm. Another dev is working on verifySuperBlock/crypto for 14.10.
+
+## ⏩ SESSION UPDATE (2026-12-20 late) — details in `14.22/*.md`
+
+**All public-code flags reverted to safe defaults (proven path byte-identical). Nothing committed.**
+
+1. **Loader hit-rate (banked):** `FD17_FRESH=false` is correct — R9-free ~48% calibration vs R15-free
+   ~10%. Already the default.
+2. **Race-free entry CVE-2024-44308 — DEAD END from User's Guide.** Proven arbitrary R/W in jsc
+   (23/23), full port built — but the WebView has **JIT DISABLED** (`WebAssembly` undefined on-console;
+   self-calib victimIdx=-1). A DFG JIT bug can NEVER fire there. `USE_CVE_ENTRY=false`. Any future
+   race-free entry MUST be non-JIT (WebCore/DOM/LLInt). See `14.22/CVE-2024-44308-PORT-STATUS.md`.
+3. **kstuff FPKG — 4 verified offset fixes + real wall.** Fixed malloc (-0xbb430), mov_rax_cr3
+   (-0x3edd51), syscall_after (-0x8f758a), syscall_before (-0x8f75ac) in `offsets/14_00.h` (rizin-
+   verified; malloc was garbage = original H2a panic). STILL panics: real wall is the **first
+   `run_in_kernel`** (r0gdb `int 9` kernel-exec), fails on 14.00's first use (works 10.x-13.x). NOT an
+   offset. See `14.22/kstuff-offset-fixes-14.00.md`; captured `dumps/14.00/kernel_14.00.bin` (50MB
+   real .data); diag builds `elfldr-bootstrap/kstuff_1400_{h2diag,kfdiag}.elf`.
+4. **Reclaim conversion (ready=1→hit = 12%) root cause FOUND + fix staged.** Probabilistic
+   (p24/tbB/c2 don't predict it); `slot=-1` = kfake run never forms because at firstDup!=14 the tail
+   (d9b/R9 donors) and readback (d15b) need donors at different times but the groom frees once. Fix:
+   `FD17_DUAL_DONOR` (default-off) adds a 2nd GPU-shm donor (shm3Fd) freed before d15b, fully gated
+   (proven path byte-identical off). NOT yet A/B'd. **Next: loader up → `FD17_DUAL_DONOR=true`, drive
+   a batch, compare P756F `ok=1` + new P756# `dualDonor=1` marker.** See
+   `14.22/fd17-reclaim-conversion-diagnosis.md`.
+
+5. **kstuff wall localized: kernel-mode #DB, not int9 (RIK probe).** int9 → kernel RIP/RSP works
+   on 14.00 (RIK1 OK); the TF single-step #DB never returns (RIK2 panics). [INFERENCE] HV swallows
+   guest #DB (NMI-emulation path). All TF-based r0gdb (rdmsr/wrmsr/trace/kfncall) must move to
+   int9 + kernel ROP; kstuff runtime int1 hooks are suspect too. See `14.22/kstuff-rik-probe-result.md`.
+   Fire 2: ROP return to user + kernel GS via set_user_gsbase WORK; kernel malloc on the IST stack
+   panics. Fire 3: a 14.22-address leaf call panicked → **14.00 .text ≠ 14.22 above the entry
+   region**; the earlier 4 "offset fixes" were wrong and are reverted (upstream 14_00.h is right).
+   Fire 4: kernel malloc via int9+ret chain WORKS. r0gdb ported to ROP for fw>=14.00 (kfncall,
+   read_cr3 via savectx). Fire 5 full chain reached H9 (runtime IDT hooks installed) then panicked.
+   **Next: fire `elfldr-bootstrap/kstuff_1400_rop2.elf`** (H10-H16 markers around hook go-live) with
+   `scripts/fire_kstuff.sh`. rop2b reached H12 and died on the first hooked syscall: KELF's own trap
+   path TF-steps CR3 reads/writes. Ported to savectx/resumectx (`KSTUFF_KELF_NO_TF=1`).
+   notf2: hooks work without TF (getppid kekcall round trip OK). But every other hook uses kernel DR
+   breakpoints (#DB) → background mprotect etc. panic. **Next: `scripts/fire_kstuff.sh
+   elfldr-bootstrap/kstuff_1400_safe.elf safe`** (kekcall + ShellCore patches only). safe reached all 35
+   ShellCore patches then died in the fpkg hook installer; swarm fixes in. **Next:
+   `scripts/fire_kstuff.sh elfldr-bootstrap/kstuff_1400_safe2.elf safe2`.** Plan + HV #SX finding:
+   `14.22/swarm-synthesis-nondr.md`.
+
+**kstuff 14.00 work is tracked publicly:** https://github.com/mja00/kstuff-ng branch
+`feat/14.00-no-tf` (fork of EchoStretch/kstuff-ng; local remote `mja00` in `kstuff-ng/src`).
+
+**Uncommitted (no-commit rule):** 4 offset fixes + diag markers in `kstuff-ng/src`; `FD17_DUAL_DONOR`
+code in `payload.probe757.js` + `index.html` flag (default-off); CVE port files (all
+`USE_CVE_ENTRY`-gated off); `14.22/*.md` findings; `galberik-userland/drive_loader.py`.
+
+---
+
 > Read `CLAUDE.md` first: **no 14.00 kernel dumps/sprx exist to request — everything is dumped from the console itself.** Static RE uses `14.22/kernel.elf` as a proxy (`.text`-identical to 14.00, but **`.data`/offsets differ** — 38/78 core offsets changed).
 
 ---

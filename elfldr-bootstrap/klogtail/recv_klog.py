@@ -3,26 +3,45 @@
 #
 #   recv_klog.py [OUT]            # Option A (sysctl): default
 #   recv_klog.py --krw [OUT]      # Option B (kernel R/W ring)
+#   recv_klog.py --connect IP [OUT]  # klogtail_listen.elf: connect to the PS5 instead of listening
 #
 # Run this FIRST, then send klogtail.elf (or klogtail_krw.elf) to the PS5 :9021.
 # It prints new klog lines live (tail -f style) and keeps OUT overwritten with
 # the full latest snapshot. When the console panics/reboots the socket drops and
 # OUT holds the complete klog trail up to the failing step.
-import socket, struct, sys, os
+import socket, struct, sys, os, time
 
-argv = [a for a in sys.argv[1:] if a != "--krw"]
-KRW  = "--krw" in sys.argv
+args = sys.argv[1:]
+CONNECT = None
+if "--connect" in args:
+    i = args.index("--connect")
+    CONNECT = args[i + 1]
+    del args[i:i + 2]
+argv = [a for a in args if a != "--krw"]
+KRW  = "--krw" in args
 OUT  = argv[0] if argv else "klog_latest.txt"
 PORT = 9099
 
-srv = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-srv.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
-srv.bind(("0.0.0.0", PORT)); srv.listen(1)
-print(f"[recv] listening on :{PORT} ({'KRW' if KRW else 'sysctl'}) -> {OUT}")
-print(f"[recv] now send {'klogtail_krw.elf' if KRW else 'klogtail.elf'} to the PS5 :9021")
-
-conn, addr = srv.accept()
-print(f"[recv] connected from {addr}")
+if CONNECT:
+    # klogtail_listen needs a moment after the send before :9099 accepts.
+    for attempt in range(40):
+        try:
+            conn = socket.create_connection((CONNECT, PORT), timeout=3)
+            conn.settimeout(None)
+            break
+        except OSError:
+            time.sleep(0.5)
+    else:
+        sys.exit(f"[recv] could not connect to {CONNECT}:{PORT} (was klogtail_listen.elf sent?)")
+    print(f"[recv] connected to {CONNECT}:{PORT} -> {OUT}")
+else:
+    srv = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    srv.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    srv.bind(("0.0.0.0", PORT)); srv.listen(1)
+    print(f"[recv] listening on :{PORT} ({'KRW' if KRW else 'sysctl'}) -> {OUT}")
+    print(f"[recv] now send {'klogtail_krw.elf' if KRW else 'klogtail.elf'} to the PS5 :9021")
+    conn, addr = srv.accept()
+    print(f"[recv] connected from {addr}")
 
 def recvn(n):
     b = b""

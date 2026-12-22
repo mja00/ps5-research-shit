@@ -1,0 +1,14 @@
+# host.py holds the log open and appends; copytruncate avoids needing to signal it.
+# High-volume public traffic can grow this fast, so cap by size too and keep it
+# compressed. Install to /etc/logrotate.d/ps5-host and (for size triggers to
+# apply between daily runs) add an hourly cron: see MIGRATION.md.
+/opt/ps5-host/logs/host.log {
+    daily
+    maxsize 1G
+    rotate 7
+    missingok
+    notifempty
+    copytruncate
+    compress
+    delaycompress
+}
