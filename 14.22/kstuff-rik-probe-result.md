@@ -21,7 +21,7 @@ kframe=0xffffdf2b00a651c8, uretframe=0xffffdf2b00a652b0, iret=0xffffffffcfc7f76d
 - A **CPL0 TF single-step #DB never comes back**. RIK1 and RIK2 are mechanically identical
   (same handler, same frame layout; only vector 1/IST4 vs vector 9/IST3 and the #DB itself), and
   `cli` cannot fault at CPL0. So the kernel-mode #DB is the wall, and MSR_SF_MASK was never reached.
-- CORRECTED by `swarm-hv-db-semantics.md`: on retail the HV rewrites a CPL0 #DB into an injected #SX
+- CORRECTED by `hypervisor.md`: on retail the HV rewrites a CPL0 #DB into an injected #SX
   (vector 30, error -22); guest DR writes get the same #SX and are not performed. The text below is
   the original (wrong) dev-mode reading.
 - [INFERENCE] Cause is the hypervisor: the 14.22 HV (`hypervisor.elf`) VMEXIT handler case 0x41

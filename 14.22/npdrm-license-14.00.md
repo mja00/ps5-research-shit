@@ -253,7 +253,7 @@ emulation too. (b) catches npdrm ioctls from every process and traps only on the
   step 2's user-VA walk turns out unreliable.
 - Rejected: redirecting `cdevsw.d_ioctl` (`kdata+0x18a7570+0x38`) to `syscall_cfi_table_jmp_int3`. The
   kernel's CFI type-checks indirect calls by jump table, and that slot belongs to the sysent table.
-  Mailbox-internal locks are also rejected: they need slot/lock rollback (see `swarm-nondr-fpkg.md`).
+  Mailbox-internal locks are also rejected: they need slot/lock rollback (see `kstuff-fpkg-fself.md`).
 
 ### (c) ShellCore-side only
 

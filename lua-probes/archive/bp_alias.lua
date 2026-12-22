@@ -1,6 +1,6 @@
 -- F1-B blockpool split/unmap UAF -> DMEM aliasing demo (remote_lua_loader, PS5 Slim 14.00, game process).
 --
--- Mechanism (14.22/finding1-blockpool-analysis.md): minherit() on a sub-range splits the reservation
+-- Mechanism (14.22/findings-1-and-6.md): minherit() on a sub-range splits the reservation
 -- vm_map_entry; the tail gets start=clippoint, offset=(clippoint-S). blockpool_unmap/map compute the
 -- object slot as (addr-start)>>16 and NEVER add offset -> after a split, an op on the tail hits the
 -- WRONG slot. So unmap(tail) frees block A's slot while leaving block A's VA (S) with a live CPU-R/W

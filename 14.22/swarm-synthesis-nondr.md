@@ -1,7 +1,6 @@
 # kstuff 14.00 swarm synthesis (2026-12-20)
 
-Reports: `swarm-hv-db-semantics.md` (HvDbRe), `swarm-nondr-fself-syscallfix.md` (NonDrFself),
-`swarm-nondr-fpkg.md` (FpkgHookMap). Code: `mja00/kstuff-ng` `feat/14.00-no-tf` (89be9ef, 98751bc).
+Reports (consolidated): `hypervisor.md` (HvDbRe), `kstuff-fpkg-fself.md` (NonDrFself, FpkgHookMap). Code: `mja00/kstuff-ng` `feat/14.00-no-tf` (89be9ef, 98751bc).
 All static; nothing below has run on the console unless marked.
 
 ## HV: CPL0 #DB is rewritten to #SX, not swallowed

@@ -136,4 +136,3 @@ Rules: one payload per cycle, numbered (family_N, tester takes highest); zip = s
 - `A53_KERNEL_INTERFACE_MAP_EN.md` — every kernel↔A53 interface
 - `A53_SECURITY_FINDINGS_EN.md` — 18 findings (S-15/S-17 = the crypto lever)
 - `TEST_LOG_13.60_EN.md` — everything tested, failed, decoded (S1-S6)
-- `docs/*_FR.md`, `docs/*_FA.md` — French/Persian versions of the core docs

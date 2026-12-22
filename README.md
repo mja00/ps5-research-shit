@@ -4,8 +4,8 @@
 
 **Full homebrew enablement on PlayStation 5 firmware 14.00**, driven entirely from
 artifacts dumped off the console itself. No vendor kernel dumps or SPRX for 14.00 exist
-or are used — all static RE is done against the 14.22 kernel, whose `.text` is
-byte-identical to 14.00.
+or are used — static RE is done against the 14.22 kernel, whose `.text` matches 14.00
+only in the low entry region; everything else is checked against live 14.00 data.
 
 > Private research notes on hardware I own. This documents *how the platform works*,
 > not a turnkey exploit. Firmware binaries and large dumps are never committed.
@@ -38,7 +38,7 @@ flowchart LR
 | **elfldr daemon** on TCP 9021 | ✅ | persistent in `SceRedisServer`, survives WebKit death |
 | **AniketosHEN Toolbox** | ✅ | HEN control port `:9048` online |
 | Decrypted system-module dump | ✅ | 326 modules incl. full WebKit/JSC stack |
-| FPKG (fake-package install) | 🚧 | via `kstuff-ng`; async kernel panic diagnosed, in progress |
+| FPKG (fake-package install) | 🚧 | first backups boot with development `kstuff-ng` builds; licensing and legacy fPKG still open |
 | Reboot-persistence / Linux | ❌ | out of scope |
 
 **Reliability:** the WebKit RCE calibration and the fdtable-tail reclaim are
@@ -52,7 +52,7 @@ reliably; the full chain has been brought up to AniketosHEN multiple times.
 
 Entry is the WebKit engine reachable through the console's **User's Guide** webview,
 served locally by a fake-DNS + HTTPS host (`manuals.playstation.net` → host). From a
-WebKit R/W primitive the probe (`payload.probe757.js`) walks to a **stale-GPU-PTE**
+WebKit R/W primitive the probe (`payload.probe750.js`) walks to a **stale-GPU-PTE**
 kernel read/write, defeats KASLR, patches `ucred` for root, and writes the debug-flag
 page directly via **GPU DMA** (no CPU PTE remap, so the ★Debug Settings menu survives
 closing the Guide). From there it enables **jitshm** RX/RW for unsigned code, runs a
@@ -61,7 +61,8 @@ daemonizes a payload server on **TCP 9021** inside `SceRedisServer`. Sending
 `AniketosHEN` over that socket brings up the full **HEN Toolbox**.
 
 Static RE targets `14.22/kernel.elf` (unslid base `0xffffffff80210000`, FreeBSD 11.0
-base); analyses live under `14.22/`.
+base); start at the [research index](14.22/README.md). Current state and next steps are in
+[`HANDOFF.md`](HANDOFF.md).
 
 ---
 
@@ -98,9 +99,9 @@ panic risk unless noted):
 
 | path | what |
 |---|---|
-| `14.22/` | static RE of the 14.22 kernel (== 14.00 `.text`): findings, jailbreak/epilogue/frame analyses, the kstuff FPKG swarm |
+| [`14.22/`](14.22/README.md) | static RE of the 14.22 kernel and 14.00 on-console results, one document per topic |
 | `13.60/` | 13.60 kernel artifacts (earlier reference target) |
-| `galberik-userland/` | submodule: the WebKit probe + on-console harness (`host.py` fake-DNS/HTTPS server, `document/en/ps5/src` probe incl. `payload.probe757.js`, beacon log) |
+| `galberik-userland/` | submodule: the WebKit probe + on-console harness (`host.py` fake-DNS/HTTPS server, `document/en/ps5/src/poc` probes, active one `payload.probe750.js`, beacon log) |
 | `elfldr-bootstrap/` | ELF-loader bringup + the payload toolkit (sources; built `.elf` gitignored) |
 | `kstuff-ng/` | submodule: `kstuff-ng` built for 14.00 (`FPKG_FW_14_PLUS=1`), toward FPKG |
 | `dumps/14.00/` | decrypted module dump (gitignored — copyright + size) |
